@@ -1,0 +1,850 @@
+[
+  {
+    "name": "Kep",
+    "category": "beach",
+    "location": "Kep Province",
+    "country": "cambodia",
+    "description": "Sleepy seaside resort town famous for its crab market and fresh seafood. The nearby Koh Tonsay (Rabbit Island) offers basic bungalows, white sand beaches, and crystalline waters just a 20-minute boat ride away.",
+    "price_range": null
+  },
+  {
+    "name": "Koh Tonsay (Rabbit Island)",
+    "category": "island",
+    "location": "Kep Province",
+    "country": "cambodia",
+    "description": "Small island off the coast of Kep with simple beach bungalows and white sand beaches, offering an escape from the mainland with snorkeling and relaxation in undeveloped surroundings.",
+    "price_range": null
+  },
+  {
+    "name": "Royal Palace and Silver Pagoda",
+    "category": "historical",
+    "location": "Phnom Penh",
+    "country": "cambodia",
+    "description": "The glittering Royal Palace complex in the heart of Phnom Penh houses the Silver Pagoda, named for its 5,000 silver floor tiles. Contains a life-size gold Buddha encrusted with 9,584 diamonds.",
+    "price_range": null
+  },
+  {
+    "name": "National Museum of Cambodia",
+    "category": "museum",
+    "location": "Phnom Penh",
+    "country": "cambodia",
+    "description": "Stunning terracotta-colored museum designed in traditional Khmer style, housing the world's finest collection of Khmer sculpture, including masterpieces from Angkor spanning the 4th to 13th centuries.",
+    "price_range": null
+  },
+  {
+    "name": "Angkor Wat",
+    "category": "historical",
+    "location": "Siem Reap",
+    "country": "cambodia",
+    "description": "The world's largest religious monument, built by King Suryavarman II in the early 12th century as a Hindu temple and state mausoleum. Its five towers symbolize Mount Meru and are reflected in a vast moat at sunrise.",
+    "price_range": null
+  },
+  {
+    "name": "Angkor Thom",
+    "category": "historical",
+    "location": "Siem Reap",
+    "country": "cambodia",
+    "description": "The last great capital of the Khmer Empire, a walled city of nine square kilometers containing the Bayon temple with its 216 serene stone faces, the Baphuon, and Terrace of the Elephants.",
+    "price_range": null
+  },
+  {
+    "name": "Bayon Temple",
+    "category": "temple",
+    "location": "Angkor Thom, Siem Reap",
+    "country": "cambodia",
+    "description": "12th-century state temple at the center of Angkor Thom, famous for its 54 towers each carved with four enormous serene faces thought to represent the bodhisattva Avalokiteshvara or King Jayavarman VII.",
+    "price_range": null
+  },
+  {
+    "name": "Ta Prohm",
+    "category": "historical",
+    "location": "Siem Reap",
+    "country": "cambodia",
+    "description": "Jungle temple left largely in its overgrown state by archaeologists, where massive silk-cotton and strangler fig trees have wrapped their roots around the ancient stone walls. Featured in the Tomb Raider film.",
+    "price_range": null
+  },
+  {
+    "name": "Jimbaran Bay",
+    "category": "beach",
+    "location": "Jimbaran, Bali",
+    "country": "indonesia",
+    "description": "Crescent-shaped bay on Bali's southwest coast famous for its seafood restaurants set directly on the beach, where tables are arranged in the sand and fresh fish is grilled over coconut husks at sunset.",
+    "price_range": null
+  },
+  {
+    "name": "Kuta Beach",
+    "category": "beach",
+    "location": "Kuta, Bali",
+    "country": "indonesia",
+    "description": "Bali's original tourist beach, a long stretch of golden sand with consistent surf, colorful sunset skies, and a lively strip of shops, restaurants, and bars that define the classic Bali beach experience.",
+    "price_range": null
+  },
+  {
+    "name": "Lovina Beach",
+    "category": "beach",
+    "location": "Lovina, North Bali",
+    "country": "indonesia",
+    "description": "Black-sand beach on Bali's quieter north coast, known for early-morning boat trips to watch spinner dolphins and snorkeling on nearby coral reefs in the calm Bali Sea.",
+    "price_range": null
+  },
+  {
+    "name": "Pulau Menjangan",
+    "category": "dive-site",
+    "location": "West Bali National Park",
+    "country": "indonesia",
+    "description": "Small uninhabited deer island off Bali's northwest tip with Bali's finest diving — crystal-clear waters, dramatic walls dropping to 60 meters, abundant sea life, and WWII-era wreck dives.",
+    "price_range": null
+  },
+  {
+    "name": "Ubud",
+    "category": "attraction",
+    "location": "Ubud, Bali",
+    "country": "indonesia",
+    "description": "Bali's cultural heartland in the forested hills of central Bali, surrounded by rice paddies and ravines. Known for traditional dance, woodcarving, painting, the Sacred Monkey Forest, and Four Seasons and COMO Shambhala resorts.",
+    "price_range": null
+  },
+  {
+    "name": "Borobudur",
+    "category": "historical",
+    "location": "Magelang, Central Java",
+    "country": "indonesia",
+    "description": "The world's largest Buddhist monument, a 9th-century stupa rising in nine stacked platforms adorned with 2,672 relief panels and 504 Buddha statues. Best experienced at sunrise when mist fills the surrounding valleys.",
+    "price_range": null
+  },
+  {
+    "name": "Prambanan",
+    "category": "temple",
+    "location": "Klaten, Central Java",
+    "country": "indonesia",
+    "description": "Indonesia's largest Hindu temple compound, a 9th-century UNESCO World Heritage Site dedicated to the Trimurti. The tallest tower reaches 47 meters and the complex contains 240 individual temples.",
+    "price_range": null
+  },
+  {
+    "name": "Yogyakarta",
+    "category": "historical",
+    "location": "Yogyakarta, Java",
+    "country": "indonesia",
+    "description": "Cultural capital of Java, home to the Sultan's Palace (Kraton), the wayang kulit shadow puppet tradition, batik textile arts, and the gateway city for visiting Borobudur and Prambanan.",
+    "price_range": null
+  },
+  {
+    "name": "Komodo National Park",
+    "category": "national-park",
+    "location": "East Nusa Tenggara",
+    "country": "indonesia",
+    "description": "UNESCO World Heritage Site home to the Komodo dragon, the world's largest living lizard. The park's 29 islands also offer world-class diving in the nutrient-rich waters of the Flores Sea, with manta rays, sharks, and vibrant coral.",
+    "price_range": null
+  },
+  {
+    "name": "Lombok",
+    "category": "island",
+    "location": "West Nusa Tenggara",
+    "country": "indonesia",
+    "description": "Island east of Bali that retains the authenticity and natural beauty Bali has lost to tourism. Mount Rinjani offers one of Southeast Asia's great volcano treks, and the Gili Islands offshore are renowned for diving.",
+    "price_range": null
+  },
+  {
+    "name": "Gili Islands",
+    "category": "island",
+    "location": "Lombok, West Nusa Tenggara",
+    "country": "indonesia",
+    "description": "Three small coral-fringed islands (Gili Trawangan, Gili Meno, Gili Air) off Lombok's northwest coast with no motor vehicles, excellent snorkeling and diving, and crystal-clear turquoise waters.",
+    "price_range": null
+  },
+  {
+    "name": "Baliem Valley",
+    "category": "attraction",
+    "location": "Central Highlands, Papua",
+    "country": "indonesia",
+    "description": "Remote highland valley in Papua (Irian Jaya) inhabited by the Dani tribe, a warrior people who maintain traditional culture, dress, and pig feasts. Accessible only by plane and offering genuine cultural immersion.",
+    "price_range": null
+  },
+  {
+    "name": "Raja Ampat Archipelago",
+    "category": "dive-site",
+    "location": "West Papua",
+    "country": "indonesia",
+    "description": "Remote archipelago of over 1,500 islands, cays, and shoals in the Bird's Head Peninsula region, containing the most biodiverse marine environment on earth. World-class diving with more coral species than anywhere on the planet.",
+    "price_range": null
+  },
+  {
+    "name": "Luang Prabang",
+    "category": "historical",
+    "location": "Luang Prabang Province",
+    "country": "laos",
+    "description": "UNESCO World Heritage city and former royal capital at the confluence of the Mekong and Nam Khan rivers, famous for its stunning temple architecture, the daily alms-giving ceremony at dawn, and the landmark Wat Xieng Thong.",
+    "price_range": null
+  },
+  {
+    "name": "Wat Xieng Thong",
+    "category": "temple",
+    "location": "Luang Prabang",
+    "country": "laos",
+    "description": "The most important and beautiful temple in Luang Prabang, built in 1560 with a sweeping tiered roof that reaches to the ground. The Temple of the Golden City is known for its intricate mosaic work and gilded carvings.",
+    "price_range": null
+  },
+  {
+    "name": "Mekong River Cruise (Luang Prabang)",
+    "category": "scenic-route",
+    "location": "Luang Prabang Province",
+    "country": "laos",
+    "description": "Slow boat journeys on the Mekong River from Luang Prabang, passing limestone karst formations, rural villages, and the renowned Pak Ou Caves filled with thousands of Buddha images.",
+    "price_range": null
+  },
+  {
+    "name": "Vientiane",
+    "category": "historical",
+    "location": "Vientiane Prefecture",
+    "country": "laos",
+    "description": "The world's smallest and quietest capital city, with a laid-back pace along the Mekong riverfront. Home to Wat Sisaket (the oldest temple in Vientiane) and Pha That Luang, the sacred golden stupa and national symbol of Laos.",
+    "price_range": null
+  },
+  {
+    "name": "Wat Sisaket",
+    "category": "temple",
+    "location": "Vientiane",
+    "country": "laos",
+    "description": "The oldest temple in Vientiane, built in 1818, with a cloister containing thousands of small Buddha statues in wall niches — one of the most atmospheric Buddhist sites in Laos.",
+    "price_range": null
+  },
+  {
+    "name": "Pha That Luang",
+    "category": "temple",
+    "location": "Vientiane",
+    "country": "laos",
+    "description": "Laos' most sacred national monument — a 45-meter gilded stupa at the center of the That Luang festival grounds. Said to contain a breastbone of the Buddha, it is the symbol of both Buddhism and Lao sovereignty.",
+    "price_range": null
+  },
+  {
+    "name": "Wat Phou",
+    "category": "historical",
+    "location": "Champasak Province",
+    "country": "laos",
+    "description": "UNESCO World Heritage Khmer temple complex older than Angkor, built between the 5th and 13th centuries on the slopes of Phou Kao mountain. The ruined sanctuary and ceremonial avenue offer a glimpse into the pre-Angkor empire.",
+    "price_range": null
+  },
+  {
+    "name": "Sipadan",
+    "category": "dive-site",
+    "location": "Semporna, Sabah",
+    "country": "malaysia",
+    "description": "Oceanic island off Sabah rated by Jacques Cousteau as one of the world's top five dive sites. The drop-off begins just meters from shore and plunges hundreds of meters, with dense schools of barracuda, hammerhead sharks, and turtles.",
+    "price_range": null
+  },
+  {
+    "name": "Borneo",
+    "category": "national-park",
+    "location": "Sabah and Sarawak",
+    "country": "malaysia",
+    "description": "The world's third-largest island, with some of Earth's oldest and most biodiverse rainforest. Home to orangutans at Sepilok Orangutan Rehabilitation Centre, wildlife cruises on the Kinabatangan River, and Kuching — Sarawak's charming colonial capital.",
+    "price_range": null
+  },
+  {
+    "name": "Gunung Mulu National Park",
+    "category": "national-park",
+    "location": "Sarawak",
+    "country": "malaysia",
+    "description": "UNESCO World Heritage Site containing the world's largest cave passage (Deer Cave), the largest natural chamber (Sarawak Chamber), and the Pinnacles — 45-meter-high razor-sharp limestone spires accessible by a grueling trek.",
+    "price_range": null
+  },
+  {
+    "name": "Sepilok Orangutan Rehabilitation Centre",
+    "category": "attraction",
+    "location": "Sandakan, Sabah",
+    "country": "malaysia",
+    "description": "World-famous conservation center where orphaned and injured Bornean orangutans are rehabilitated for return to the wild. Morning feeding platforms allow close encounters with semi-wild great apes in natural forest.",
+    "price_range": null
+  },
+  {
+    "name": "Mount Kinabalu",
+    "category": "national-park",
+    "location": "Kinabalu Park, Sabah",
+    "country": "malaysia",
+    "description": "Southeast Asia's highest peak at 4,095 meters, a UNESCO World Heritage Site with extraordinary biodiversity including over 600 orchid species. The two-day summit climb via the Via Ferrata is one of Asia's great mountain experiences.",
+    "price_range": null
+  },
+  {
+    "name": "Pulau Langkawi",
+    "category": "island",
+    "location": "Kedah",
+    "country": "malaysia",
+    "description": "Duty-free archipelago of 99 islands in the Andaman Sea known for mangrove cruises, waterfalls, pristine beaches, and The Datai — one of Asia's most exquisite luxury resorts set within ancient rainforest.",
+    "price_range": null
+  },
+  {
+    "name": "The Datai Langkawi",
+    "category": "hotel",
+    "location": "Langkawi, Kedah",
+    "country": "malaysia",
+    "description": "Widely considered one of Asia's finest resorts, set deep within 10-million-year-old rainforest on a pristine beach. The resort's naturalist programs, spa, and architecture make it a benchmark for sustainable luxury hospitality.",
+    "price_range": "from $550"
+  },
+  {
+    "name": "Kuala Lumpur Street Food",
+    "category": "attraction",
+    "location": "Kuala Lumpur",
+    "country": "malaysia",
+    "description": "Southeast Asia's most diverse street food scene reflecting Malaysia's multicultural heritage — Malay nasi lemak, Chinese char kway teow, Indian banana leaf curry, and mamak stalls open 24 hours.",
+    "price_range": null
+  },
+  {
+    "name": "Melaka (Malacca)",
+    "category": "historical",
+    "location": "Melaka State",
+    "country": "malaysia",
+    "description": "UNESCO World Heritage city and former trading empire at the crossroads of maritime Southeast Asia. Portuguese, Dutch, and British colonial heritage blend with Chinese Peranakan culture along Jonker Street and the Baba-Nyonya district.",
+    "price_range": null
+  },
+  {
+    "name": "Pangkor Laut Resort",
+    "category": "hotel",
+    "location": "Pangkor Laut Island, Perak",
+    "country": "malaysia",
+    "description": "Private island resort with 140 villas built entirely on stilts above a jungle-fringed lagoon. Home to the celebrated Spa Village — one of Asia's pioneering luxury spa experiences — where treatments draw on ancient Asian healing traditions.",
+    "price_range": "from $450"
+  },
+  {
+    "name": "Penang / Georgetown",
+    "category": "historical",
+    "location": "Penang",
+    "country": "malaysia",
+    "description": "UNESCO World Heritage city on Penang Island, a living showcase of Southeast Asian multicultural heritage. The street art, colonial shophouses of Armenian Street, the 30-meter reclining Buddha at Wat Chayamangkalaram, and the hawker food scene are unmissable.",
+    "price_range": null
+  },
+  {
+    "name": "Bagan",
+    "category": "historical",
+    "location": "Mandalay Region",
+    "country": "myanmar",
+    "description": "Ancient capital of the Pagan Kingdom, containing more than 2,000 Buddhist temples, pagodas, and monasteries spread across a dusty plain along the Ayeyarwady River. Best experienced by bicycle at sunrise or sunset.",
+    "price_range": null
+  },
+  {
+    "name": "Ayeyarwady River (Irrawaddy)",
+    "category": "scenic-route",
+    "location": "Central Myanmar",
+    "country": "myanmar",
+    "description": "Myanmar's great river, flowing 1,350 miles from the Himalayas to the Andaman Sea. River cruises between Mandalay and Bagan pass remote villages, gilded pagodas, and riverside scenes unchanged for centuries.",
+    "price_range": null
+  },
+  {
+    "name": "Mandalay",
+    "category": "historical",
+    "location": "Mandalay Region",
+    "country": "myanmar",
+    "description": "Myanmar's second city and last royal capital, home to the vast Mandalay Palace, the gilded Mahamuni Buddha, and U Bein Bridge — the world's longest teak footbridge, crossing Taungthaman Lake at sunset.",
+    "price_range": null
+  },
+  {
+    "name": "Inle Lake",
+    "category": "attraction",
+    "location": "Shan State",
+    "country": "myanmar",
+    "description": "Serene freshwater lake in the Shan Hills, home to the Intha people who live in stilt houses, farm floating gardens, and propel their long-tail boats with one leg wrapped around an oar — a sight found nowhere else on earth.",
+    "price_range": null
+  },
+  {
+    "name": "Shwedagon Pagoda",
+    "category": "temple",
+    "location": "Yangon",
+    "country": "myanmar",
+    "description": "Myanmar's most sacred Buddhist site, a gilded stupa rising 98 meters above Singuttara Hill. Said to enshrine eight hairs of the Buddha, the 2,500-year-old pagoda is encrusted with 27 metric tons of gold leaf and thousands of diamonds.",
+    "price_range": null
+  },
+  {
+    "name": "Ifugao Rice Terraces (Banaue)",
+    "category": "historical",
+    "location": "Ifugao Province",
+    "country": "philippines",
+    "description": "UNESCO World Heritage Site known as the 'Eighth Wonder of the World' — 2,000-year-old hand-carved rice terraces covering 10,360 square kilometers, maintained by the indigenous Ifugao people using traditional farming techniques.",
+    "price_range": null
+  },
+  {
+    "name": "Amanpulo Resort",
+    "category": "hotel",
+    "location": "Pamalican Island, Palawan",
+    "country": "philippines",
+    "description": "The most exclusive private island resort in the Philippines, located on Pamalican Island in the Cuyo Archipelago. Accessible only by private plane, with 42 casitas on a pristine island surrounded by pristine coral reefs.",
+    "price_range": "from $1,200"
+  },
+  {
+    "name": "El Nido / Bacuit Bay",
+    "category": "attraction",
+    "location": "El Nido, Palawan",
+    "country": "philippines",
+    "description": "Spectacular bay with over 45 limestone karst islands rising from emerald water, with hidden lagoons, pristine beaches, and world-class dive sites. Home to the exclusive Miniloc Island and Lagen Island resorts.",
+    "price_range": null
+  },
+  {
+    "name": "Tubbataha Reef",
+    "category": "dive-site",
+    "location": "Sulu Sea, Palawan",
+    "country": "philippines",
+    "description": "UNESCO World Heritage marine park in the Sulu Sea, accessible only by liveaboard, with some of the most spectacular wall diving in the world — abundant sharks, rays, and pristine coral in a completely protected atoll.",
+    "price_range": null
+  },
+  {
+    "name": "Boracay White Beach",
+    "category": "beach",
+    "location": "Boracay, Aklan",
+    "country": "philippines",
+    "description": "Consistently voted one of Asia's best beaches — four kilometers of impossibly fine white sand on Boracay Island's sheltered western shore, with calm water, vivid sunsets, and a vibrant beach scene.",
+    "price_range": null
+  },
+  {
+    "name": "Iloilo / Panay",
+    "category": "historical",
+    "location": "Iloilo, Western Visayas",
+    "country": "philippines",
+    "description": "Historic Iloilo City on Panay Island is known for its Spanish Baroque heritage churches (including the UNESCO-listed Miagao Church), exceptional cuisine, and the spectacular Dinagyang Festival each January.",
+    "price_range": null
+  },
+  {
+    "name": "Marina Bay Sands",
+    "category": "hotel",
+    "location": "Marina Bay, Singapore",
+    "country": "singapore",
+    "description": "Singapore's iconic integrated resort with three towers topped by a ship-shaped sky park and infinity pool 200 meters above the city, transforming Singapore's skyline and defining the modern city-state's ambition.",
+    "price_range": "from $450"
+  },
+  {
+    "name": "Raffles Hotel Singapore",
+    "category": "hotel",
+    "location": "Colonial District, Singapore",
+    "country": "singapore",
+    "description": "Singapore's most storied colonial landmark, opened in 1887. The Long Bar invented the Singapore Sling cocktail in 1915, and the grand verandas and lush courtyards evoke the golden age of Eastern travel.",
+    "price_range": "from $650"
+  },
+  {
+    "name": "Eastern & Oriental Express",
+    "category": "scenic-route",
+    "location": "Singapore to Bangkok",
+    "country": "singapore",
+    "description": "Asia's most celebrated luxury train journey, running between Singapore and Bangkok (or Chiang Mai) over three or four nights through Malaysia and Thailand, with private cabins, observation car, and white-glove dining.",
+    "price_range": "from $2,800"
+  },
+  {
+    "name": "Singapore Hawker Centres",
+    "category": "attraction",
+    "location": "Singapore",
+    "country": "singapore",
+    "description": "Singapore's open-air food hall culture — Michelin-starred street food stalls alongside humble hawkers serving Hainanese chicken rice, laksa, char kway teow, and satay at prices that defy the city's luxury reputation.",
+    "price_range": null
+  },
+  {
+    "name": "Ayutthaya",
+    "category": "historical",
+    "location": "Phra Nakhon Si Ayutthaya",
+    "country": "thailand",
+    "description": "UNESCO World Heritage former capital of the Kingdom of Ayutthaya (1351-1767), with magnificent ruined temples, Buddha statues, and palace complexes that at its peak rivaled the grandeur of London and Paris.",
+    "price_range": null
+  },
+  {
+    "name": "Bangkok Markets",
+    "category": "market",
+    "location": "Bangkok",
+    "country": "thailand",
+    "description": "Bangkok's extraordinary market culture spans from the vast Chatuchak Weekend Market (15,000 stalls) to the pre-dawn Pak Khlong Talat flower market, where mountains of jasmine, lotus, and orchids are unloaded by boat.",
+    "price_range": null
+  },
+  {
+    "name": "Chatuchak Weekend Market",
+    "category": "market",
+    "location": "Bangkok",
+    "country": "thailand",
+    "description": "The world's largest weekend market with over 15,000 stalls and 200,000 visitors per day, selling everything from antiques and vintage clothing to live animals and artisan crafts across 35 acres.",
+    "price_range": null
+  },
+  {
+    "name": "Pak Khlong Talat Flower Market",
+    "category": "market",
+    "location": "Bangkok",
+    "country": "thailand",
+    "description": "Bangkok's famous 24-hour flower market near the Memorial Bridge, where wholesale vendors unload mountains of jasmine garlands, lotus blossoms, and orchids by boat before dawn — a sensory spectacle unlike any other.",
+    "price_range": null
+  },
+  {
+    "name": "Grand Palace and Wat Phra Kaeo",
+    "category": "historical",
+    "location": "Bangkok",
+    "country": "thailand",
+    "description": "Bangkok's most visited landmark — the royal complex housing Thailand's most sacred object, the Emerald Buddha. The Grand Palace's gilded spires, mosaic-encrusted prangs, and vast ceremonial courtyards are the pinnacle of Thai royal architecture.",
+    "price_range": null
+  },
+  {
+    "name": "Wat Pho",
+    "category": "temple",
+    "location": "Bangkok",
+    "country": "thailand",
+    "description": "Temple of the Reclining Buddha, housing a 46-meter gold-plated figure in a pavilion barely large enough to contain it. The temple grounds also house Thailand's oldest and most revered center for traditional Thai massage.",
+    "price_range": null
+  },
+  {
+    "name": "Mandarin Oriental Bangkok",
+    "category": "hotel",
+    "location": "Bangkok",
+    "country": "thailand",
+    "description": "One of Asia's legendary hotels, opened in 1876 on the banks of the Chao Phraya River. The Authors' Wing has hosted Somerset Maugham, Graham Greene, and Joseph Conrad. Its Normandie restaurant and afternoon tea remain Bangkok institutions.",
+    "price_range": "from $350"
+  },
+  {
+    "name": "Sukhothai Heritage Resort",
+    "category": "hotel",
+    "location": "Sukhothai",
+    "country": "thailand",
+    "description": "Boutique heritage resort near the UNESCO World Heritage site of the first Thai kingdom at Sukhothai, designed with traditional materials and surrounded by rice paddies and lotus ponds.",
+    "price_range": "from $200"
+  },
+  {
+    "name": "Bhuthorn Bangkok",
+    "category": "hotel",
+    "location": "Bangkok",
+    "country": "thailand",
+    "description": "Intimate boutique hotel in a restored 200-year-old shophouse in Bangkok's historic Phahurat neighborhood, combining Thai antiques, beautiful wooden floors, and contemporary design in the city's most atmospheric setting.",
+    "price_range": "from $150"
+  },
+  {
+    "name": "Chiang Mai",
+    "category": "historical",
+    "location": "Chiang Mai Province",
+    "country": "thailand",
+    "description": "The capital of northern Thailand and cultural heart of the Lanna Kingdom, with over 300 Buddhist temples, a well-preserved old city moat, vibrant Night Bazaar, and access to hill tribe villages and jungle trekking.",
+    "price_range": null
+  },
+  {
+    "name": "Ping Nakara Boutique Hotel",
+    "category": "hotel",
+    "location": "Chiang Mai",
+    "country": "thailand",
+    "description": "Boutique hotel in a restored colonial mansion on the banks of the Ping River in Chiang Mai, with just 19 rooms furnished with antiques and providing an intimate riverside retreat.",
+    "price_range": "from $200"
+  },
+  {
+    "name": "Four Seasons Chiang Mai",
+    "category": "hotel",
+    "location": "Mae Rim, Chiang Mai",
+    "country": "thailand",
+    "description": "Celebrated resort in the Mae Rim Valley north of Chiang Mai, set among terraced rice paddies with traditional pavilions and an iconic working farm. One of Southeast Asia's most beloved luxury properties.",
+    "price_range": "from $550"
+  },
+  {
+    "name": "Golden Triangle",
+    "category": "attraction",
+    "location": "Chiang Rai/Chiang Saen",
+    "country": "thailand",
+    "description": "The meeting point of Thailand, Laos, and Myanmar at the confluence of the Mekong and Ruak rivers. Once the world's largest opium-producing region, now home to the extraordinary Four Seasons Tented Camp and Anantara Golden Triangle.",
+    "price_range": null
+  },
+  {
+    "name": "Four Seasons Tented Camp Golden Triangle",
+    "category": "hotel",
+    "location": "Chiang Saen, Chiang Rai",
+    "country": "thailand",
+    "description": "Extraordinarily remote luxury camp on a hillside overlooking the Golden Triangle, with 15 handcrafted tents and an elephant camp. Guests trek with resident elephants, cruise on the Mekong, and join conservation programs.",
+    "price_range": "from $1,100"
+  },
+  {
+    "name": "Anantara Golden Triangle",
+    "category": "hotel",
+    "location": "Chiang Saen, Chiang Rai",
+    "country": "thailand",
+    "description": "Elegant resort perched on a hilltop at the confluence of Thailand, Laos, and Myanmar, with an elephant camp, cooking school, and panoramic views over three countries from the infinity pool.",
+    "price_range": "from $300"
+  },
+  {
+    "name": "Hua Hin",
+    "category": "beach",
+    "location": "Prachuap Khiri Khan",
+    "country": "thailand",
+    "description": "Thailand's oldest beach resort, favored by the royal family since King Rama VII built his summer palace here in the 1920s. Known for the iconic 1923 Centara Grand Beach Resort (formerly Railway Hotel) and the world-renowned Chiva-Som health resort.",
+    "price_range": null
+  },
+  {
+    "name": "Centara Grand Beach Resort Hua Hin",
+    "category": "hotel",
+    "location": "Hua Hin",
+    "country": "thailand",
+    "description": "Thailand's most historic resort hotel, originally built in 1923 as the Railway Hotel. The gracious colonial-style building set directly on Hua Hin's finest beach has been fully restored with 42 garden villas added.",
+    "price_range": "from $200"
+  },
+  {
+    "name": "Chiva-Som Health Resort",
+    "category": "hotel",
+    "location": "Hua Hin",
+    "country": "thailand",
+    "description": "Asia's most celebrated destination health resort, set on a private lake in Hua Hin. An ancient Sanskrit name meaning 'Haven of Life,' the resort fuses Eastern and Western approaches to wellness with a staff of over 200 specialists.",
+    "price_range": "from $670"
+  },
+  {
+    "name": "Koh Phi Phi",
+    "category": "island",
+    "location": "Krabi Province",
+    "country": "thailand",
+    "description": "Standout island in southern Thailand with steep jungled limestone cliffs, bungalow resorts on crescents of bleached-white sand, and access to the legendary Maya Bay on Koh Phi Phi Leh (setting of The Beach film).",
+    "price_range": null
+  },
+  {
+    "name": "Maya Bay",
+    "category": "beach",
+    "location": "Koh Phi Phi Leh, Krabi",
+    "country": "thailand",
+    "description": "Heartbreakingly beautiful bay on the uninhabited island of Koh Phi Phi Leh, surrounded by towering cliffs and featured in the 2000 film The Beach with Leonardo DiCaprio. Accessible only by day trip boat.",
+    "price_range": null
+  },
+  {
+    "name": "Koh Samui",
+    "category": "island",
+    "location": "Surat Thani Province",
+    "country": "thailand",
+    "description": "Thailand's cosmopolitan island escape in the Gulf of Thailand, with luxury villas, yoga retreats, and upscale beach bars. Adjacent to the Ang Thong National Marine Park's 42 islands and the diving haven of Koh Tao.",
+    "price_range": null
+  },
+  {
+    "name": "Ang Thong National Marine Park",
+    "category": "national-park",
+    "location": "Surat Thani, Gulf of Thailand",
+    "country": "thailand",
+    "description": "Archipelago of 42 pristine islands in the Gulf of Thailand surrounding Koh Samui, with limestone caves, saltwater lakes, and world-class diving and snorkeling in protected waters.",
+    "price_range": null
+  },
+  {
+    "name": "Phangnga Bay",
+    "category": "viewpoint",
+    "location": "Phangnga Province/Krabi",
+    "country": "thailand",
+    "description": "Spectacular bay of sheer limestone peaks rising from the Andaman Sea's pistachio-green water, featuring James Bond Island (Koh Phing Kan), sea kayaking through narrow cave systems, and stilt fishing villages.",
+    "price_range": null
+  },
+  {
+    "name": "Rayavadee Resort",
+    "category": "hotel",
+    "location": "Railay, Krabi",
+    "country": "thailand",
+    "description": "One of Thailand's most extraordinary resorts, accessible only by boat through Phangnga Bay's towering karst formations. Set within a rain forest populated by wild monkeys, surrounded by three Andaman Sea beaches including legendary Phra Nang.",
+    "price_range": "from $355"
+  },
+  {
+    "name": "Mae Hong Son",
+    "category": "attraction",
+    "location": "Mae Hong Son Province",
+    "country": "thailand",
+    "description": "Remote northern hill town near Myanmar known as the 'City of Mist,' with Burmese-influenced temples, morning hill tribe markets, bamboo rafting on the Pai River, and Doi Kong Mu hill viewpoint over the misty Pai Valley.",
+    "price_range": null
+  },
+  {
+    "name": "Phuket",
+    "category": "island",
+    "location": "Phuket Province",
+    "country": "thailand",
+    "description": "Thailand's largest island and the Pearl of the Andaman Sea, home to Amanpuri (the Aman group's first property) and Banyan Tree Phuket, plus dive trips to twin islands Koh Racha Noi and Koh Racha Yai.",
+    "price_range": null
+  },
+  {
+    "name": "Amanpuri Phuket",
+    "category": "hotel",
+    "location": "Phuket",
+    "country": "thailand",
+    "description": "The original Aman property, opened in 1988 on a coconut-palmed hillside overlooking private Pansea Beach. Forty open-sided teak pavilions set the template for the Aman aesthetic of curated seclusion and Asian luxury that changed the hospitality world.",
+    "price_range": "from $655"
+  },
+  {
+    "name": "Banyan Tree Phuket",
+    "category": "hotel",
+    "location": "Phuket",
+    "country": "thailand",
+    "description": "The first-ever Banyan Tree property, setting the standard for the group's all-villa, all-spa concept. Twenty open-air spa pavilions offer Thai acupressure massage and a 3-hour Banyan Indulgence treatment.",
+    "price_range": "from $375"
+  },
+  {
+    "name": "Da Lat",
+    "category": "attraction",
+    "location": "Lam Dong Province",
+    "country": "vietnam",
+    "description": "Cool highland retreat 5,000 feet above sea level known as the 'City of Love' and 'City of Eternal Spring,' with a French colonial hill station character, clear lakes, waterfalls, and flower gardens. Favored by honeymooners.",
+    "price_range": null
+  },
+  {
+    "name": "Dalat Palace Heritage Hotel",
+    "category": "hotel",
+    "location": "Da Lat",
+    "country": "vietnam",
+    "description": "Historic French colonial hotel built in 1922 on the shores of Ho Xuan Huong Lake in Da Lat, with traditional elegance, a world-class 18-hole golf course, and views over the misty highland city.",
+    "price_range": "from $95"
+  },
+  {
+    "name": "Ha Long Bay",
+    "category": "attraction",
+    "location": "Quang Ninh Province",
+    "country": "vietnam",
+    "description": "UNESCO World Heritage site with over 2,000 limestone karst islands and outcroppings rising from the Gulf of Tonkin. Overnight junk cruises through mist-shrouded peaks, floating villages, and kayaking into hidden caves are the definitive experience.",
+    "price_range": "from $720"
+  },
+  {
+    "name": "Cat Ba Island",
+    "category": "island",
+    "location": "Ha Long Bay, Quang Ninh",
+    "country": "vietnam",
+    "description": "The largest island in Ha Long Bay, with a national park containing caves, grottoes, and the multi-chambered Trung Trang Cave. A popular overnight base for exploring Ha Long Bay by kayak.",
+    "price_range": null
+  },
+  {
+    "name": "Hanoi Food Scene",
+    "category": "attraction",
+    "location": "Hanoi",
+    "country": "vietnam",
+    "description": "Hanoi is Vietnam's premier culinary destination, with the iconic bun cha noodle dish at Bun Cha Dac Kim, the legendary cha ca fish restaurant at Cha Ca La Vong (street renamed in its honor), and refined Vietnamese fusion at La Verticale.",
+    "price_range": null
+  },
+  {
+    "name": "Sofitel Legend Metropole Hanoi",
+    "category": "hotel",
+    "location": "Hanoi",
+    "country": "vietnam",
+    "description": "Hanoi's iconic colonial-era grand hotel, restored to its 1920s elegance with hardwood floors and green-shuttered windows. One of Southeast Asia's great heritage hotels, hosting everyone from Charlie Chaplin to Barack Obama.",
+    "price_range": "from $220"
+  },
+  {
+    "name": "Hanoi Old Quarter",
+    "category": "historical",
+    "location": "Hanoi",
+    "country": "vietnam",
+    "description": "Ancient maze-like trading district with 40 narrow streets each traditionally selling a specific commodity, centuries-old temples, French colonial architecture, the 19th-century St. Joseph Cathedral, and Vietnam's best street-level cafe culture.",
+    "price_range": null
+  },
+  {
+    "name": "Ho Chi Minh City Markets",
+    "category": "market",
+    "location": "Ho Chi Minh City",
+    "country": "vietnam",
+    "description": "Saigon's extraordinary market culture including Ben Thanh Market (the city's oldest) with food stalls, silk, and electronics, and Binh Tay in Cholon (Chinatown) with natural medicines and the Thien Hau and Quan Am pagodas.",
+    "price_range": null
+  },
+  {
+    "name": "Rex Hotel Saigon",
+    "category": "hotel",
+    "location": "Ho Chi Minh City",
+    "country": "vietnam",
+    "description": "Legendary heritage hotel in central Saigon whose rooftop bar was once a home away from home for expats and wartime journalists during the Vietnam War. Still one of the city's most popular watering holes.",
+    "price_range": "from $135"
+  },
+  {
+    "name": "Hotel Continental Saigon",
+    "category": "hotel",
+    "location": "Ho Chi Minh City",
+    "country": "vietnam",
+    "description": "Opened in 1880, the Continental housed The New York Times and Newsweek Saigon bureaus during the Vietnam War. Room 214 was Graham Greene's residence while writing The Quiet American. Recently refurbished with spacious wood-accented rooms.",
+    "price_range": "from $135"
+  },
+  {
+    "name": "Hoi An",
+    "category": "historical",
+    "location": "Quang Nam Province",
+    "country": "vietnam",
+    "description": "UNESCO World Heritage port city that escaped the Vietnam War unscathed, preserving over 800 historic structures including Chinese guildhalls, Japanese bridges, and pagodas. Famous for tailored clothing, eclectic food scene, and the full moon lantern festival.",
+    "price_range": null
+  },
+  {
+    "name": "My Son Hindu Temple Complex",
+    "category": "historical",
+    "location": "Duy Xuyen, Quang Nam",
+    "country": "vietnam",
+    "description": "UNESCO World Heritage ruins of a Hindu temple complex from the Cham civilization (4th–13th century), 30 miles southwest of Hoi An. Though partially destroyed by US bombing, the remaining brick towers are among Southeast Asia's most evocative ancient sites.",
+    "price_range": null
+  },
+  {
+    "name": "Nam Hai Villas",
+    "category": "hotel",
+    "location": "China Beach, Hoi An",
+    "country": "vietnam",
+    "description": "85-acre beachfront villa resort on China Beach near Hoi An with low-rise luxury design, one of Vietnam's finest spas, and direct access to the legendary stretch of sand made famous during the Vietnam War.",
+    "price_range": "from $600"
+  },
+  {
+    "name": "Hue Imperial City",
+    "category": "historical",
+    "location": "Hue",
+    "country": "vietnam",
+    "description": "UNESCO World Heritage 1,300-acre citadel modeled on Beijing's Forbidden City, the political and religious center of 19 emperors of the Nguyen Dynasty (1802-1945). Contains the Forbidden Purple City and Museum of Royal Fine Arts.",
+    "price_range": null
+  },
+  {
+    "name": "Perfume River (Song Huong)",
+    "category": "scenic-route",
+    "location": "Hue",
+    "country": "vietnam",
+    "description": "The river flowing past Hue's Imperial Citadel, with royal Nguyen dynasty mausoleums scattered along its southern banks. Boat trips on the river at dusk offer the city's most atmospheric experience.",
+    "price_range": null
+  },
+  {
+    "name": "La Residence Hotel Hue",
+    "category": "hotel",
+    "location": "Hue",
+    "country": "vietnam",
+    "description": "Elegant 122-room hotel built around a colonial governor's Art Deco residence on the banks of the Perfume River, with balcony views of the Hue Citadel illuminated at night.",
+    "price_range": "from $160"
+  },
+  {
+    "name": "Mekong Delta",
+    "category": "attraction",
+    "location": "Southern Vietnam",
+    "country": "vietnam",
+    "description": "Vietnam's 'rice bowl' — a vast fertile labyrinth of river channels, floating markets, and stilt villages where the Mekong fragments into nine distributaries before reaching the sea. Best explored by private sampan from Cai Be to Can Tho.",
+    "price_range": null
+  },
+  {
+    "name": "Phung Hiep Floating Market",
+    "category": "market",
+    "location": "Can Tho, Mekong Delta",
+    "country": "vietnam",
+    "description": "The largest floating market in the Mekong Delta, where seven branches of the Mekong converge and hundreds of wooden boats trade produce, making it one of the most spectacular traditional markets in Vietnam.",
+    "price_range": null
+  },
+  {
+    "name": "Nha Trang",
+    "category": "beach",
+    "location": "Khanh Hoa Province",
+    "country": "vietnam",
+    "description": "Vietnam's beach capital with a 4-mile crescent of palm-fringed sand on the South China Sea, crystal-clear waters for diving and snorkeling around nearby islands, and the ultra-luxury Six Senses Ninh Van Bay accessible only by boat.",
+    "price_range": null
+  },
+  {
+    "name": "Six Senses Ninh Van Bay",
+    "category": "hotel",
+    "location": "Ninh Van Bay, Nha Trang",
+    "country": "vietnam",
+    "description": "Remote luxury resort on Ninh Van Bay accessible only by 20-minute boat ride, set among boulders and jungle on a private bay. One of Vietnam's most exceptional hideaways with an acclaimed spa.",
+    "price_range": "from $650"
+  },
+  {
+    "name": "Phu Quoc Island",
+    "category": "island",
+    "location": "Kien Giang Province",
+    "country": "vietnam",
+    "description": "Vietnam's largest island, roughly the size of Singapore, with long pristine beaches, a national park covering 70% of the interior, and some of the freshest seafood in Southeast Asia. A destination to visit before development arrives.",
+    "price_range": null
+  },
+  {
+    "name": "La Veranda Resort Phu Quoc",
+    "category": "hotel",
+    "location": "Duong Dong Beach, Phu Quoc",
+    "country": "vietnam",
+    "description": "Boutique luxury resort on Phu Quoc's Duong Dong Beach, built in French Colonial style with whitewashed louvers, paddle fans, and four-poster beds evoking classic Indochina.",
+    "price_range": "from $260"
+  },
+  {
+    "name": "Sapa",
+    "category": "attraction",
+    "location": "Lao Cai Province",
+    "country": "vietnam",
+    "description": "Northern Vietnam hill town at 5,000 feet in the Hoang Lien Mountains (the 'Tonkinese Alps'), base for trekking to Mount Fansipan (Vietnam's highest peak) and visiting Black Hmong and Red Dao tribal markets and the Sunday Bac Ha market.",
+    "price_range": null
+  },
+  {
+    "name": "Mount Fansipan",
+    "category": "attraction",
+    "location": "Sapa, Lao Cai",
+    "country": "vietnam",
+    "description": "Vietnam's highest peak at 3,143 meters, accessible by trekking from Sapa. Known as the 'Roof of Indochina,' the climb through forest and alpine terrain to the summit is one of Southeast Asia's classic mountain experiences.",
+    "price_range": null
+  }
+]

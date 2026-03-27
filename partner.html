@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Partner With Us — Resort Scout</title>
+  <meta name="description" content="List your eco-resort, hotel, or sustainable property on Resort Scout. Reach eco-conscious travelers planning SE Asia trips across 5 countries.">
+
+  <meta property="og:title" content="Partner With Us — Resort Scout">
+  <meta property="og:description" content="List your property on Resort Scout — 903 curated spots across SE Asia for eco-conscious travelers.">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts: Fraunces (display) + General Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=JetBrains+Mono:wght@600&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- Critical inline fallback -->
+  <style>
+    body { font-family: "General Sans", -apple-system, sans-serif; }
+  </style>
+
+  <!-- Page-specific form styles -->
+  <style>
+    .partner-form {
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    .partner-form__group {
+      margin-bottom: 1.25rem;
+    }
+
+    .partner-form__label {
+      display: block;
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 0.9rem;
+      color: var(--text);
+      margin-bottom: 0.4rem;
+    }
+
+    .partner-form__label--optional::after {
+      content: " (optional)";
+      font-weight: 400;
+      color: var(--text-tertiary);
+    }
+
+    .partner-form__input,
+    .partner-form__select,
+    .partner-form__textarea {
+      width: 100%;
+      padding: 12px 16px;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      color: var(--text);
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-md);
+      transition: border-color 0.2s var(--ease), box-shadow 0.2s var(--ease);
+      box-sizing: border-box;
+    }
+
+    .partner-form__input:focus,
+    .partner-form__select:focus,
+    .partner-form__textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px oklch(0.68 0.12 60 / 0.15);
+    }
+
+    .partner-form__input::placeholder,
+    .partner-form__textarea::placeholder {
+      color: var(--text-tertiary);
+    }
+
+    .partner-form__select {
+      appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23888' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 16px center;
+      padding-right: 40px;
+      cursor: pointer;
+    }
+
+    .partner-form__textarea {
+      min-height: 140px;
+      resize: vertical;
+      line-height: 1.6;
+    }
+
+    .partner-form__submit {
+      display: inline-block;
+      padding: 14px 36px;
+      background: var(--accent);
+      color: var(--primary);
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      border: none;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+      transition: background 0.2s var(--ease), transform 0.2s var(--ease);
+    }
+
+    .partner-form__submit:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .partner-form__note {
+      margin-top: 1rem;
+      font-size: 0.85rem;
+      color: var(--text-tertiary);
+      line-height: 1.5;
+    }
+
+    /* Tier cards */
+    .tier-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .tier-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 2rem 1.5rem;
+      transition: box-shadow 0.2s var(--ease), border-color 0.2s var(--ease);
+    }
+
+    .tier-card:hover {
+      box-shadow: var(--shadow-card-hover);
+      border-color: var(--accent);
+    }
+
+    .tier-card--featured {
+      border-color: var(--accent);
+      position: relative;
+    }
+
+    .tier-card__badge {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--primary);
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 0.7rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+      margin-bottom: 1rem;
+    }
+
+    .tier-card__title {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.25rem;
+    }
+
+    .tier-card__price {
+      font-family: var(--font-body);
+      font-size: 0.85rem;
+      color: var(--text-tertiary);
+      margin-bottom: 1rem;
+    }
+
+    .tier-card__list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .tier-card__list li {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+      padding-left: 1.25rem;
+      position: relative;
+    }
+
+    .tier-card__list li::before {
+      content: "\2713";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .tier-card__list li + li {
+      margin-top: 0.4rem;
+    }
+
+    /* Value prop grid */
+    .value-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .value-card {
+      padding: 1.5rem;
+      background: var(--surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+    }
+
+    .value-card__icon {
+      font-size: 1.5rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .value-card__title {
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 1.05rem;
+      margin-bottom: 0.4rem;
+      color: var(--text);
+    }
+
+    .value-card__text {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+  </style>
+
+  <!-- Dark mode meta -->
+  <meta name="color-scheme" content="light dark">
+</head>
+<body>
+
+  <!-- Skip link (a11y) -->
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" aria-hidden="true"><div class="scroll-progress__bar"></div></div>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">Resort Scout</a>
+      <div class="nav__links">
+        <a href="index.html#countries">Countries</a>
+        <a href="countries/cambodia.html">Cambodia</a>
+        <a href="countries/thailand.html">Thailand</a>
+        <a href="countries/philippines.html">Philippines</a>
+        <a href="countries/vietnam.html">Vietnam</a>
+        <a href="countries/indonesia.html">Indonesia</a>
+        <a href="map.html">Map</a>
+        <a href="about.html">About</a>
+        <a href="partner.html" style="color: var(--accent);">Partner</a>
+      </div>
+      <button class="nav__hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="nav__mobile">
+      <a href="index.html#countries">Countries</a>
+      <a href="countries/cambodia.html">Cambodia</a>
+      <a href="countries/thailand.html">Thailand</a>
+      <a href="countries/philippines.html">Philippines</a>
+      <a href="countries/vietnam.html">Vietnam</a>
+      <a href="countries/indonesia.html">Indonesia</a>
+      <a href="map.html">Map</a>
+      <a href="about.html">About</a>
+      <a href="partner.html" style="color: var(--accent);">Partner</a>
+    </div>
+  </nav>
+
+  <main id="main-content">
+
+  <!-- Hero -->
+  <section class="hero" style="background: linear-gradient(135deg, oklch(0.22 0.04 160), oklch(0.18 0.03 180), oklch(0.15 0.02 200));">
+    <div class="hero__overlay" style="background: linear-gradient(180deg, oklch(0.20 0.04 160 / 0.3) 0%, oklch(0.12 0.02 160 / 0.6) 100%);"></div>
+    <div class="hero__content">
+      <span class="hero__overline fade-up" style="--delay: 0s;">PARTNERSHIPS</span>
+      <h1 class="hero__title fade-up" style="--delay: 0.1s;">List Your Property<br>on Resort Scout</h1>
+      <p class="hero__subtitle fade-up" style="--delay: 0.2s;">Reach travelers who care about sustainable hospitality</p>
+      <a href="#contact" class="hero__cta fade-up" style="--delay: 0.3s;">Get Listed</a>
+    </div>
+  </section>
+
+  <!-- Why Partner -->
+  <section style="padding: var(--section-y) 0;">
+    <div class="container">
+      <span class="section-overline">WHY PARTNER WITH US</span>
+      <h2 class="section-title">Your Property, Our Audience</h2>
+      <div class="value-grid">
+        <div class="value-card fade-up" style="--delay: 0s;">
+          <div class="value-card__icon">🎯</div>
+          <div class="value-card__title">Targeted Audience</div>
+          <div class="value-card__text">Eco-conscious travelers actively planning SE Asia trips. Not casual browsers — people with flights booked and itineraries open.</div>
+        </div>
+        <div class="value-card fade-up" style="--delay: 0.1s;">
+          <div class="value-card__icon">✦</div>
+          <div class="value-card__title">Quality Over Quantity</div>
+          <div class="value-card__text">903 curated spots across 5 countries. Every listing is hand-researched — no scraping, no spam, no pay-to-play clutter.</div>
+        </div>
+        <div class="value-card fade-up" style="--delay: 0.2s;">
+          <div class="value-card__icon">🤖</div>
+          <div class="value-card__title">AI Itinerary Maker</div>
+          <div class="value-card__text">Coming soon: an AI trip planner that recommends your property to travelers based on their interests, budget, and route.</div>
+        </div>
+        <div class="value-card fade-up" style="--delay: 0.3s;">
+          <div class="value-card__icon">🆓</div>
+          <div class="value-card__title">Free Basic Listing</div>
+          <div class="value-card__text">Get listed at no cost. Premium placement and additional features available for properties that want more visibility.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What We Offer — Tiers -->
+  <section style="padding: var(--section-y) 0; background: var(--surface-alt);">
+    <div class="container">
+      <span class="section-overline">LISTING OPTIONS</span>
+      <h2 class="section-title">What We Offer</h2>
+      <div class="tier-grid">
+
+        <div class="tier-card fade-up" style="--delay: 0s;">
+          <div class="tier-card__title">Free Listing</div>
+          <div class="tier-card__price">No cost</div>
+          <ul class="tier-card__list">
+            <li>Property name and location</li>
+            <li>Short description</li>
+            <li>One photo</li>
+            <li>Contact link or website</li>
+            <li>Listed in country and category pages</li>
+          </ul>
+        </div>
+
+        <div class="tier-card tier-card--featured fade-up" style="--delay: 0.1s;">
+          <span class="tier-card__badge">Most Popular</span>
+          <div class="tier-card__title">Featured</div>
+          <div class="tier-card__price">Contact for pricing</div>
+          <ul class="tier-card__list">
+            <li>Priority placement in search results</li>
+            <li>Multiple photos and gallery</li>
+            <li>Direct booking link integration</li>
+            <li>"Featured" badge on listing</li>
+            <li>Highlighted in AI itinerary recommendations</li>
+          </ul>
+        </div>
+
+        <div class="tier-card fade-up" style="--delay: 0.2s;">
+          <div class="tier-card__title">Sponsored</div>
+          <div class="tier-card__price">Contact for pricing</div>
+          <ul class="tier-card__list">
+            <li>Homepage placement</li>
+            <li>Category page banner</li>
+            <li>Custom content or editorial review</li>
+            <li>Priority in AI trip recommendations</li>
+            <li>All Featured benefits included</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section id="contact" style="padding: var(--section-y) 0;">
+    <div class="container">
+      <div class="about__inner" style="max-width: 640px;">
+        <span class="section-overline">GET IN TOUCH</span>
+        <h2 class="section-title">List Your Property</h2>
+        <p style="margin-bottom: 2rem;">Tell us about your property and we'll get back to you with listing options. Free listings are available for all qualifying eco-resorts, hotels, and sustainable hospitality businesses across SE Asia.</p>
+      </div>
+
+      <form class="partner-form" action="https://formspree.io/f/placeholder" method="POST">
+
+        <div class="partner-form__group">
+          <label class="partner-form__label" for="property-name">Property Name</label>
+          <input class="partner-form__input" type="text" id="property-name" name="property_name" placeholder="e.g. Bamboo Retreat Kampot" required>
+        </div>
+
+        <div class="partner-form__group">
+          <label class="partner-form__label" for="country">Country</label>
+          <select class="partner-form__select" id="country" name="country" required>
+            <option value="" disabled selected>Select a country</option>
+            <option value="Cambodia">Cambodia</option>
+            <option value="Thailand">Thailand</option>
+            <option value="Philippines">Philippines</option>
+            <option value="Vietnam">Vietnam</option>
+            <option value="Indonesia">Indonesia</option>
+          </select>
+        </div>
+
+        <div class="partner-form__group">
+          <label class="partner-form__label" for="email">Contact Email</label>
+          <input class="partner-form__input" type="email" id="email" name="email" placeholder="you@yourproperty.com" required>
+        </div>
+
+        <div class="partner-form__group">
+          <label class="partner-form__label partner-form__label--optional" for="website">Website URL</label>
+          <input class="partner-form__input" type="url" id="website" name="website" placeholder="https://yourproperty.com">
+        </div>
+
+        <div class="partner-form__group">
+          <label class="partner-form__label" for="message">Tell Us About Your Property</label>
+          <textarea class="partner-form__textarea" id="message" name="message" placeholder="Describe your property — type of accommodation, sustainability practices, location highlights, what makes it special..." required></textarea>
+        </div>
+
+        <button type="submit" class="partner-form__submit">Submit Application</button>
+
+        <p class="partner-form__note">Form submissions go to our team. We'll respond within 48 hours.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="pipeline-stats">
+    <div class="container">
+      <span class="section-overline">BY THE NUMBERS</span>
+      <h2 class="section-title">Scout Intelligence</h2>
+      <div class="pipeline-grid">
+        <div class="pipeline-stat fade-up" style="--delay: 0s;">
+          <div class="pipeline-stat__number">903</div>
+          <div class="pipeline-stat__label">Scouted Spots</div>
+        </div>
+        <div class="pipeline-stat fade-up" style="--delay: 0.1s;">
+          <div class="pipeline-stat__number">5</div>
+          <div class="pipeline-stat__label">Countries</div>
+        </div>
+        <div class="pipeline-stat fade-up" style="--delay: 0.2s;">
+          <div class="pipeline-stat__number">314</div>
+          <div class="pipeline-stat__label">Service Providers</div>
+        </div>
+        <div class="pipeline-stat fade-up" style="--delay: 0.3s;">
+          <div class="pipeline-stat__number">8</div>
+          <div class="pipeline-stat__label">Categories</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>Resort Scout — SE Asia Eco-Resort & Builder Reconnaissance</p>
+    </div>
+  </footer>
+
+  <!-- Dark mode toggle -->
+  <button class="theme-toggle" aria-label="Toggle dark mode">&#9790;</button>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

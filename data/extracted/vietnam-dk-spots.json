@@ -1,0 +1,933 @@
+[
+  {
+    "name": "Halong Bay",
+    "category": "island",
+    "location": "Quang Ninh Province",
+    "description": "A UNESCO World Heritage Site with more than 2,000 pinnacle-shaped limestone and dolomite outcrops scattered across 580 sq miles of sea. Sailing past the evocatively shaped islets and dramatic caves is a magical experience.",
+    "price_range": null
+  },
+  {
+    "name": "Jade Emperor Pagoda",
+    "category": "temple",
+    "location": "Ho Chi Minh City, District 1",
+    "description": "One of the city's most ornate pagodas, this wonderfully atmospheric small house of worship honors the King of all Heavens. Built by the Cantonese community in 1909, filled with exquisite wood carvings and papier-mâché statues of Buddhist and Taoist deities.",
+    "price_range": null
+  },
+  {
+    "name": "Cao Dai Holy See",
+    "category": "temple",
+    "location": "Tay Ninh Province",
+    "description": "The center of Cao Dai religion, this vast complex draws millions of worshippers. The main attraction is the Great Divine Temple with its unusual mix of Asian and European architectural elements and vivid pink, green, and yellow decor.",
+    "price_range": null
+  },
+  {
+    "name": "Independence Palace",
+    "category": "historical",
+    "location": "Ho Chi Minh City, District 1",
+    "description": "Also known as Reunification Palace, this historic site is a prominent symbol of Vietnam's political history. The interior remains largely unchanged with high corridors, cavernous lobbies, and a basement bunker with radio transmitters and maps.",
+    "price_range": null
+  },
+  {
+    "name": "War Remnants Museum",
+    "category": "museum",
+    "location": "Ho Chi Minh City, District 3",
+    "description": "Located in the former US Information Service building, this museum documents war atrocities with films, pictures, and artifacts from a Vietnamese perspective including military vehicles, weapons, and photographs of torture.",
+    "price_range": null
+  },
+  {
+    "name": "Ben Thanh Market",
+    "category": "market",
+    "location": "Ho Chi Minh City, District 1",
+    "description": "One of the most recognizable landmarks in the city, this huge market was built in 1914 by the French. Home to several hundred stallholders offering merchandise from food and leather goods to clothing, hardware, and livestock.",
+    "price_range": "$"
+  },
+  {
+    "name": "Notre Dame Cathedral",
+    "category": "historical",
+    "location": "Ho Chi Minh City, District 1",
+    "description": "The basilica-style Notre Dame Cathedral is the largest church ever built during the French Empire, completed in 1880 with twin 40-meter spires. Features a statue of the Virgin Mary in front and serves as one of the city's most famous landmarks.",
+    "price_range": null
+  },
+  {
+    "name": "Central Post Office",
+    "category": "historical",
+    "location": "Ho Chi Minh City, District 1",
+    "description": "Designed by French architect Marie-Alfred Foulhoux between 1886 and 1891, this is one of the most attractive buildings in the city. Its interior is vaulted like a railroad station supported by wrought-iron pillars with intricate floor tilework.",
+    "price_range": null
+  },
+  {
+    "name": "Bitexco Financial Tower",
+    "category": "viewpoint",
+    "location": "Ho Chi Minh City, District 1",
+    "description": "A major city landmark with its slender tapered shape and helipad. The Saigon Skydeck on the 49th floor offers panoramic views of the city center and Saigon River from 584 ft (178 m) above ground.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Thien Hau Pagoda",
+    "category": "temple",
+    "location": "Ho Chi Minh City, Cholon",
+    "description": "Built in the early 1800s by the Cantonese congregation, this is one of the most popular and richly embellished temples in the city. Dedicated to Thien Hau, Goddess of the Sea and Patroness of Sailors.",
+    "price_range": null
+  },
+  {
+    "name": "Quan Am Pagoda",
+    "category": "temple",
+    "location": "Ho Chi Minh City, Cholon",
+    "description": "Built by Chinese merchants in 1816, this pagoda honors Quan Am, the Chinese Goddess of Mercy. Set in two parts separated by a street, with an eye-catching roof richly adorned with paintings of saints and carved wooden panels depicting dragons.",
+    "price_range": null
+  },
+  {
+    "name": "Binh Tay Market",
+    "category": "market",
+    "location": "Ho Chi Minh City, Cholon",
+    "description": "This huge marketplace in Chinatown is a pagoda-style tribute to trade. Primarily a wholesale market, it is less touristy than Ben Thanh Market and has a wide range of items from medicinal herbs and toys to tailors and mechanics.",
+    "price_range": "$"
+  },
+  {
+    "name": "Cu Chi Tunnels",
+    "category": "historical",
+    "location": "Cu Chi, Ho Chi Minh City",
+    "description": "An elaborate network of tunnels used by the Viet Cong during the Vietnam War. The guided tour includes a briefing room with maps, faux booby traps, and narrow tunnels that visitors can explore, with restored underground chambers.",
+    "price_range": "$"
+  },
+  {
+    "name": "Vung Tau",
+    "category": "beach",
+    "location": "Ba Ria-Vung Tau Province",
+    "description": "A peninsula town once a pristine beach resort known by the French as Cap St Jacques. Features two main beaches: Bai Truoc (Front Beach) with expensive hotels and Bai Sau (Back Beach) with wider accommodations options.",
+    "price_range": null
+  },
+  {
+    "name": "Ho Coc Beach",
+    "category": "beach",
+    "location": "Ba Ria-Vung Tau Province",
+    "description": "A relatively secluded 3-mile stretch of clean white sand studded with massive boulders adjacent to the Binh Chau-Phuoc Buu Nature Reserve. Trees come right up to the beach with several trails leading into wooded areas.",
+    "price_range": "$"
+  },
+  {
+    "name": "Binh Chau Hot Springs",
+    "category": "attraction",
+    "location": "Ba Ria-Vung Tau Province",
+    "description": "More than 100 natural mineral-rich hot springs with therapeutic properties. Features public and private hot spring baths, therapeutic mud baths, a water park, golf course, and tennis courts.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Cat Tien National Park",
+    "category": "national-park",
+    "location": "Dong Nai Province",
+    "description": "One of the most biologically diverse reserves in Vietnam, covering 277 sq miles. Home to more than 1,600 plant varieties, elephants, deer, and over 360 species of birds. Popular adventure destination with trekking routes through primary rain forest.",
+    "price_range": "$"
+  },
+  {
+    "name": "Can Gio Nature Park",
+    "category": "national-park",
+    "location": "Ho Chi Minh City",
+    "description": "A large mangrove forest nature reserve regarded as the 'green lungs' of Ho Chi Minh City. Wetlands, mud flats, and salt marshes support 200 animal species including spotbilled pelicans, saltwater crocodiles, and several thousand wild macaques.",
+    "price_range": "$"
+  },
+  {
+    "name": "Can Tho Floating Markets",
+    "category": "market",
+    "location": "Can Tho",
+    "description": "Can Tho is central for at least two floating markets that provide a glimpse into a unique commercial culture. Traders paddle from boat to boat selling produce amid a traffic jam of sampans. Cai Rang is the closest and largest, 4 miles southwest of the city.",
+    "price_range": "$"
+  },
+  {
+    "name": "Cai Be Floating Market",
+    "category": "market",
+    "location": "Tien Giang Province, near Vinh Long",
+    "description": "About an hour from Vinh Long by boat, this floating market is both wholesale and retail, with large boats selling to merchants and small boats serving householders. Open early morning, best visited around 6am when at its busiest.",
+    "price_range": "$"
+  },
+  {
+    "name": "Con Dao Islands",
+    "category": "island",
+    "location": "Ba Ria-Vung Tau Province",
+    "description": "A cluster of 16 islands 62 miles off the southern coast of Vietnam. Features remarkable dense jungles, wildlife, and beaches in one of the most astounding destinations in Vietnam. The national park covers 154 sq miles of the archipelago including pristine coral reefs.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Con Dao National Park",
+    "category": "national-park",
+    "location": "Con Dao Islands",
+    "description": "Covering a massive portion of the Con Dao archipelago, this park is renowned for its large population of visiting sea turtles which lay eggs between April and September. Home to over 1,300 aquatic species, dolphins, and dugongs.",
+    "price_range": "$"
+  },
+  {
+    "name": "Phu Quoc Island",
+    "category": "island",
+    "location": "Kien Giang Province",
+    "description": "An island about 31 miles long in the Gulf of Thailand with some of the most placid and clear waters in coastal Vietnam. Known for alluring white sand beaches including Bai Sao near the southern tip, and excellent snorkeling and diving around the An Thoi islands.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Bai Sao Beach",
+    "category": "beach",
+    "location": "Phu Quoc Island",
+    "description": "Star Beach (Bai Sao) near the southern tip of Phu Quoc on the sheltered east coast. The water is unbelievably clear and the curved beach stretches for miles. One of the best beaches on the island.",
+    "price_range": null
+  },
+  {
+    "name": "Bai Truong (Long Beach)",
+    "category": "beach",
+    "location": "Phu Quoc Island",
+    "description": "Along the southwest shore, Bai Truong is the best-known beach on Phu Quoc, lined by many hotels offering wonderful sunset views. Most tourist facilities on the island are concentrated here.",
+    "price_range": null
+  },
+  {
+    "name": "Phu Quoc National Park",
+    "category": "national-park",
+    "location": "Phu Quoc Island",
+    "description": "Almost 70 percent of the main island, covered with tropical forest, waterfalls, and peaks. Features hiking trails, scenic pools at the southern end, and the Khu Tuong black pepper plantation nearby.",
+    "price_range": "$"
+  },
+  {
+    "name": "Nha Trang",
+    "category": "beach",
+    "location": "Khanh Hoa Province",
+    "description": "Vietnam's primary beach resort with a fine municipal beach almost 4 miles long sheltered by headlands. The coastline has dozens of fine beaches, several good for surfing November to March, with nearby dive sites on offshore islands.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Po Nagar Cham Towers",
+    "category": "temple",
+    "location": "Nha Trang, Khanh Hoa Province",
+    "description": "One of the most important Cham sites in Vietnam, dating to the 8th century. Dedicated to goddess Yang Ino Po Nagar, four of the original eight towers remain standing. The North Tower built in 817 is the most impressive, housing an image of Hindu goddess Uma.",
+    "price_range": "$"
+  },
+  {
+    "name": "Long Son Pagoda",
+    "category": "temple",
+    "location": "Nha Trang, Khanh Hoa Province",
+    "description": "The most revered pagoda in Nha Trang, sitting on the summit of Trai Thuy Hill. Features a giant white seated Buddha from the 1960s reached via 150 steep steps, with panoramic views over Nha Trang from the top.",
+    "price_range": null
+  },
+  {
+    "name": "Hon Mun Island",
+    "category": "dive-site",
+    "location": "Nha Trang, Khanh Hoa Province",
+    "description": "Renowned for the best snorkeling in the Nha Trang archipelago due to large number of coral reefs. The place to see a wide variety of tropical sealife. Home to 350 species of coral.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Whale Island (Hon Ong)",
+    "category": "island",
+    "location": "Nha Trang area, Khanh Hoa Province",
+    "description": "An isolated, pristine island sheltered by Van Phong Bay known for fine diving and good swimming, windsurfing, and kayaking. A secluded spot where you can sometimes spot humpback whales.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Thap Ba Hot Springs",
+    "category": "attraction",
+    "location": "Nha Trang, Khanh Hoa Province",
+    "description": "Locals and visitors gather to relax in hot, muddy waters full of sodium silicate chloride thought beneficial for arthritis. Features mud baths, mineral water swimming pools, and various water massage therapies.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Doc Let Beach",
+    "category": "beach",
+    "location": "Nha Trang area, Khanh Hoa Province",
+    "description": "Still relatively untouched by tourism, Doc Let is a magnificent white-sand beach. Jungle Beach, popular with backpackers, is a short motorbike ride away.",
+    "price_range": "$"
+  },
+  {
+    "name": "Dai Lanh Beach",
+    "category": "beach",
+    "location": "Nha Trang area, Khanh Hoa Province",
+    "description": "At the northern end of a long sandy peninsula, Dai Lanh is an idyllic, practically deserted beach mostly surrounded by mountains. Features clear, calm water offering safe swimming conditions.",
+    "price_range": null
+  },
+  {
+    "name": "Cham Islands",
+    "category": "dive-site",
+    "location": "Hoi An, Quang Nam Province",
+    "description": "A group of islands off the coast of Hoi An that teem with coral and tropical fish. Offers excellent scuba diving, snorkeling, and great views from the beach at Cua Dai.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Dalat",
+    "category": "attraction",
+    "location": "Lam Dong Province",
+    "description": "A cool hill station at 1,500 m elevation that draws tens of thousands of Vietnamese honeymooners. Known for clean air, beautiful scenery, fresh produce, wine, and local crafts. A short drive away are several impressive waterfalls.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Xuan Huong Lake",
+    "category": "attraction",
+    "location": "Dalat, Lam Dong Province",
+    "description": "A crescent-shaped lake right in the town center created by a dam in 1919. Once called Le Grand Lac by the French, popular for paddling in swan-shaped pedal-boats. The 4-mile shore passes the town's Flower Gardens.",
+    "price_range": null
+  },
+  {
+    "name": "Hang Nga (Crazy House)",
+    "category": "attraction",
+    "location": "Dalat, Lam Dong Province",
+    "description": "A striking guesthouse built first of wood and wire then covered with concrete to form a treehouse. Features giant toadstools, oversized cobwebs, tunnels, and ladders creating a surreal architectural experience open to visitors.",
+    "price_range": "$"
+  },
+  {
+    "name": "Datanla Falls",
+    "category": "waterfall",
+    "location": "Dalat, Lam Dong Province",
+    "description": "Set in pine-forested hills to the southwest of Dalat, these falls tumble down a ravine in two cascades. A popular destination with Vietnamese tourists, reachable by walking 15 minutes from Highway 20 or via roller coaster.",
+    "price_range": "$"
+  },
+  {
+    "name": "Dambri Falls",
+    "category": "waterfall",
+    "location": "South Central Vietnam, near Dalat",
+    "description": "The most spectacular falls in South Central Vietnam, where water cascades down a 295-ft (90-m) drop. Features an elevator for the steep descent and a small lake above the falls with boat rides available.",
+    "price_range": "$"
+  },
+  {
+    "name": "Lak Lake",
+    "category": "attraction",
+    "location": "Dak Lak Province",
+    "description": "A large, serene freshwater lake located in the scenic Dak Lak Plateau, once a favorite retreat of Emperor Bao Dai who built a hunting lodge on its banks. Surrounded by Mnong minority villages and offering stunning views.",
+    "price_range": "$"
+  },
+  {
+    "name": "Yok Don National Park",
+    "category": "national-park",
+    "location": "Dak Lak Province",
+    "description": "The largest of Vietnam's national parks, covering almost 470 sq miles along the Cambodian frontier. Home to leopards, tigers, and wild elephants, with 89 mammal species and the most remote Cham tower at Thap Yang Prong.",
+    "price_range": "$"
+  },
+  {
+    "name": "Mui Ne Beach",
+    "category": "beach",
+    "location": "Binh Thuan Province",
+    "description": "A 12-mile strip of palm-shaded white sand curving from east of Phan Thiet to the small fishing village of Mui Ne. World-renowned for kitesurfing and windsurfing due to nearly constant breezes between November and March.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Mui Ne Sand Dunes",
+    "category": "attraction",
+    "location": "Binh Thuan Province",
+    "description": "Enormous red and white sand dunes on the fringes of the Mui Ne resort. Popular for sand-sledding where visitors rent plastic sleds. A unique geological wonder set against the coast.",
+    "price_range": "$"
+  },
+  {
+    "name": "Po Klong Garai",
+    "category": "temple",
+    "location": "Phan Rang-Thap Cham, Ninh Thuan Province",
+    "description": "A group of three remarkably well-preserved brick Cham temple-towers built in the 13th century by King Jaya Simhavarman III on a hilltop. Features inscriptions in Cham script and hosts traditional music and folk dancing during the Kate Festival.",
+    "price_range": "$"
+  },
+  {
+    "name": "Hoi An Old Quarter",
+    "category": "neighborhood",
+    "location": "Hoi An, Quang Nam Province",
+    "description": "A UNESCO World Heritage Site reflecting both indigenous and foreign influences with well-preserved traditional Chinese and French architecture. Features ornate Chinese pagodas, ancient tea houses, and long narrow tube houses.",
+    "price_range": "$"
+  },
+  {
+    "name": "Japanese Covered Bridge",
+    "category": "historical",
+    "location": "Hoi An, Quang Nam Province",
+    "description": "One of Hoi An's most prominent landmarks, this rust-colored bridge was constructed in 1593 by the Japanese trading community. A roofed bridge combining grace and strength, it links the art galleries of Tran Phu Street with the western part of town.",
+    "price_range": null
+  },
+  {
+    "name": "Cua Dai Beach",
+    "category": "beach",
+    "location": "Hoi An, Quang Nam Province",
+    "description": "A white sand beach 3 miles east of Hoi An, most easily reached by cycling down Cua Dai Road. Looks out onto the Cham Islands archipelago. Attractive hotels line the route and front the beach.",
+    "price_range": null
+  },
+  {
+    "name": "An Bang Beach",
+    "category": "beach",
+    "location": "Hoi An, Quang Nam Province",
+    "description": "A larger beach north of Cua Dai with relatively unspoiled white sand. Offers excellent seafood restaurants and views of the Cham Islands. Great for a cocktail at sunset.",
+    "price_range": null
+  },
+  {
+    "name": "My Son",
+    "category": "historical",
+    "location": "Quang Nam Province",
+    "description": "The religious and political capital of the Champa Kingdom between the 4th and 13th centuries, containing spectacular temple ruins surrounded by mountains. A UNESCO World Heritage Site with traces of around 70 temples.",
+    "price_range": "$"
+  },
+  {
+    "name": "Hue Citadel",
+    "category": "historical",
+    "location": "Hue, Thua Thien Hue Province",
+    "description": "Built between 1805 and 1832, the vast Citadel formed the capital of the Nguyen Dynasty until 1945. A UNESCO World Heritage Site comprising three concentric enclosures with palaces, temples, massive ramparts, bastions, and moats.",
+    "price_range": "$"
+  },
+  {
+    "name": "Thai Hoa Palace",
+    "category": "historical",
+    "location": "Hue, Thua Thien Hue Province",
+    "description": "Originally built by Emperor Gia Long in 1805, the splendid Hall of Supreme Harmony housed the throne room of the Nguyen emperors. The most impressive of Hue's remaining palaces, beautifully restored with 80 red lacquered columns decorated with golden dragons.",
+    "price_range": null
+  },
+  {
+    "name": "Thien Mu Pagoda",
+    "category": "temple",
+    "location": "Hue, Thua Thien Hue Province",
+    "description": "An iconic symbol of Hue rising on a bluff above the Perfume River. Founded in 1601, dominated by a seven-story octagonal tower. Features a massive bronze bell cast in 1710 weighing over 4,409 lb, audible at least 6 miles away.",
+    "price_range": null
+  },
+  {
+    "name": "Royal Tombs of Hue",
+    "category": "historical",
+    "location": "Hue, Thua Thien Hue Province",
+    "description": "Seven elaborate mausoleums of the Nguyen emperors scattered across scenic countryside south of Hue, set in delightful gardens. Includes the supremely elegant Tomb of Tu Duc with lotus ponds and frangipani trees.",
+    "price_range": "$"
+  },
+  {
+    "name": "Dong Ba Market",
+    "category": "market",
+    "location": "Hue, Thua Thien Hue Province",
+    "description": "Hue's bustling covered market located north of the Perfume River near the Citadel. A popular local shopping center with stalls overflowing with fresh produce, fish, clothing, toys, and handicrafts.",
+    "price_range": "$"
+  },
+  {
+    "name": "Perfume River",
+    "category": "scenic-route",
+    "location": "Hue, Thua Thien Hue Province",
+    "description": "One of the main highlights of visiting Hue is a boat ride along Song Huong or the Perfume River. The slow-winding river is extraordinarily beautiful with reflections of the Citadel, pagodas, towers, and scenic countryside.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Museum of Cham Sculpture",
+    "category": "museum",
+    "location": "Danang",
+    "description": "Founded in 1915, this museum showcases the world's finest collection of Cham sculpture including altars, sandstone pieces, busts of Hindu gods, and carvings from the Ramayana epic dating from the 7th to 13th century.",
+    "price_range": "$"
+  },
+  {
+    "name": "Marble Mountains",
+    "category": "cave",
+    "location": "Danang",
+    "description": "A group of five marble peaks riddled with caves and fissures containing Buddhist shrines and Hindu grottoes. The main formation Thuy Son can be ascended via steep steps with cave temples including the cathedral-like Huyen Khong Cave.",
+    "price_range": "$"
+  },
+  {
+    "name": "Ba Na Hill Station",
+    "category": "attraction",
+    "location": "Danang",
+    "description": "A former French hill station at 4,593 ft (1,400 m) altitude with a world-record cable car, amusement park, and hiking trails. Features the iconic Cau Vang (Golden Bridge) held aloft by giant stone hands with panoramic mountain views.",
+    "price_range": "$$"
+  },
+  {
+    "name": "China Beach (My Khe)",
+    "category": "beach",
+    "location": "Danang",
+    "description": "Long stretches of white sandy shore between Danang and the Marble Mountains, famous as a US forces R&R center during the Vietnam War. Popular today for surfing and swimming in summer.",
+    "price_range": null
+  },
+  {
+    "name": "Bach Ma National Park",
+    "category": "national-park",
+    "location": "Hue-Danang border",
+    "description": "A 145 sq mile forested national park at 4,757 ft elevation established as a French hill station in the 1930s. Home to 2,140 plant species, 130 mammal species, and 363 bird species including the Edward's pheasant. Features waterfalls and hiking trails.",
+    "price_range": "$"
+  },
+  {
+    "name": "Lang Co Beach",
+    "category": "beach",
+    "location": "Thua Thien Hue Province",
+    "description": "An idyllic narrow spit of pristine white sand dividing a gleaming saltwater lagoon from the South China Sea. Miles of palm-fringed sand with aquamarine lagoon waters, several resorts, and excellent seafood.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Phong Nha-Ke Bang National Park",
+    "category": "cave",
+    "location": "Quang Binh Province",
+    "description": "A UNESCO World Heritage Site with the world's largest cave system. Features Phong Nha Cave extending miles into the hills, Thien Duong (Paradise Cave), and Son Doong (Mountain River Cave). Accessible by sampan boats.",
+    "price_range": "$"
+  },
+  {
+    "name": "Son Doong Cave",
+    "category": "cave",
+    "location": "Quang Binh Province",
+    "description": "The largest and one of the most beautiful caves in the world, located within Phong Nha-Ke Bang National Park. Some 4 miles long, 655 ft high, and 490 ft wide with underground rivers, mirror-smooth lakes, and the world's largest stalagmites. Only 700 visitors allowed per year.",
+    "price_range": "$$$"
+  },
+  {
+    "name": "Vinh Moc Tunnels",
+    "category": "historical",
+    "location": "Quang Tri Province",
+    "description": "Some of the most resilient tunnels built in Vietnam, occupied by hundreds of people between 1968 and 1972. Unlike Cu Chi, these were intended for long-term habitation with family rooms, a hospital, and meeting hall over three levels.",
+    "price_range": "$"
+  },
+  {
+    "name": "Khe Sanh Combat Base",
+    "category": "historical",
+    "location": "Quang Tri Province",
+    "description": "Site of one of the most ferocious battles of the Vietnam War in 1968. Today features a small museum with American weaponry and vehicles. The drive along Highway 9 past statues and plaques is part of the Central Vietnam experience.",
+    "price_range": "$"
+  },
+  {
+    "name": "Temple of Literature",
+    "category": "temple",
+    "location": "Hanoi, Ba Dinh District",
+    "description": "The oldest and possibly finest architectural complex in Hanoi, Van Mieu was established in 1070 during the Ly Dynasty. Remarkably well preserved and modeled on the Temple of Confucius in China, it served as Vietnam's first university for over 700 years.",
+    "price_range": "$"
+  },
+  {
+    "name": "Hoan Kiem Lake",
+    "category": "attraction",
+    "location": "Hanoi, Hoan Kiem District",
+    "description": "Situated in the heart of Hanoi, this legendary lake is home to Den Ngoc Son (Jade Mountain Temple) accessible by a bright red arched wooden bridge. One of the city's most popular venues filled with couples, Tai Chi practitioners, and chess players.",
+    "price_range": null
+  },
+  {
+    "name": "Old Quarter (Hanoi)",
+    "category": "neighborhood",
+    "location": "Hanoi",
+    "description": "The oldest and most lively commercial district in Hanoi dating to the 13th century, nicknamed the 36 Streets with each street specializing in a particular product. Features historic charm with narrow alleys packed with small shops, restaurants, and ancient tube houses.",
+    "price_range": null
+  },
+  {
+    "name": "Dong Xuan Market",
+    "category": "market",
+    "location": "Hanoi, Old Quarter",
+    "description": "The oldest and largest covered market in Hanoi, a bustling three-story structure packed with clothing, household goods, fresh vegetables, meat and fish, and varieties of rice. Dating from the late 19th century.",
+    "price_range": "$"
+  },
+  {
+    "name": "Thang Long Water Puppet Theatre",
+    "category": "attraction",
+    "location": "Hanoi, Hoan Kiem District",
+    "description": "Possibly the best place in the country to see traditional water puppetry, or roi nuoc. Master puppeteers use dramatic music and special effects including smoke and water-spraying dragon puppets. Five performances daily.",
+    "price_range": "$"
+  },
+  {
+    "name": "Ho Chi Minh Mausoleum",
+    "category": "historical",
+    "location": "Hanoi, Ba Dinh District",
+    "description": "An imposing heavy grey structure built of stone quarried from the Marble Mountains, forming Ho Chi Minh's final resting place. An important pilgrimage site for many Vietnamese where the embalmed leader lies in a chilled, dim room.",
+    "price_range": null
+  },
+  {
+    "name": "One Pillar Pagoda",
+    "category": "temple",
+    "location": "Hanoi, Ba Dinh District",
+    "description": "Constructed by Emperor Ly Thai Tong in AD 1049, this iconic wooden pagoda is built on a single stone pillar standing in an elegant lotus pond. Symbolizes purity like a lotus flower blossoming in a muddy pond.",
+    "price_range": null
+  },
+  {
+    "name": "Imperial Citadel of Thang Long",
+    "category": "historical",
+    "location": "Hanoi, Ba Dinh District",
+    "description": "A UNESCO World Heritage Site, the capital for almost 800 years. Features the imposing Doan Mon Gate with five archways, a sophisticated waterway system, beautifully sculpted dragon balustrades, and an archaeological dig on the west side.",
+    "price_range": "$"
+  },
+  {
+    "name": "Hoa Lo Prison Museum",
+    "category": "museum",
+    "location": "Hanoi, Hoan Kiem District",
+    "description": "The infamous Hoa Lo Prison built by the French in 1896, notorious during the Vietnam War as a place of incarceration for US pilots who nicknamed it the Hanoi Hilton. Features shackles, torture instruments, and the old sewer system through which prisoners escaped.",
+    "price_range": "$"
+  },
+  {
+    "name": "Museum of Ethnology",
+    "category": "museum",
+    "location": "Hanoi, Cau Giay District",
+    "description": "Offers informative displays on Vietnam's many ethnic groups. Features elaborate highland costumes, musical instruments, and extensive grounds with examples of minority buildings from the Central Highlands. Serves as a research center for Vietnam's 54 ethnic groups.",
+    "price_range": "$"
+  },
+  {
+    "name": "Ho Tay (West Lake)",
+    "category": "attraction",
+    "location": "Hanoi",
+    "description": "The larger of two beautiful lakes west of Hanoi, with a circumference of about 10.5 miles. Home to Hanoi's sailing club and the city's oldest pagoda, Tran Quoc. Increasingly upscale with luxury hotels, high-end restaurants, and chic boutiques along its shores.",
+    "price_range": null
+  },
+  {
+    "name": "Tran Quoc Pagoda",
+    "category": "temple",
+    "location": "Hanoi, West Lake",
+    "description": "The city's oldest pagoda, established alongside the Red River during the reign of Ly Nam De in the 6th century and moved to its current island location during the 17th century. Beautifully reflected in the tranquil waters of Ho Tay at dusk.",
+    "price_range": null
+  },
+  {
+    "name": "Thay Pagoda",
+    "category": "temple",
+    "location": "Ha Tay Province, near Hanoi",
+    "description": "Dedicated to the Thich Ca Buddha and named for 12th-century monk Tu Dao Hanh, master water puppeteer. Renowned for more than 100 religious statues including two giant clay guardians weighing over 1,000 kg each. Hosts water puppet shows during its annual festival.",
+    "price_range": "$"
+  },
+  {
+    "name": "Perfume Pagoda",
+    "category": "temple",
+    "location": "Ha Nam Province, near Hanoi",
+    "description": "One of Vietnam's most spectacular sights, a complex of around 30 Buddhist shrines nestled in forested limestone cliffs on Fragrant Vestige Mountain. Accessible by a fleet of rowboats along the scenic Suoi Yen River. Major pilgrimage site.",
+    "price_range": "$"
+  },
+  {
+    "name": "Duong Lam Ancient Village",
+    "category": "neighborhood",
+    "location": "Ha Tay Province, near Hanoi",
+    "description": "A 1,200-year-old ancient village with traditional houses up to 400 years old, stone arches, courtyards, narrow alleyways, and picturesque ponds. Features a communal house, pagodas, and temples to regional kings Phung Hung and Ngo Quyen.",
+    "price_range": null
+  },
+  {
+    "name": "Sapa",
+    "category": "viewpoint",
+    "location": "Lao Cai Province",
+    "description": "Perched at 5,250 ft on the eastern slopes of the Hoang Lien Mountains, Sapa offers cascading rice terraces and lush vegetation. A summer retreat with cool climate, fresh air, stunning views, and a melting pot of highland Indigenous peoples.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Mount Fansipan",
+    "category": "viewpoint",
+    "location": "Lao Cai Province, Sapa",
+    "description": "Vietnam's highest peak at 10,300 ft (3,140 m), covered in lush subtropical vegetation and temperate forest. Accessible by cable car from Sapa. Popular with trekkers for two-day hikes with panoramic mountain views.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Thac Bac (Silver Waterfall)",
+    "category": "waterfall",
+    "location": "Lao Cai Province, Sapa",
+    "description": "A powerful 330-ft (100-m) high cascade about 9 miles northwest of Sapa on the road to Tram Ton Pass. A magnificent sight attracting many visitors, with market stalls nearby selling fresh fruit.",
+    "price_range": null
+  },
+  {
+    "name": "Bac Ha Sunday Market",
+    "category": "market",
+    "location": "Lao Cai Province",
+    "description": "A colorful weekly highland market drawing diverse Indigenous peoples including Dao, Tay, Thai, Nung, and Flower Hmong from surrounding mountains. Items sold include bush meat, vegetables, fruits, spices, and exquisitely embroidered goods.",
+    "price_range": null
+  },
+  {
+    "name": "Ba Be National Park",
+    "category": "national-park",
+    "location": "Bac Kan Province",
+    "description": "Set in a remote upland region, this park is centered on three linked lakes forming the country's largest freshwater lake area. Dominated by dramatic limestone peaks, waterfalls, and grottos, with François langurs and Tonkin snub-nosed monkeys.",
+    "price_range": "$"
+  },
+  {
+    "name": "Thac Ban Gioc",
+    "category": "waterfall",
+    "location": "Cao Bang Province",
+    "description": "Vietnam's largest waterfall, straddling the China-Vietnamese border about 56 miles northeast of Cao Bang. A spectacular sight with jade-green pools beneath the cascades. A police pass is required to visit the area.",
+    "price_range": null
+  },
+  {
+    "name": "Cat Ba Island",
+    "category": "island",
+    "location": "Hai Phong Province",
+    "description": "The largest island in a scenic archipelago of more than 350 islets. Features waterfalls, freshwater lakes, mangrove swamps, hills, and coral reefs. Cat Ba National Park, covering nearly half the island, has rugged limestone outcrops, lakes, caves, and thick mangroves.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Cat Ba National Park",
+    "category": "national-park",
+    "location": "Hai Phong Province",
+    "description": "Established in 1986 to safeguard Cat Ba Island's varied habitats, with over 800 flora species. Home to wild boars, deer, macaques, and the endangered Cat Ba langur estimated at only 50 animals. Features treks and camping.",
+    "price_range": "$"
+  },
+  {
+    "name": "Bai Tu Long Bay",
+    "category": "island",
+    "location": "Quang Ninh Province",
+    "description": "An island-peppered coastal water stretch just as spectacular as Halong Bay but less crowded and more pristine. Features hundreds of karst outcrops, uninhabited islets, lovely beaches including Minh Chau on Quan Lan island.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Cuc Phuong National Park",
+    "category": "national-park",
+    "location": "Ninh Binh Province",
+    "description": "Vietnam's first national park established in 1962, covering 86 sq miles of primary tropical forest. Home to over 100 mammal and reptile species and 300 bird types. Features the Endangered Primate Rescue Center with langur, gibbon, and loris.",
+    "price_range": "$"
+  },
+  {
+    "name": "Mai Chau Valley",
+    "category": "scenic-route",
+    "location": "Hoa Binh Province",
+    "description": "A charming, fertile valley surrounded by foothills dotted with green rice paddies and stilt-house villages. Home to White Thai ethnic minority offering homestay facilities. Features trekking, cycling, and traditional music and dancing performances.",
+    "price_range": "$"
+  },
+  {
+    "name": "Ninh Binh / Tam Coc",
+    "category": "scenic-route",
+    "location": "Ninh Binh Province",
+    "description": "Often promoted as Vietnam's 'Halong Bay on Land' where karst outcrops rise majestically from a sea of green rice fields. A three-hour rowboat tour passes through three long caves in a stunning watery landscape.",
+    "price_range": "$"
+  },
+  {
+    "name": "Hoa Lu",
+    "category": "historical",
+    "location": "Ninh Binh Province",
+    "description": "The historic site of Vietnam's first independent capital, established in AD 968 by Emperor Tien Hoang De. Features impressive royal temple complexes set around a picturesque lake, mostly ruins but still atmospheric.",
+    "price_range": "$"
+  },
+  {
+    "name": "Dong Van Karst Plateau Geopark",
+    "category": "viewpoint",
+    "location": "Ha Giang Province",
+    "description": "Vietnam's first UNESCO global geopark with unforgettable landscapes in the country's northernmost province. Limestone peaks rise to an average of 4,920 ft with spectacular views from Heaven's Gate and along the Ma Phi Leng Pass.",
+    "price_range": null
+  },
+  {
+    "name": "Dien Bien Phu",
+    "category": "historical",
+    "location": "Dien Bien Province",
+    "description": "Famous for the decisive 1954 battle where Viet Minh forces defeated the French, ending French colonialism. Features a museum with weapons and dioramas, the Martyrs' Cemetery, Hill A1 with French bunker, and a 120-ton bronze victory monument.",
+    "price_range": null
+  },
+  {
+    "name": "Hang Dau Go (Hidden Timber Cave)",
+    "category": "cave",
+    "location": "Halong Bay, Quang Ninh Province",
+    "description": "One of the most famous and beautiful caves in Halong Bay, named 'Cave of Marvels' by the French. Located on Dau Go Island with three chambers of strangely formed stalactites and stalagmites enchantingly lit with colored floodlights.",
+    "price_range": null
+  },
+  {
+    "name": "Hang Sung Sot (Cave of Awe)",
+    "category": "cave",
+    "location": "Halong Bay, Quang Ninh Province",
+    "description": "The most visited cave in Halong Bay, located on Bo Hon Island. Features three chambers with fascinating rock formations including a large phallus-shaped rock, a Buddha, and a tortoise. Leads to a vantage point with great views of the bay.",
+    "price_range": null
+  },
+  {
+    "name": "Quy Nhon",
+    "category": "beach",
+    "location": "Binh Dinh Province",
+    "description": "A large port town with a broad swathe of beach offering an authentic Vietnam experience without tourist hassle. Features the Thap Doi Cham twin towers, ancient Cham temples, and better beaches 3 miles south including Quy Hoa Beach.",
+    "price_range": "$"
+  },
+  {
+    "name": "Sa Huynh",
+    "category": "beach",
+    "location": "Quang Ngai Province",
+    "description": "A small fishing port with palm-fringed beach, salt pans, and laid-back atmosphere. Site of the pre-Champa Sa Huynh culture from 2,000 years ago. Great for seafood with a relatively deserted beach and waves good for surfing.",
+    "price_range": "$"
+  },
+  {
+    "name": "Thap Poshanu",
+    "category": "temple",
+    "location": "Phan Thiet, Binh Thuan Province",
+    "description": "The southernmost collection of Cham religious buildings, located 4 miles from Phan Thiet on a hill overlooking the town. Three sanctuary towers with other structures dating back to the 8th century AD, among the oldest Cham archaeological remnants.",
+    "price_range": "$"
+  },
+  {
+    "name": "Monkey Mountain (Son Tra)",
+    "category": "viewpoint",
+    "location": "Danang",
+    "description": "The peninsula northeast of Danang offering the best views in the area from its 2,273-ft peak. Features the 18th-century Linh Ung Pagoda with a 220-ft Lady Buddha statue, reportedly the tallest goddess statue in Southeast Asia. Home to rare red-shanked Douc langurs.",
+    "price_range": null
+  },
+  {
+    "name": "Suoi Voi (Elephant Springs)",
+    "category": "attraction",
+    "location": "Thua Thien Hue Province",
+    "description": "A wonderful bathing spot named after a huge rock resembling an elephant, set against the thickly jungled peaks of the Truong Son Range. Features large boulders, tree-filled surroundings, and refreshing natural pools. Popular with locals as a weekend destination.",
+    "price_range": "$"
+  },
+  {
+    "name": "Thuan An Beach",
+    "category": "beach",
+    "location": "Hue, Thua Thien Hue Province",
+    "description": "One of the best beaches in the Hue region at the northern end of a long thin island. Features white sand flanked by tall coconut palms, washed by calm lagoon waters on one side and the South China Sea on the other. Ideal cycling day trip from Hue.",
+    "price_range": null
+  },
+  {
+    "name": "Pu Luong Nature Reserve",
+    "category": "national-park",
+    "location": "Thanh Hoa Province",
+    "description": "Away from most tourists' radar, a spectacular area of rich forests and rice terraces 30 miles from Mai Chau Valley. Features diverse landscapes, flora and fauna. Trek mountainous paths, swim in rivers, or visit traditional markets of White Thai and Muong people.",
+    "price_range": "$"
+  },
+  {
+    "name": "Ben Tre",
+    "category": "scenic-route",
+    "location": "Ben Tre Province",
+    "description": "A riverside town famous for coconut candy with vast plantations and a quiet promenade great for strolling or cycling. Explore surrounding countryside with coconut plantations and villages by small boat or bicycle for authentic Mekong Delta life.",
+    "price_range": "$"
+  },
+  {
+    "name": "Chau Doc",
+    "category": "attraction",
+    "location": "An Giang Province",
+    "description": "A bustling border town where life centers on the water with stilt and floating houses. Features an exceptionally busy riverside market, Sam Mountain with temples and grottos, and the Tra Su Bird Sanctuary 15 miles west.",
+    "price_range": "$"
+  },
+  {
+    "name": "Ha Tien",
+    "category": "attraction",
+    "location": "Kien Giang Province",
+    "description": "One of the more attractive Delta towns overlooking the Gulf of Thailand, surrounded by dramatic limestone promontories. Features Buddhist cave temples at Thach Dong, the Mac Tombs, and the secluded beach resort of Hon Chong 18 miles southeast.",
+    "price_range": "$"
+  },
+  {
+    "name": "Tra Su Bird Sanctuary",
+    "category": "national-park",
+    "location": "An Giang Province",
+    "description": "A huge bird sanctuary 15 miles west of Chau Doc and habitat for a large number of wading birds. Travel through the park mostly by boat. Best visited September to November when bird populations are at their peak.",
+    "price_range": "$"
+  },
+  {
+    "name": "Bac Lieu Bird Sanctuary",
+    "category": "national-park",
+    "location": "Bac Lieu Province",
+    "description": "About 3 miles south of Bac Lieu town, with mangrove forests home to more than 50 bird species. Features large, beautiful flocks of white herons as the main attraction. Best visited July to December when bird populations peak.",
+    "price_range": "$"
+  },
+  {
+    "name": "Yen Tu Pilgrimage Sites",
+    "category": "temple",
+    "location": "Quang Ninh Province",
+    "description": "The Holy Mountain Yen Tu at 3,477 ft has over 800 religious structures built from the 13th century. Features the Bronze Pagoda at the summit and Hoa Yen Pagoda halfway up. A cable car provides access for the less adventurous.",
+    "price_range": "$"
+  },
+  {
+    "name": "Ninh Chu Beach",
+    "category": "beach",
+    "location": "Phan Rang-Thap Cham, Ninh Thuan Province",
+    "description": "A pleasant beach shaded by casuarina trees located 4 miles east of Phan Rang. Formerly reserved for President Nguyen Van Thieu during his regime. Now a public beach with clear water.",
+    "price_range": null
+  },
+  {
+    "name": "Bai Dinh Temple",
+    "category": "temple",
+    "location": "Ninh Binh Province",
+    "description": "Vietnam's biggest temple complex opened in 2010, featuring 500 arhats statues and a massive 100-ton bronze Buddha. Located 7 miles northwest of Hoa Lu, set amid lush greenery.",
+    "price_range": "$"
+  },
+  {
+    "name": "Trang An",
+    "category": "scenic-route",
+    "location": "Ninh Binh Province",
+    "description": "A UNESCO World Heritage Site listed in 2014 for its cultural and natural heritage. Explored by boat through stunning karst landscapes similar to Tam Coc, 4 miles west of Ninh Binh.",
+    "price_range": "$"
+  },
+  {
+    "name": "Co Loa Citadel",
+    "category": "historical",
+    "location": "Hanoi, Dong Anh District",
+    "description": "The first known capital of an independent Vietnamese kingdom, 10 miles north of Hanoi. Features a temple dedicated to King An Duong with stylized stone lion guardians. An annual festival includes human chess, singing, and dancing.",
+    "price_range": "$"
+  },
+  {
+    "name": "Hung Kings' Temples",
+    "category": "temple",
+    "location": "Phu Tho Province",
+    "description": "Believed to be the earliest relics of Vietnamese civilization, located on Mount Nghia Linh. Three temples connected by stone stairs climb through trees: Den Ha, Den Hung, and Den Thuong near the top. A national holiday in April commemorates the Hung Kings.",
+    "price_range": "$"
+  },
+  {
+    "name": "Sofitel Legend Metropole Hotel",
+    "category": "hotel",
+    "location": "Hanoi, Hoan Kiem District",
+    "description": "Hanoi's most prestigious and oldest hotel constructed in French colonial style with Art Nouveau decorations. Originally opened in 1901, magnificently restored to luxury. Notable guests have included Charlie Chaplin, Noël Coward, and Vladimir Putin.",
+    "price_range": "$$$"
+  },
+  {
+    "name": "Caravelle Hotel",
+    "category": "hotel",
+    "location": "Ho Chi Minh City, District 1",
+    "description": "A 1959 hotel with a ninth-floor terrace bar famously frequented by diplomats during the Vietnam War. Offers large rooms, great service, and a pool. One of Saigon's most iconic hotels on Lam Son Square.",
+    "price_range": "$$$"
+  },
+  {
+    "name": "Continental Hotel",
+    "category": "hotel",
+    "location": "Ho Chi Minh City, District 1",
+    "description": "The grande dame of hotels built during French rule, completed in 1886. Set around a courtyard shaded by frangipani trees, immortalized in Graham Greene's 'The Quiet American.' Has attracted illustrious guests including Tagore, Malraux, and Somerset Maugham.",
+    "price_range": "$$$"
+  },
+  {
+    "name": "Victoria Can Tho Resort",
+    "category": "hotel",
+    "location": "Can Tho",
+    "description": "A peaceful resort and spa housed in a beautiful colonial building on the banks of the Hau River. Features two outdoor pools set in a garden, ideal base for exploring the Mekong Delta floating markets.",
+    "price_range": "$$$"
+  },
+  {
+    "name": "Mango Bay Resort",
+    "category": "hotel",
+    "location": "Phu Quoc Island",
+    "description": "A comfortable rustic getaway with 44 individually designed rooms and villas built from natural materials. Features hammocks on verandas with an eco-ethic meaning no TVs or air-conditioning.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Topas Ecolodge",
+    "category": "hotel",
+    "location": "Sapa, Lao Cai Province",
+    "description": "A remote hilltop eco-lodge deep within Hoang Lien National Park offering modern chalet-style accommodations built from local stone with stunning views and an infinity pool. No internet - a real escape from modern life.",
+    "price_range": "$$$"
+  },
+  {
+    "name": "Morning Glory Original Restaurant",
+    "category": "restaurant",
+    "location": "Hoi An, Quang Nam Province",
+    "description": "One of many local eateries run by renowned chef Trinh Diem Vy, housed in a beautiful yellow colonial building downtown. Famous for outstanding regional street-food-style dishes including cao lau noodles with pork and local greens.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Lanterns Restaurant",
+    "category": "restaurant",
+    "location": "Nha Trang, Khanh Hoa Province",
+    "description": "A friendly rooftop eatery decorated with pretty paper lanterns serving fresh, tasty Vietnamese and Western dishes. Noted for its seafood claypots, sources ingredients from nearby villages, and supports local charities.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Xu Restaurant Lounge",
+    "category": "restaurant",
+    "location": "Ho Chi Minh City, District 1",
+    "description": "Modern Vietnamese cuisine perfectly presented in an ultra-chic venue. Gastronomes enjoy the tasting menu while the downstairs lounge is great for cocktails.",
+    "price_range": "$$$"
+  },
+  {
+    "name": "Dong Thap Muoi (Plain of Reeds)",
+    "category": "national-park",
+    "location": "Dong Thap Province",
+    "description": "Rich swamplands north of Cao Lanh home to many bird species including red-headed cranes visible December to May. Tram Chim National Park 28 miles northwest is a migratory stop for storks and cranes, accessible only by boat.",
+    "price_range": null
+  },
+  {
+    "name": "Bach Ma Temple",
+    "category": "temple",
+    "location": "Hanoi, Old Quarter",
+    "description": "The oldest building in the Old Quarter, dating from the founding of Thang Long in 1010. Built by King Ly Thai To in honor of the white horse that appeared to indicate where the city walls should be built. Bach Ma became the guardian spirit of the city.",
+    "price_range": null
+  },
+  {
+    "name": "Mariamman Hindu Temple",
+    "category": "temple",
+    "location": "Ho Chi Minh City, District 1",
+    "description": "Built in the late 19th century and dedicated to Mariamman, an incarnation of the Hindu Goddess of Strength. A coral-colored facade surmounted by images of deities, cows, and lions visited by both Hindus and local Vietnamese Buddhists.",
+    "price_range": null
+  },
+  {
+    "name": "Fine Arts Museum Ho Chi Minh City",
+    "category": "museum",
+    "location": "Ho Chi Minh City, District 1",
+    "description": "Located in a former colonial mansion combining French and Chinese styles, this museum houses three floors of Vietnamese art including ceramics, lacquerware, sculptures, and oil paintings. The third floor features Cham, Funan, Khmer, Chinese, and Indian works.",
+    "price_range": "$"
+  },
+  {
+    "name": "Museum of Vietnamese History HCMC",
+    "category": "museum",
+    "location": "Ho Chi Minh City, District 1",
+    "description": "Built in a classic pagoda style, this museum contains a vast collection of artifacts spanning almost the entire history of Vietnam. Features bronze drums from the Dong Son civilization, Cham and Khmer relics, and a daily water puppet show.",
+    "price_range": "$"
+  },
+  {
+    "name": "Ha Tien Hon Chong Beach",
+    "category": "beach",
+    "location": "Kien Giang Province",
+    "description": "A secluded beach resort about 18 miles southeast of Ha Tien with the Hang Pagoda at the southern end, a grotto with stalactites that resonate like organ pipes. Nghe Island offshore has caves and shrines accessible by a one-hour boat trip.",
+    "price_range": "$"
+  },
+  {
+    "name": "Dak Lak Museum",
+    "category": "museum",
+    "location": "Buon Ma Thuot, Dak Lak Province",
+    "description": "A good place to gain insight into the culture, traditions, and handicrafts of indigenous Ede and Mnong peoples and other highland minorities in the region. Housed in a notable building with exhibits on coffee plantations and local history.",
+    "price_range": "$"
+  },
+  {
+    "name": "Tran Quoc Pagoda",
+    "category": "temple",
+    "location": "Hanoi, West Lake",
+    "description": "The city's oldest pagoda on Kim Ngu Island in Ho Tay. Established alongside the Red River during the 6th century reign of Ly Nam De and moved to its current location in the 17th century. Beautifully reflected in the tranquil waters at dusk.",
+    "price_range": null
+  }
+]

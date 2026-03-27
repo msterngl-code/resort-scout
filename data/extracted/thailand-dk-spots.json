@@ -1,0 +1,1479 @@
+[
+  {
+    "name": "Grand Palace",
+    "category": "attraction",
+    "location": "Old City, Bangkok",
+    "description": "Thailand's most spectacular complex of buildings, former royal residence and seat of government. Includes Wat Phra Kaew with the sacred Emerald Buddha. Covers 60 acres within crenellated walls.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Wat Phra Kaew",
+    "category": "temple",
+    "location": "Old City, Bangkok",
+    "description": "Temple of the Emerald Buddha, the most sacred temple in Thailand, located within the Grand Palace complex. Home to a small jasper Buddha image dating from the 14th century.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Wat Pho",
+    "category": "temple",
+    "location": "Old City, Bangkok",
+    "description": "Temple of the Reclining Buddha, one of Bangkok's oldest and largest temples. Houses a 150-ft gilded reclining Buddha and is the birthplace of traditional Thai massage.",
+    "price_range": "$"
+  },
+  {
+    "name": "Wat Arun",
+    "category": "temple",
+    "location": "Thon Buri, Bangkok",
+    "description": "Temple of Dawn on the Thon Buri bank of the Chao Phraya River. The central prang rises 282 ft and is covered in fragments of Chinese porcelain.",
+    "price_range": "$"
+  },
+  {
+    "name": "National Museum Bangkok",
+    "category": "attraction",
+    "location": "Old City, Bangkok",
+    "description": "The country's biggest museum with an extensive collection of Thai art and artifacts. Housed in the Wang Na palace and surrounding buildings.",
+    "price_range": "$"
+  },
+  {
+    "name": "Jim Thompson House",
+    "category": "attraction",
+    "location": "Downtown Bangkok",
+    "description": "Former home of American silk entrepreneur Jim Thompson, six Thai houses joined together filled with Asian art and antiques. Classic example of Thai residential architecture.",
+    "price_range": "$"
+  },
+  {
+    "name": "Mandarin Oriental Hotel",
+    "category": "hotel",
+    "location": "Downtown Bangkok",
+    "description": "One of the world's great historic hotels, established 1876, on the banks of the Chao Phraya. Known as the haunt of Somerset Maugham, Graham Greene, and Noel Coward.",
+    "price_range": "$$$$"
+  },
+  {
+    "name": "Chatuchak Weekend Market",
+    "category": "market",
+    "location": "Northern Bangkok",
+    "description": "One of the world's largest weekend markets with 15,000 stalls and 200,000 visitors. Everything from antiques and handicrafts to live animals and street food.",
+    "price_range": "$"
+  },
+  {
+    "name": "Damnoen Saduak Floating Market",
+    "category": "market",
+    "location": "Ratchaburi province, 60 miles SW of Bangkok",
+    "description": "Thailand's most famous floating market, with vendors in small boats selling exotic fruit, vegetables, and local food items along narrow canals.",
+    "price_range": "$"
+  },
+  {
+    "name": "Lumphini Park",
+    "category": "attraction",
+    "location": "Downtown Bangkok",
+    "description": "Bangkok's premier public park, 142 acres of greenery in the heart of the city. Artificial lake with paddleboats, early morning tai chi, monitor lizards.",
+    "price_range": "free"
+  },
+  {
+    "name": "Erawan Shrine",
+    "category": "attraction",
+    "location": "Downtown Bangkok",
+    "description": "Popular Hindu spirit shrine at the corner of Ratchadamri and Ploenchit roads. Built in 1956, dedicated to Brahma. Always busy with devotees and classical Thai dancers.",
+    "price_range": "free"
+  },
+  {
+    "name": "Bangkok Art and Culture Centre",
+    "category": "attraction",
+    "location": "Downtown Bangkok",
+    "description": "Contemporary art gallery and cultural hub at the intersection of Pathumwan. Multiple floors of Thai and international contemporary art, performance spaces.",
+    "price_range": "free"
+  },
+  {
+    "name": "Yaowarat Road (Chinatown)",
+    "category": "neighborhood",
+    "location": "Chinatown, Bangkok",
+    "description": "Bangkok's Chinatown, one of the most vibrant in Asia. Famous for its gold shops, seafood restaurants, night market, and intense street activity.",
+    "price_range": "$"
+  },
+  {
+    "name": "Pak Khlong Talat (Flower Market)",
+    "category": "market",
+    "location": "Old City, Bangkok",
+    "description": "Bangkok's main wholesale flower and vegetable market, operating 24 hours near Memorial Bridge. Most atmospheric in the small hours before dawn.",
+    "price_range": "$"
+  },
+  {
+    "name": "Wat Suthat",
+    "category": "temple",
+    "location": "Old City, Bangkok",
+    "description": "One of Bangkok's largest and most impressive temples, flanked by the towering red Giant Swing. Notable for some of the finest murals in Bangkok.",
+    "price_range": "$"
+  },
+  {
+    "name": "Wat Saket (Golden Mount)",
+    "category": "temple",
+    "location": "Old City, Bangkok",
+    "description": "Temple with a golden chedi on an artificial hill offering sweeping views over Bangkok's rooftops. Annual temple fair in November.",
+    "price_range": "$"
+  },
+  {
+    "name": "Vimanmek Mansion",
+    "category": "attraction",
+    "location": "Dusit, Bangkok",
+    "description": "World's largest golden teak building, built by Rama V in 1901. Former royal palace now a museum filled with royal memorabilia, antiques, and photographs.",
+    "price_range": "$"
+  },
+  {
+    "name": "Dusit Zoo",
+    "category": "attraction",
+    "location": "Dusit, Bangkok",
+    "description": "Bangkok's main zoological park in Dusit district. Houses animals from Asia, Africa, and the Americas. Popular picnic destination.",
+    "price_range": "$"
+  },
+  {
+    "name": "Chao Phraya River",
+    "category": "scenic-route",
+    "location": "Bangkok",
+    "description": "The 'River of Kings' flowing through the heart of Bangkok. River express boats, tourist cruises, and long-tail boat charters provide the best city views.",
+    "price_range": "$"
+  },
+  {
+    "name": "Wat Benchamabophit (Marble Temple)",
+    "category": "temple",
+    "location": "Dusit, Bangkok",
+    "description": "Built by Rama V in 1899, gleaming Carrara marble temple considered the most modern of Bangkok's royal temples. Famous for its 52 bronze Buddhas.",
+    "price_range": "$"
+  },
+  {
+    "name": "Khlong Mon (Bangkok Noi)",
+    "category": "scenic-route",
+    "location": "Thon Buri, Bangkok",
+    "description": "Network of canals on the Thon Buri side showcasing traditional floating markets, stilted wooden houses, and orchid farms accessible by long-tail boat.",
+    "price_range": "$"
+  },
+  {
+    "name": "Nonthaburi Market",
+    "category": "market",
+    "location": "Nonthaburi, beyond Bangkok center",
+    "description": "Bustling provincial market at the end of the Chao Phraya express boat line. Famous for the finest durian in Thailand, served from floating vendors.",
+    "price_range": "$"
+  },
+  {
+    "name": "Ancient City (Muang Boran)",
+    "category": "attraction",
+    "location": "Samut Prakan, beyond Bangkok center",
+    "description": "Open-air museum with scale models of Thailand's most important monuments spread across 320 acres shaped like Thailand. Also called the Ancient City.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Bang Pa-in Royal Palace",
+    "category": "historical",
+    "location": "Ayutthaya province, 40 miles N of Bangkok",
+    "description": "Eclectic royal summer retreat on an island in the Chao Phraya River. Blend of Thai, Italian, Gothic, and Chinese architecture built by successive 19th century kings.",
+    "price_range": "$"
+  },
+  {
+    "name": "Ayutthaya Historical Park",
+    "category": "historical",
+    "location": "Ayutthaya, South Central Plains",
+    "description": "UNESCO World Heritage site, former capital of Thailand 1350-1767. Vast complex of ruined temples, palaces and statues on an island surrounded by rivers.",
+    "price_range": "$"
+  },
+  {
+    "name": "Wat Phra Si Sanphet",
+    "category": "temple",
+    "location": "Ayutthaya",
+    "description": "The most important temple in Ayutthaya, once the holiest in the kingdom. Three restored chedis containing ashes of Ayutthayan kings are the symbol of the city.",
+    "price_range": "$"
+  },
+  {
+    "name": "Wat Phra Mahathat",
+    "category": "temple",
+    "location": "Ayutthaya",
+    "description": "One of Ayutthaya's most important temples built in 1384. Famous for the tree-encased Buddha head, where roots have grown around a stone Buddha face.",
+    "price_range": "$"
+  },
+  {
+    "name": "Wat Ratchaburana",
+    "category": "temple",
+    "location": "Ayutthaya",
+    "description": "15th-century temple with a large central prang decorated with stucco figures. Treasure trove of gold and royal regalia was found inside the crypt.",
+    "price_range": "$"
+  },
+  {
+    "name": "Wat Chai Watthanaram",
+    "category": "temple",
+    "location": "Ayutthaya",
+    "description": "Magnificent Khmer-style temple built by King Prasat Thong in 1630. Towers reflected in the surrounding moat make it one of Ayutthaya's most photogenic sites.",
+    "price_range": "$"
+  },
+  {
+    "name": "Wat Yai Chai Mongkhon",
+    "category": "temple",
+    "location": "Ayutthaya",
+    "description": "Impressive temple with a massive chedi built to commemorate King Naresuan's 1593 victory over the Burmese. Resident monks and huge reclining Buddha.",
+    "price_range": "$"
+  },
+  {
+    "name": "Chao Sam Phraya National Museum",
+    "category": "attraction",
+    "location": "Ayutthaya",
+    "description": "Excellent collection of Ayutthayan gold treasures, bronze Buddhas, and religious artifacts found at Wat Ratchaburana and Wat Phra Mahathat.",
+    "price_range": "$"
+  },
+  {
+    "name": "Khao Yai National Park",
+    "category": "national-park",
+    "location": "Nakhon Ratchasima/Nakhon Nayok, South Central Plains",
+    "description": "UNESCO World Heritage site and Thailand's first national park. Over 2,000 sq km of forest with elephants, tigers, gibbons, 300+ bird species. Best wildlife viewing in Thailand.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Haeo Narok Waterfall",
+    "category": "waterfall",
+    "location": "Khao Yai National Park",
+    "description": "The tallest waterfall in Khao Yai at 150m, cascading in three tiers. Elephants regularly bathe in the pools at the bottom during dry season.",
+    "price_range": "$"
+  },
+  {
+    "name": "Haeo Suwat Waterfall",
+    "category": "waterfall",
+    "location": "Khao Yai National Park",
+    "description": "Scenic 25m waterfall featured in the movie The Beach. Deep pool perfect for swimming. One of the most visited waterfalls in the park.",
+    "price_range": "$"
+  },
+  {
+    "name": "Erawan National Park",
+    "category": "national-park",
+    "location": "Kanchanaburi province",
+    "description": "Famous for the seven-tiered Erawan Falls with clear turquoise pools surrounded by lush jungle. Each pool is suitable for swimming and teems with small fish.",
+    "price_range": "$"
+  },
+  {
+    "name": "Erawan Falls",
+    "category": "waterfall",
+    "location": "Erawan National Park, Kanchanaburi",
+    "description": "Seven spectacular tiers of waterfalls named after the three-headed elephant god. Crystal clear turquoise pools at each level, excellent swimming in the lower pools.",
+    "price_range": "$"
+  },
+  {
+    "name": "Bridge on the River Kwai",
+    "category": "historical",
+    "location": "Kanchanaburi",
+    "description": "World War II railway bridge over the Kwae Yai River, built by Allied POWs under Japanese occupation. Subject of the 1957 Academy Award-winning film.",
+    "price_range": "free"
+  },
+  {
+    "name": "JEATH War Museum",
+    "category": "attraction",
+    "location": "Kanchanaburi",
+    "description": "Museum depicting conditions endured by Allied prisoners of war building the Death Railway. Displays of photographs, drawings, and personal effects.",
+    "price_range": "$"
+  },
+  {
+    "name": "Lop Buri",
+    "category": "historical",
+    "location": "Lop Buri, South Central Plains",
+    "description": "Ancient town of Khmer temples and palaces, with resident troops of macaque monkeys. The Prang Sam Yot shrine and Wat Phra Si Ratana Mahathat are the main sights.",
+    "price_range": "$"
+  },
+  {
+    "name": "Sangkhla Buri",
+    "category": "neighborhood",
+    "location": "Kanchanaburi province, near Myanmar border",
+    "description": "Atmospheric border town with Mon and Karen communities at the edge of a large reservoir. Wooden bridge leads to Mon village. Strong Burmese character.",
+    "price_range": "$"
+  },
+  {
+    "name": "Sukhothai Historical Park",
+    "category": "historical",
+    "location": "Sukhothai, North Central Plains",
+    "description": "UNESCO World Heritage site, ruins of the first Thai capital (13th-14th century). Over 190 ruins of temples, monasteries and palaces spread across 70 sq km.",
+    "price_range": "$"
+  },
+  {
+    "name": "Wat Mahathat (Sukhothai)",
+    "category": "temple",
+    "location": "Sukhothai Historical Park",
+    "description": "The spiritual center of the Sukhothai kingdom, with a central lotus-bud chedi surrounded by 200 chedis and Buddha images. Most important temple in the park.",
+    "price_range": "$"
+  },
+  {
+    "name": "Wat Si Chum",
+    "category": "temple",
+    "location": "Sukhothai Historical Park",
+    "description": "Square mandapa enclosing a massive 15m seated Buddha image known as Phra Achana. One of the most photogenic temples in Sukhothai.",
+    "price_range": "$"
+  },
+  {
+    "name": "Wat Chang Lom",
+    "category": "temple",
+    "location": "Si Satchanalai-Chalieng Historical Park, Sukhothai province",
+    "description": "13th-century Sri Lankan-style chedi supported by 39 elephants sculpted in stucco at its base. One of the best preserved temples in the Sukhothai era.",
+    "price_range": "$"
+  },
+  {
+    "name": "Si Satchanalai-Chalieng Historical Park",
+    "category": "historical",
+    "location": "Sukhothai province",
+    "description": "Ruins of a major Sukhothai period city on the Yom River. Less visited than Sukhothai, more atmospheric and forested. Includes Sawankhalok kiln sites.",
+    "price_range": "$"
+  },
+  {
+    "name": "Kamphaeng Phet Historical Park",
+    "category": "historical",
+    "location": "Kamphaeng Phet, North Central Plains",
+    "description": "UNESCO World Heritage site comprising the ruins of a Sukhothai-era city and aranya (forest) temples. Notable for particularly fine stucco elephant bases.",
+    "price_range": "$"
+  },
+  {
+    "name": "Mae Sot",
+    "category": "neighborhood",
+    "location": "Tak province, Thai-Myanmar border",
+    "description": "Border town with a strong Karen, Mon, and Burmese character. Gem trading, teak products, and colourful market. Gateway to Umphang and Mae Klong river.",
+    "price_range": "$"
+  },
+  {
+    "name": "Umphang Wildlife Sanctuary",
+    "category": "national-park",
+    "location": "Tak province, near Myanmar border",
+    "description": "Remote sanctuary near the Myanmar border accessed by one of Thailand's most dramatic mountain roads (Highway 1090). Home to the three-tiered Thi Lo Su waterfall.",
+    "price_range": "$"
+  },
+  {
+    "name": "Doi Suthep",
+    "category": "national-park",
+    "location": "Chiang Mai province",
+    "description": "Mountain overlooking Chiang Mai with Wat Phra That Doi Suthep near the summit. National park with wildlife, waterfalls and hilltribe villages.",
+    "price_range": "$"
+  },
+  {
+    "name": "Wat Phra That Doi Suthep",
+    "category": "temple",
+    "location": "Doi Suthep, Chiang Mai",
+    "description": "One of Thailand's most sacred temples, perched on a 1080m mountain above Chiang Mai. Golden chedi contains a relic of the Buddha. Reached by 306-step naga staircase.",
+    "price_range": "$"
+  },
+  {
+    "name": "Chiang Mai Night Bazaar",
+    "category": "market",
+    "location": "Chiang Mai city center",
+    "description": "Famous nightly market along Chang Khlan Road. Handicrafts, antiques, clothing, and street food. One of Chiang Mai's most popular tourist attractions.",
+    "price_range": "$"
+  },
+  {
+    "name": "Warorot Market (Kad Luang)",
+    "category": "market",
+    "location": "Chiang Mai city center",
+    "description": "Chiang Mai's largest and most authentic market, covered multi-storey building with fresh produce, local foods, fabrics and northern Thai goods.",
+    "price_range": "$"
+  },
+  {
+    "name": "Jing Jai Market",
+    "category": "market",
+    "location": "Chiang Mai",
+    "description": "Weekend organic farmers market, popular with expats and Thais alike. Craft beer, artisan coffee, organic produce, handmade goods in a shaded outdoor setting.",
+    "price_range": "$"
+  },
+  {
+    "name": "Wat Chedi Luang",
+    "category": "temple",
+    "location": "Chiang Mai Old City",
+    "description": "15th-century temple with a massive ruined chedi that once stood 90m tall. Home of the Emerald Buddha from 1475 to 1778. Monk chat available daily.",
+    "price_range": "$"
+  },
+  {
+    "name": "Wat Phra Sing",
+    "category": "temple",
+    "location": "Chiang Mai Old City",
+    "description": "14th-century temple housing the revered Phra Singh Buddha image. Fine example of Lanna architecture with beautifully carved wooden panels and murals.",
+    "price_range": "$"
+  },
+  {
+    "name": "Wat Chiang Man",
+    "category": "temple",
+    "location": "Chiang Mai Old City",
+    "description": "The oldest temple in Chiang Mai, built in 1296 by King Mangrai on the site of his first camp. Contains the sacred Phra Sila Buddha, a 2,500-year-old bas-relief.",
+    "price_range": "$"
+  },
+  {
+    "name": "Doi Inthanon National Park",
+    "category": "national-park",
+    "location": "Chiang Mai province, 60km SW of Chiang Mai",
+    "description": "Thailand's highest peak at 2565m. Twin Royal Chedis, Karen hilltribe villages, cloud forest, hundreds of bird species. Cool climate year-round.",
+    "price_range": "$"
+  },
+  {
+    "name": "Lampang",
+    "category": "historical",
+    "location": "Lampang province, Northwest Heartland",
+    "description": "Elegant northern city famous for horse-drawn carriages. Significant teak mansions, excellent temples including Wat Phra That Lampang Luang. Elephant Conservation Center nearby.",
+    "price_range": "$"
+  },
+  {
+    "name": "Wat Phra That Lampang Luang",
+    "category": "temple",
+    "location": "Ko Kha district, Lampang province",
+    "description": "One of the most beautiful temple complexes in northern Thailand, dating from the 13th century. Walled compound with Lanna-style wooden wiharn with intricate carvings.",
+    "price_range": "$"
+  },
+  {
+    "name": "Mae Hong Son",
+    "category": "neighborhood",
+    "location": "Mae Hong Son province, Northwest Heartland",
+    "description": "Remote mountain town near Myanmar border, often shrouded in morning mist. Famous for the beautiful lake and Burmese-style chedis of Wat Jong Kham and Wat Jong Klang.",
+    "price_range": "$"
+  },
+  {
+    "name": "Pai",
+    "category": "neighborhood",
+    "location": "Mae Hong Son province",
+    "description": "Laid-back valley town popular with backpackers and digital nomads. Hot springs, waterfalls, bamboo bridges, and a vibrant weekend night market. Three-hour drive from Chiang Mai.",
+    "price_range": "$"
+  },
+  {
+    "name": "Lamphun",
+    "category": "historical",
+    "location": "Lamphun province",
+    "description": "Thailand's oldest continuously inhabited city, former capital of Hariphunchai. Notable for Wat Phra That Hariphunchai with its 50m chedi, and Mon heritage.",
+    "price_range": "$"
+  },
+  {
+    "name": "Chiang Rai",
+    "category": "neighborhood",
+    "location": "Chiang Rai province, Far North",
+    "description": "Northern city near the Myanmar and Laos borders. Base for hill-tribe trekking and Mekong boat trips. Host to the extraordinary White Temple (Wat Rong Khun).",
+    "price_range": "$"
+  },
+  {
+    "name": "Wat Rong Khun (White Temple)",
+    "category": "temple",
+    "location": "Chiang Rai",
+    "description": "Contemporary Buddhist temple clad entirely in white plaster and glass mosaic, designed by artist Chalermchai Kositpipat. One of the most photographed sites in Thailand.",
+    "price_range": "$"
+  },
+  {
+    "name": "Wat Phra Kaew (Chiang Rai)",
+    "category": "temple",
+    "location": "Chiang Rai city center",
+    "description": "15th-century temple where the Emerald Buddha was discovered in 1434. Now houses a fine jade replica. Rich collection of Chiang Saen and Chiang Mai period art.",
+    "price_range": "$"
+  },
+  {
+    "name": "Doi Tung Royal Villa",
+    "category": "attraction",
+    "location": "Doi Tung, Chiang Rai province",
+    "description": "Royal mountain retreat of the late Princess Mother surrounded by beautiful Swiss-chalet-style buildings and spectacular gardens. Former opium-producing area now cultivating crops.",
+    "price_range": "$"
+  },
+  {
+    "name": "Mae Salong",
+    "category": "neighborhood",
+    "location": "Chiang Rai province, near Myanmar border",
+    "description": "Mountain village settled by Chinese Nationalist (KMT) soldiers in the 1950s. Distinct Yunnanese character, excellent tea plantations and Chinese food. Stunning mountain scenery.",
+    "price_range": "$"
+  },
+  {
+    "name": "Golden Triangle (Sop Ruak)",
+    "category": "viewpoint",
+    "location": "Chiang Rai province, junction of Thailand/Myanmar/Laos",
+    "description": "Where the Mekong and Ruak rivers meet at the junction of three countries. Former center of the opium trade, now a tourist destination with museums and river cruises.",
+    "price_range": "$"
+  },
+  {
+    "name": "Chiang Saen",
+    "category": "historical",
+    "location": "Chiang Rai province, Mekong River",
+    "description": "Ancient walled city on the Mekong with temples dating from the 13th century. Ruined chedis and walls of the original city still visible. Starting point for Mekong slow boats.",
+    "price_range": "$"
+  },
+  {
+    "name": "Nan",
+    "category": "historical",
+    "location": "Nan province, Far North",
+    "description": "Remote principality with a distinct cultural identity. Remarkable murals at Wat Phumin, superb national museum, teak forests, and boat racing festival in October.",
+    "price_range": "$"
+  },
+  {
+    "name": "Wat Phumin",
+    "category": "temple",
+    "location": "Nan",
+    "description": "Unique 16th-century cruciform temple with extraordinary 19th-century murals depicting local life. The famous 'whispering couple' mural is an iconic image of Thai art.",
+    "price_range": "$"
+  },
+  {
+    "name": "Phrae",
+    "category": "historical",
+    "location": "Phrae province, Far North",
+    "description": "Little-visited northern town with some of Thailand's finest teak mansions. Vongburi House is the best example, built in 1897 for the last prince of Phrae.",
+    "price_range": "$"
+  },
+  {
+    "name": "Prasat Hin Phimai",
+    "category": "historical",
+    "location": "Phimai, Nakhon Ratchasima",
+    "description": "Thailand's largest and most intact Khmer temple, built 11th-12th century AD. Connected to Angkor by the ancient Royal Road. Well-preserved prangs and galleries.",
+    "price_range": "$"
+  },
+  {
+    "name": "Prasat Hin Khao Phanom Rung",
+    "category": "historical",
+    "location": "Buriram province, Khorat Plateau",
+    "description": "Spectacular Khmer temple complex atop an extinct volcano, built 10th-13th century. The most important Khmer site in Thailand, with a ceremonial walkway of 160 nagas.",
+    "price_range": "$"
+  },
+  {
+    "name": "Ban Chiang",
+    "category": "historical",
+    "location": "Udon Thani province, Khorat Plateau",
+    "description": "UNESCO World Heritage site with Bronze Age burial sites dating back 5,000 years. Famous for distinctive red-on-cream pottery. Small but excellent national museum.",
+    "price_range": "$"
+  },
+  {
+    "name": "Dan Kwian",
+    "category": "attraction",
+    "location": "15km SE of Khorat (Nakhon Ratchasima)",
+    "description": "Village renowned for its distinctive reddish-brown unglazed pottery made from the local clay. The roadside is lined with pottery of all sizes from tiny bowls to life-sized elephants.",
+    "price_range": "$"
+  },
+  {
+    "name": "Sala Kaew Ku",
+    "category": "attraction",
+    "location": "Nong Khai",
+    "description": "Bizarre and dreamlike sculpture park with dozens of enormous Hindu and Buddhist concrete statues created by mystic Luang Pu Bun Leua Sourirat.",
+    "price_range": "$"
+  },
+  {
+    "name": "Phu Kradueng National Park",
+    "category": "national-park",
+    "location": "Loei province, Mekong River Valley",
+    "description": "Flat-topped mountain plateau at 1300m altitude with cool year-round temperatures, pine forests, waterfalls, and exceptional wildflower meadows. Popular 5.5km hike to summit.",
+    "price_range": "$"
+  },
+  {
+    "name": "Nong Khai",
+    "category": "neighborhood",
+    "location": "Nong Khai province, Mekong River",
+    "description": "Laid-back Mekong River border town with a vibrant Indochina Market, proximity to Laos, and the nearby sculpture park Sala Kaew Ku. Gateway to Laos via Friendship Bridge.",
+    "price_range": "$"
+  },
+  {
+    "name": "Wat Phra That Phanom",
+    "category": "temple",
+    "location": "Nakhon Phanom province, Mekong River Valley",
+    "description": "The most sacred temple in northeast Thailand, with a 57m Lao-style chedi said to contain a breast bone of the Buddha. Major pilgrimage site, especially at full moon.",
+    "price_range": "$"
+  },
+  {
+    "name": "Ubon Ratchathani",
+    "category": "neighborhood",
+    "location": "Ubon Ratchathani province, Mekong River Valley",
+    "description": "Major northeastern city on the Moon River near the Laos border. Known for the Candle Festival (Khao Phansa), silk weaving, and the nearby Pha Taem cliff paintings.",
+    "price_range": "$"
+  },
+  {
+    "name": "Ko Samet",
+    "category": "island",
+    "location": "Rayong province, Eastern Seaboard",
+    "description": "Small island known for its fine white sand beaches and clear waters. Popular Bangkok weekend destination. Hat Sai Kaew on the northeast coast is the most developed beach.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Hat Sai Kaew (Ko Samet)",
+    "category": "beach",
+    "location": "Ko Samet, Rayong province",
+    "description": "Ko Samet's most popular beach with the finest white sand, lined with resorts, beach bars and seafood restaurants. Can be crowded on weekends.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Ao Phai (Ko Samet)",
+    "category": "beach",
+    "location": "Ko Samet, Rayong province",
+    "description": "Beautiful horseshoe bay south of Hat Sai Kaew with good snorkeling on the reefs. Quieter than the main beach with a more relaxed atmosphere.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Ao Phrao (Ko Samet)",
+    "category": "beach",
+    "location": "Ko Samet west coast",
+    "description": "The only beach on Ko Samet's west coast. Quieter and more exclusive than the east coast. Magnificent sunsets, upscale resort, good snorkeling.",
+    "price_range": "$$$"
+  },
+  {
+    "name": "Pattaya",
+    "category": "neighborhood",
+    "location": "Chonburi province, Eastern Seaboard",
+    "description": "Thailand's original beach resort turned entertainment city. Long beach, water sports, go-karts, mini-golf, Nong Nooch Tropical Garden, and famously raucous nightlife.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Ko Chang",
+    "category": "island",
+    "location": "Trat province, Eastern Seaboard",
+    "description": "Thailand's second-largest island with mountainous jungle interior, waterfalls, and beaches. Hat Sai Khao on the northwest coast is the most popular beach.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Hat Sai Khao (Ko Chang)",
+    "category": "beach",
+    "location": "Ko Chang, Trat province",
+    "description": "Ko Chang's longest and most popular beach, 2km of white sand with resorts, restaurants and bars. Backdrop of forested mountains.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Hat Khlong Phrao (Ko Chang)",
+    "category": "beach",
+    "location": "Ko Chang, Trat province",
+    "description": "Long stretch of sand backed by coconut groves and divided by the Khlong Phrao canal. More peaceful than Hat Sai Khao with a mix of accommodation options.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Bang Bao Village (Ko Chang)",
+    "category": "neighborhood",
+    "location": "Ko Chang south coast",
+    "description": "Traditional fishing village built on stilts over the sea in Ko Chang's south. Converted into guesthouses, restaurants and dive shops. Departure point for island trips.",
+    "price_range": "$"
+  },
+  {
+    "name": "Khlong Phlu Waterfall (Ko Chang)",
+    "category": "waterfall",
+    "location": "Ko Chang interior",
+    "description": "Ko Chang's best waterfall, accessible by a short jungle trek. Swimming pool at the base. The trail passes through dense forest with macaques and hornbills.",
+    "price_range": "$"
+  },
+  {
+    "name": "Chanthaburi",
+    "category": "neighborhood",
+    "location": "Chanthaburi province, Eastern Seaboard",
+    "description": "Attractive riverside town known for gem trading (rubies and sapphires), colonial cathedral, Vietnamese quarter, and the best fruit orchards in Thailand.",
+    "price_range": "$"
+  },
+  {
+    "name": "Cathedral of the Immaculate Conception",
+    "category": "attraction",
+    "location": "Chanthaburi",
+    "description": "The largest Catholic cathedral in Thailand, built in French Gothic style in 1880 and rebuilt in 1909. Dominates the riverfront with its ornate facade.",
+    "price_range": "free"
+  },
+  {
+    "name": "Namtok Phlio National Park",
+    "category": "national-park",
+    "location": "Chanthaburi province",
+    "description": "Park centered on the photogenic Phlio waterfall which cascades into carp-filled pools. A 19th century royal chedi commemorates Queen Sunandha. Excellent swimming.",
+    "price_range": "$"
+  },
+  {
+    "name": "Khao Chamao-Khao Wong National Park",
+    "category": "national-park",
+    "location": "Rayong province",
+    "description": "Two mountains above the Eastern Seaboard farmlands. Highlights include multi-tiered Khao Chamao waterfall, 80 caves including Tham Pet (diamond cave), and wildlife including gaur and gibbons.",
+    "price_range": "$"
+  },
+  {
+    "name": "Wat Khao Sukim",
+    "category": "temple",
+    "location": "Chanthaburi province, 20km N of Chanthaburi",
+    "description": "Huge pale-orange temple perched on a mountainside, home of a revered meditation master. Reached by cable car. Museum with jewelry, pottery and mother-of-pearl displays.",
+    "price_range": "$"
+  },
+  {
+    "name": "Ko Pha Ngan",
+    "category": "island",
+    "location": "Surat Thani province, Western Seaboard",
+    "description": "Full Moon Party island with white sand beaches, accessible coral reefs, and bohemian backpacker atmosphere. Less developed than Ko Samui with forested interior.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Hat Rin (Ko Pha Ngan)",
+    "category": "beach",
+    "location": "Ko Pha Ngan southeast",
+    "description": "Thailand's party beach and home of the legendary Full Moon Party. Hat Rin Nok (Sunrise Beach) is where the parties happen. Hat Rin Nai (Sunset Beach) is quieter.",
+    "price_range": "$"
+  },
+  {
+    "name": "Hat Yao (Ko Pha Ngan)",
+    "category": "beach",
+    "location": "Ko Pha Ngan northwest",
+    "description": "Lovely curved stretch of white sand, the main beach resort on Ko Pha Ngan. Wide enough to avoid crowds. Good diving and snorkeling in surrounding waters.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Hat Khuat (Bottle Beach)",
+    "category": "beach",
+    "location": "Ko Pha Ngan north coast",
+    "description": "Idyllic, unspoiled beach accessible only by long-tail boat or tough jungle trek. Sheltered aquamarine waters, affordable bungalows, far from the party scene.",
+    "price_range": "$"
+  },
+  {
+    "name": "Ao Thong Nai Pan",
+    "category": "beach",
+    "location": "Ko Pha Ngan northeast",
+    "description": "Deeply indented bay divided by a rocky outcrop into Ao Thong Nai Pan Noi and Ao Thong Nai Pan Yai. Some of the most beautiful scenery on Ko Pha Ngan, ideal for swimming.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Nam Tok Phaeng National Park",
+    "category": "national-park",
+    "location": "Ko Pha Ngan interior",
+    "description": "Jungle national park centered on the Phaeng waterfall. Perfect escape from beaches and bars. Trails through forest with wild boar and macaque. Domsila viewpoint above falls.",
+    "price_range": "$"
+  },
+  {
+    "name": "Than Sadet National Park",
+    "category": "national-park",
+    "location": "Ko Pha Ngan northeast",
+    "description": "Park named for a stream visited by royalty (Rama V in 1889). Than Sadet Falls at the end of a popular hiking trail. 25 sq km of protected jungle.",
+    "price_range": "$"
+  },
+  {
+    "name": "Ko Tao",
+    "category": "island",
+    "location": "Surat Thani province, Gulf of Thailand",
+    "description": "Small island renowned as one of the world's best value dive destinations. Clear waters, abundant coral, whale sharks and sea turtles. Rugged interior, quiet coves.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Hat Sai Ri (Ko Tao)",
+    "category": "beach",
+    "location": "Ko Tao west coast",
+    "description": "Ko Tao's longest beach, 2km of sand framed by coconut palms. Perfect sunsets over the Gulf. Dive centers, restaurants and bungalows along the beachfront road.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Ko Nang Yuan",
+    "category": "island",
+    "location": "2km north of Ko Tao",
+    "description": "Three tiny islands connected by a sandbar causeway, perhaps the most beautiful natural formation near Ko Tao. Premium snorkeling, strict no-plastic rules. Fee to land.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Ao Chalok Ban Kao (Ko Tao)",
+    "category": "beach",
+    "location": "Ko Tao south coast",
+    "description": "Ko Tao's largest and best-appointed beach resort, sheltered by headlands from monsoons. Three linked beaches: Freedom Beach, Hat Chalok, and Hat San Jao. Excellent diving.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Ko Samui",
+    "category": "island",
+    "location": "Surat Thani province, Western Seaboard",
+    "description": "Thailand's third-largest island, 400km south of Bangkok. From backpacker haven to luxury resort destination. Coconut plantations, white sand beaches, vibrant nightlife.",
+    "price_range": "$$$"
+  },
+  {
+    "name": "Chaweng Beach (Ko Samui)",
+    "category": "beach",
+    "location": "Ko Samui east coast",
+    "description": "Ko Samui's longest, busiest and most beautiful beach, 5km of white sand. Full resort infrastructure, windsurfing, canoeing, parasailing, diving. Most developed tourist strip.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Lamai Beach (Ko Samui)",
+    "category": "beach",
+    "location": "Ko Samui east coast",
+    "description": "Ko Samui's second-largest beach, 4km long with big hotels and old Lamai village at the quiet northern end. Famous Hin Ta and Hin Yai rock formations at south end.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Bophut (Fisherman's Village, Ko Samui)",
+    "category": "neighborhood",
+    "location": "Ko Samui north coast",
+    "description": "Charming village with a 1km beach popular with families and backpackers. Boutique resorts, fine restaurants, weekend Walking Street market. Strong Chinese shophouse character.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Maenam Beach (Ko Samui)",
+    "category": "beach",
+    "location": "Ko Samui north coast",
+    "description": "2km westerly beach with views to Ko Pha Ngan. Excellent windsurfing. Less developed than Chaweng and Lamai, more suitable for longer stays.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Wat Khunaram (Ko Samui)",
+    "category": "temple",
+    "location": "Ko Samui interior",
+    "description": "Unusual temple housing the mummified remains of revered Buddhist monk Phra Khru Sammathakittikhun, who died in 1973 and is displayed upright in a glass case.",
+    "price_range": "$"
+  },
+  {
+    "name": "Secret Buddha Garden (Ko Samui)",
+    "category": "attraction",
+    "location": "Ko Samui forested interior",
+    "description": "Hilltop garden founded by a fruit farmer in 1977, studded with dozens of elaborate concrete statues of deities and mythical figures. Spectacular views over the island.",
+    "price_range": "$"
+  },
+  {
+    "name": "Namuang Waterfall (Ko Samui)",
+    "category": "waterfall",
+    "location": "Ko Samui interior",
+    "description": "Ko Samui's most impressive waterfall at 30m high, set in jungle 6km from Nathon. Popular swimming hole, spectacular after the rainy season.",
+    "price_range": "$"
+  },
+  {
+    "name": "Angthong National Marine Park",
+    "category": "national-park",
+    "location": "Surat Thani province, Gulf of Thailand",
+    "description": "Archipelago of 40 uninhabited limestone islands 31km northwest of Ko Samui. Pristine beaches, emerald lagoon (Thale Noi on Ko Mae Ko), sea canoeing, snorkeling, and rich wildlife.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Cha-am",
+    "category": "beach",
+    "location": "Phetchaburi province, Western Seaboard",
+    "description": "Bangkok weekender beach resort with tall condominiums and seafood restaurants along the beach. Umbrella-shaded tables serve grilled fish, squid, and shrimp. Water sports available.",
+    "price_range": "$"
+  },
+  {
+    "name": "Kaeng Krachan National Park",
+    "category": "national-park",
+    "location": "Phetchaburi province",
+    "description": "Thailand's largest national park at 2,920 sq km, covering nearly half of Phetchaburi province. Tigers, leopards, elephants, gibbons. Large reservoir explored by boat. Prime bird habitat.",
+    "price_range": "$"
+  },
+  {
+    "name": "Phetchaburi",
+    "category": "historical",
+    "location": "Phetchaburi province, Western Seaboard",
+    "description": "One of Thailand's oldest towns, settled since the 11th century with 30 historic temples. Phra Nakhon Khiri palace complex on Khao Wang hill and the Tham Khao Luang cave temple.",
+    "price_range": "$"
+  },
+  {
+    "name": "Phra Nakhon Khiri (Khao Wang)",
+    "category": "historical",
+    "location": "Phetchaburi",
+    "description": "Palace complex on a 92m hill commissioned by Rama IV in the 1850s as a summer retreat. Mix of European, Chinese and Japanese architectural styles. Panoramic views. Cable car access.",
+    "price_range": "$"
+  },
+  {
+    "name": "Tham Khao Luang",
+    "category": "attraction",
+    "location": "2km north of Phetchaburi",
+    "description": "Spectacular cave containing stalactites, chedis, and Buddha images, lit by a natural hole in the roof. One of Thailand's most atmospheric cave temples.",
+    "price_range": "$"
+  },
+  {
+    "name": "Mareukathayawan Palace",
+    "category": "historical",
+    "location": "5km south of Cha-am",
+    "description": "Elegant golden teak summer palace built in 16 days in 1923 by Italian architect for Rama VI. Pastel-painted wooden halls and verandas on stilts above the sea. Beautifully restored.",
+    "price_range": "$"
+  },
+  {
+    "name": "Hua Hin",
+    "category": "neighborhood",
+    "location": "Prachuap Khiri Khan province, Western Seaboard",
+    "description": "Thailand's oldest beach resort, established 1911. Royal summer retreat turned upscale destination with boutique spas, seafood restaurants, golf courses, and the colonial Sofitel Centara Grand.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Sofitel Centara Grand Hua Hin",
+    "category": "hotel",
+    "location": "Hua Hin",
+    "description": "Legendary 1920s railway hotel formerly known as the Railway Hotel, restored to its original colonial elegance. Museum tearoom, topiaries, pool. Used in The Killing Fields film.",
+    "price_range": "$$$"
+  },
+  {
+    "name": "Prachuap Khiri Khan",
+    "category": "neighborhood",
+    "location": "Prachuap Khiri Khan province",
+    "description": "Peaceful fishing town with limestone outcrops framing a beautiful bay. Excellent seafood promenade restaurants, Wat Chong Kra Chok on a hilltop with 200 resident macaques.",
+    "price_range": "$"
+  },
+  {
+    "name": "Khao Sam Roi Yot National Park",
+    "category": "national-park",
+    "location": "Prachuap Khiri Khan province",
+    "description": "Mountain of 300 peaks park with dramatic limestone pinnacles rising from Thailand's largest wetlands. Millions of migratory birds, cave temples. Rare dusky langurs.",
+    "price_range": "$"
+  },
+  {
+    "name": "Chaiya",
+    "category": "historical",
+    "location": "Surat Thani province, Western Seaboard",
+    "description": "One of the oldest towns in Thailand, important Srivijayan city (7th-13th centuries). Phra Boromathat Chaiya chedi and national museum with Mon and Indian-influenced Buddhist sculpture.",
+    "price_range": "$"
+  },
+  {
+    "name": "Wat Suan Mok",
+    "category": "temple",
+    "location": "4km south of Chaiya",
+    "description": "Popular Buddhist meditation center. International Dhamma Hermitage offers 10-day residential meditation retreats starting on the first day of each month. Woodland setting.",
+    "price_range": "$"
+  },
+  {
+    "name": "Phuket",
+    "category": "island",
+    "location": "Phuket province, Upper Andaman Coast",
+    "description": "Thailand's largest island and Southeast Asia's most popular beach destination. Stunning beaches on west coast, Phuket Town's Sino-Portuguese heritage, world-class dining and spas.",
+    "price_range": "$$$"
+  },
+  {
+    "name": "Hat Patong",
+    "category": "beach",
+    "location": "Phuket west coast",
+    "description": "Phuket's most developed 2km beach, almost a city by the sea. Vibrant nightlife on Bangla Road, full water sports, hotels, restaurants and discos. Busy year-round.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Hat Karon",
+    "category": "beach",
+    "location": "Phuket west coast, 12km SW of Phuket Town",
+    "description": "Long stretch of sand south of Patong with a quieter atmosphere. Second beach at tiny Karon Noi. Good range of hotels and restaurants.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Hat Kata",
+    "category": "beach",
+    "location": "Phuket west coast, 10km SW of Phuket Town",
+    "description": "Two beautiful beaches (Kata Yai and Kata Noi) sheltered by rocky promontories south of Karon. Smaller and prettier than Patong, popular with surfers in June-November.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Hat Kamala",
+    "category": "beach",
+    "location": "Phuket west coast, 16km from Phuket Town",
+    "description": "Relatively undeveloped palm-covered beach north of Patong with Muslim fishermen's houses and few restaurants. Home to Keemala luxury resort.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Ao Bang Tao",
+    "category": "beach",
+    "location": "Phuket west coast, 13km W of Phuket Town",
+    "description": "Quiet, enchanting beach popular with families and fronted by exclusive hotels. Good water sports. Home to several luxury resorts including Banyan Tree Phuket.",
+    "price_range": "$$$"
+  },
+  {
+    "name": "Hat Nai Harn",
+    "category": "beach",
+    "location": "Phuket south, 11km SW of Phuket Town",
+    "description": "Beautiful beach near the southern tip of Phuket, home of the exclusive Phuket Yacht Club. One of the most beautiful beaches on the island, excellent swimming.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Ao Chalong",
+    "category": "beach",
+    "location": "Phuket southeast, 6km SE of Phuket Town",
+    "description": "Main anchorage for international yachts, departure point for boat trips to nearby islands. Many excellent seafood shacks along the bay.",
+    "price_range": "$"
+  },
+  {
+    "name": "Phuket Town",
+    "category": "neighborhood",
+    "location": "Phuket",
+    "description": "The island's historic capital with remarkable Sino-Portuguese architecture. Old town quarter with Chinese mansions, Vegetarian Festival, excellent local food, street art.",
+    "price_range": "$"
+  },
+  {
+    "name": "Khao Phra Taew Forest Park",
+    "category": "national-park",
+    "location": "Phuket interior, 2.5km E of Thalang",
+    "description": "Phuket's last rainforest with Ton Sai and Bang Pae waterfalls. Gibbon Rehabilitation Project near Bang Pae. Excellent birdwatching including racket-tailed drongos.",
+    "price_range": "$"
+  },
+  {
+    "name": "Thalang National Museum",
+    "category": "attraction",
+    "location": "Thalang, Phuket",
+    "description": "Museum outlining Phuket's rich heritage including 5th-century religious icons, Chinese porcelain, and Chao Ley peoples. Near the Heroines' Monument.",
+    "price_range": "$"
+  },
+  {
+    "name": "Keemala Resort",
+    "category": "hotel",
+    "location": "Hat Kamala, Phuket",
+    "description": "Magical luxury resort with villas resembling huge wicker baskets perched on the edge of rainforest. Superb bar and restaurant with stunning beach views. World-class spa.",
+    "price_range": "$$$$"
+  },
+  {
+    "name": "Banyan Tree Phuket",
+    "category": "hotel",
+    "location": "Cherng Thalae, Phuket",
+    "description": "One of Phuket's original and best luxury resorts. Lavish pool villas on a tranquil lagoon, six restaurants and Phuket's top spa.",
+    "price_range": "$$$$"
+  },
+  {
+    "name": "Phangnga Bay",
+    "category": "national-park",
+    "location": "Phangnga province, Upper Andaman Coast",
+    "description": "400 sq km bay with towering limestone karst stacks rising sheer from calm, shallow water. Sea caves, sea tunnels, prehistoric paintings. James Bond Island (Ko Khao Phing Kan).",
+    "price_range": "$$"
+  },
+  {
+    "name": "James Bond Island (Ko Khao Phing Kan)",
+    "category": "attraction",
+    "location": "Phangnga Bay",
+    "description": "Limestone karst island used as Scaramanga's hideout in The Man With the Golden Gun (1974). The iconic Ko Tapu spire rises from the water beside it.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Six Senses Yao Noi",
+    "category": "hotel",
+    "location": "Ko Yao Noi, Phangnga Bay",
+    "description": "Palm-thatched luxury villas with private pools overlooking Phangnga Bay's limestone karsts. Four restaurants, full spa, kayaking, snorkeling. One of Thailand's best resorts.",
+    "price_range": "$$$$"
+  },
+  {
+    "name": "Ko Phi Phi",
+    "category": "island",
+    "location": "Krabi province, Upper Andaman Coast",
+    "description": "Spectacular twin islands 25km south of Krabi. Phi Phi Don has resorts, beaches and rock climbing. Phi Phi Leh (uninhabited) has Ao Maya of The Beach fame. Stunning coral reefs.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Ao Lo Dalum (Ko Phi Phi Don)",
+    "category": "beach",
+    "location": "Ko Phi Phi Don",
+    "description": "Beautiful bay north of Ban Ton Sai village, fringed by coconut palms. Trail leads to the famous viewpoint over the twin bays of Phi Phi. Picturesque at high tide.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Hat Laem Thong (Ko Phi Phi)",
+    "category": "beach",
+    "location": "Ko Phi Phi Don north",
+    "description": "Lovely strip of sand on Ko Phi Phi Don's northernmost tip. Among the best diving spots in the archipelago. Deep-sea fishing and cookery courses available.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Ko Phi Phi Leh",
+    "category": "island",
+    "location": "Krabi province",
+    "description": "Uninhabited island a quarter the size of Phi Phi Don. Pristine coves, rich coral reefs. Site of Ao Maya where The Beach was filmed. Viking Cave with prehistoric paintings.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Surin Islands",
+    "category": "dive-site",
+    "location": "Phangnga province, 60km offshore",
+    "description": "Five remote islands virtually uninhabited except for a small Chao Ley community. Among the world's best diving, with soft corals, shovel-nose rays and whale sharks.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Similan Islands",
+    "category": "dive-site",
+    "location": "Phangnga province, 100km offshore",
+    "description": "Nine granite islands offering some of the world's best diving. Crystal-white beaches, underwater grottoes, swim-through tunnels. Manta rays, whale sharks, sea turtles. Closed May-Oct.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Krabi",
+    "category": "neighborhood",
+    "location": "Krabi province, Upper Andaman Coast",
+    "description": "Fishing town capital of Krabi province. Ferry hub for Ko Lanta, Ko Phi Phi, and Ao Nang. Framed by dramatic limestone outcrops. Wat Tham Sua (Tiger Cave Temple) nearby.",
+    "price_range": "$"
+  },
+  {
+    "name": "Wat Tham Sua (Tiger Cave Temple)",
+    "category": "temple",
+    "location": "5km north of Krabi Town",
+    "description": "Famous forest temple built inside a cave, one of the most renowned in southern Thailand. 985-step staircase to large Buddha image and footprint with panoramic views of Krabi province.",
+    "price_range": "$"
+  },
+  {
+    "name": "Ao Nang",
+    "category": "beach",
+    "location": "11km west of Krabi Town",
+    "description": "Limestone-framed beach resort serving as base for day trips to Railay-Phra Nang headland. Emerald sea, hotels, seafood restaurants, sea canoeing. Long-tail boats to Railay.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Railay Beach",
+    "category": "beach",
+    "location": "Krabi province, accessible by boat only",
+    "description": "Stunning peninsula accessible only by long-tail boat, with sheer limestone cliffs, pristine white sand and emerald sea. East Railay and West Railay beaches. World-class rock climbing.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Hat Phra Nang",
+    "category": "beach",
+    "location": "Railay Peninsula, Krabi",
+    "description": "Widely considered the most beautiful beach in the Krabi area. Enclosed by dramatic limestone cliffs with the Tham Phra Nang Nok princess shrine. Excellent snorkeling.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Khao Sok National Park",
+    "category": "national-park",
+    "location": "Surat Thani province, 25km E of Takua Pa",
+    "description": "The largest tract of virgin rainforest in southern Thailand. 738 sq km rising to 960m with 100 spectacular lake islands on the Cheow Lan Lake. Elephants, tigers, bears.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Cheow Lan Lake",
+    "category": "attraction",
+    "location": "Khao Sok National Park",
+    "description": "Artificial emerald-green lake created by Rachabrapha Dam in 1982. 100 forested islands among dramatic limestone cliffs. Floating raft houses, kayaking, swimming, wildlife spotting.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Khao Phanom Bencha National Park",
+    "category": "national-park",
+    "location": "Krabi province, 20km N of Krabi",
+    "description": "500 sq km park named for a five-shouldered peak at 1,397m. 156 bird species including white-crowned hornbill. Huay To and Huay Sadeh waterfalls near the headquarters.",
+    "price_range": "$"
+  },
+  {
+    "name": "Khao Lak Coast",
+    "category": "beach",
+    "location": "Phangnga province",
+    "description": "Stretch of long beaches south of Takua Pa. Good base for Similan and Surin Island dive trips. Khao Lak (Lam Ru) National Park with monsoon forest and barking deer.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Ko Lanta",
+    "category": "island",
+    "location": "Krabi province, southeast",
+    "description": "Group of 52 islands with the main Ko Lanta Yai featuring forested hills, west-facing sandy bays, and some of the finest diving in Thailand. Long Beach on west coast is most popular.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Ranong",
+    "category": "neighborhood",
+    "location": "Ranong province",
+    "description": "Border town near Myanmar with natural hot springs channeled into tubs at Wat Tapotaram. Mangrove forest tours. Ferry access to Victoria Point in Myanmar.",
+    "price_range": "$"
+  },
+  {
+    "name": "Nakhon Si Thammarat",
+    "category": "historical",
+    "location": "Nakhon Si Thammarat province, Deep South",
+    "description": "Most historic city in the south, important from the 7th century Srivijaya Empire. Wat Phra Mahathat (Thailand's most sacred temples), Nakhon Si Thammarat National Museum, shadow puppet theater.",
+    "price_range": "$"
+  },
+  {
+    "name": "Wat Phra Mahathat (Nakhon Si Thammarat)",
+    "category": "temple",
+    "location": "Nakhon Si Thammarat",
+    "description": "One of Thailand's most sacred temples, thought to be at least 1,500 years old. 18th-century painted ceiling in Wihan Luang, Sukhothai-period emerald-inlay door. Major pilgrimage site.",
+    "price_range": "$"
+  },
+  {
+    "name": "Shadow Puppet Theater Suchart House",
+    "category": "attraction",
+    "location": "Nakhon Si Thammarat",
+    "description": "Workshop of master puppet maker Suchart Subsin keeping alive nang talung shadow puppetry. Watch puppets being cut from leather, buy finished puppets, occasional impromptu shows.",
+    "price_range": "$"
+  },
+  {
+    "name": "Tarutao National Marine Park",
+    "category": "national-park",
+    "location": "Satun province, 22km from Pak Bara",
+    "description": "Thailand's second marine national park with 51 islands. World-class diving, unspoiled scenery, diverse wildlife including sperm whales, dugongs and sea turtles. Open mid-Nov to mid-Apr only.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Ko Tarutao",
+    "category": "island",
+    "location": "Tarutao National Marine Park, Satun",
+    "description": "Largest island in Tarutao NMP, 26km long with tropical rainforest, pristine west coast beaches, Crocodile Cave, and To-bo cliff views. Best facilities in the park.",
+    "price_range": "$"
+  },
+  {
+    "name": "Ko Lipe",
+    "category": "island",
+    "location": "Tarutao National Marine Park, 1km south of Ko Adang",
+    "description": "Small island 5km from Malaysian Langkawi with immaculate Pattaya beach. Coconut plantation paths, excellent coral reefs nearby, growing backpacker and resort scene.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Ko Adang",
+    "category": "island",
+    "location": "Tarutao National Marine Park, Satun",
+    "description": "Rugged, thickly forested island 62km west of mainland. Year-round waterfalls including Rattana falls. Freshwater rock pool swimming. Excellent snorkeling and diving.",
+    "price_range": "$"
+  },
+  {
+    "name": "Trang's Andaman Islands",
+    "category": "island",
+    "location": "Trang province, Deep South",
+    "description": "50+ small islands with stunning sands and pristine corals barely touched by tourism. Ko Hai, Ko Muk (Emerald Cave), Ko Kradan (arguably the most beautiful), and Ko Libong for birdlife.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Ko Muk (Tham Morakhot / Emerald Cave)",
+    "category": "island",
+    "location": "Trang province Andaman Islands",
+    "description": "Island best known for the Tham Morakhot (Emerald Cave), a limestone tunnel leading from the sea to a hidden inland beach surrounded by cliffs. Entry by boat at low tide only.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Ko Kradan",
+    "category": "island",
+    "location": "Trang province Andaman Islands",
+    "description": "Arguably the most beautiful and most remote of Trang's Andaman Islands. White-sand beaches, good snorkeling. Voted one of the world's top beaches.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Hat Chao Mai National Park",
+    "category": "national-park",
+    "location": "Trang province, 50km west of Trang",
+    "description": "Coastal park with mangrove creeks, karst formations, casuarina-lined Pak Meng beach. Departure point for island tours. Dugongs can sometimes be spotted.",
+    "price_range": "$"
+  },
+  {
+    "name": "Trang",
+    "category": "neighborhood",
+    "location": "Trang province, Deep South",
+    "description": "Trading center since the 1st century AD with strong Chinese character. Known for Vegetarian Festival (rivaling Phuket), roasted pork, and its dim sum breakfast culture.",
+    "price_range": "$"
+  },
+  {
+    "name": "Songkhla",
+    "category": "neighborhood",
+    "location": "Songkhla province, Deep South",
+    "description": "Fishing port and cultural city on a headland between Gulf of Thailand and Thailand's largest lake. Multicultural heritage, Hat Samila beach, Songkhla National Museum, Masjid Central mosque.",
+    "price_range": "$"
+  },
+  {
+    "name": "Ko Yo Folklore Museum",
+    "category": "attraction",
+    "location": "Ko Yo island, Songkhla Lake",
+    "description": "Excellent folk museum on a hilltop island in Songkhla Lake reached by the Prem Tinsulanonda bridge. Displays on southern Thai history, ethnology, religion, fabrics and metalware.",
+    "price_range": "$"
+  },
+  {
+    "name": "Thale Ban National Park",
+    "category": "national-park",
+    "location": "Satun province, 37km from Satun near Malaysia border",
+    "description": "Dense tropical rainforest with waterfalls, sun bears, tigers, tapirs and rare birds including bat hawks. 102 sq km near Malaysian border. Pretty Yaroy waterfall, swimming pools.",
+    "price_range": "$"
+  },
+  {
+    "name": "Thale Noi Waterfowl Park",
+    "category": "national-park",
+    "location": "Phatthalung province, 32km NE of Phatthalung",
+    "description": "Thailand's largest wetland bird sanctuary and nesting ground for 150+ species. Up to 100,000 birds in January-April. Lotus flowers bloom February-March. Long-tail boat tours.",
+    "price_range": "$"
+  },
+  {
+    "name": "Hat Yai",
+    "category": "neighborhood",
+    "location": "Songkhla province, Deep South",
+    "description": "Thailand's third-largest city and major commercial hub near Malaysia border. Popular with Malaysian shoppers. Kim Yong market, Wat Hat Yai Nai with world's third-largest reclining Buddha.",
+    "price_range": "$"
+  },
+  {
+    "name": "Chumphon",
+    "category": "neighborhood",
+    "location": "Chumphon province, Western Seaboard",
+    "description": "Cultural transition point between Buddhist north and Muslim south. Gateway to Ko Tao ferries. Excellent reefs around nearby islands including Samet, Mattra, Ngam Yai, and Ngam Noi.",
+    "price_range": "$"
+  },
+  {
+    "name": "Surat Thani",
+    "category": "neighborhood",
+    "location": "Surat Thani province",
+    "description": "Major port and business center at the mouth of the Tapi and Phum Duang rivers. Gateway to Ko Samui, Ko Pha Ngan, and Ko Tao. Riverside markets and waterfront activity.",
+    "price_range": "$"
+  },
+  {
+    "name": "Phatthalung",
+    "category": "historical",
+    "location": "Phatthalung province, Deep South",
+    "description": "Rice-growing town considered the birthplace of nang talung shadow puppetry. Limestone hills with Wat Tham Kuha Sawan grotto temple and Khao Chaison Hot Springs.",
+    "price_range": "$"
+  },
+  {
+    "name": "Banthat Mountains",
+    "category": "national-park",
+    "location": "Trang province",
+    "description": "Forested mountains on eastern Trang province border with Malaysia. Home to the rare Sakai tribe. Spectacular waterfalls, caves, and wildlife including rare birds. Khao Chong Nature Center.",
+    "price_range": "$"
+  },
+  {
+    "name": "Karon Viewpoint (Three Beaches Hill)",
+    "category": "viewpoint",
+    "location": "Phuket, 2km from Hat Kata Noi",
+    "description": "Spectacular viewpoint also known as Three Beaches Hill overlooking Hat Karon and Hat Kata Yai simultaneously. One of the most photographed vistas in Phuket. Popular sunset spot.",
+    "price_range": "free"
+  },
+  {
+    "name": "Samet Nagashe Viewpoint",
+    "category": "viewpoint",
+    "location": "Phangnga province, 1 hour NE of Phuket",
+    "description": "Dramatic viewpoint overlooking the karst cliffs and islets of Phangnga Bay. One of southern Thailand's most spectacular panoramas.",
+    "price_range": "free"
+  },
+  {
+    "name": "Domsila Viewpoint (Ko Pha Ngan)",
+    "category": "viewpoint",
+    "location": "Ko Pha Ngan, above Nam Tok Phaeng waterfall",
+    "description": "Stunning jungle viewpoint reached by a short scramble above the Phaeng waterfall. Rock-perch views over the forested heart of Ko Pha Ngan.",
+    "price_range": "free"
+  },
+  {
+    "name": "Jon Suwan Mountain Viewpoint (Ko Tao)",
+    "category": "viewpoint",
+    "location": "Laem Tato, Ko Tao south",
+    "description": "Fine viewpoint on Laem Tato headland overlooking the deeply indented Ao Chalok Ban Kao bay and the wooded hills of Ko Tao's south coast.",
+    "price_range": "free"
+  },
+  {
+    "name": "Nang Yuan Viewpoint (Ko Tao)",
+    "category": "viewpoint",
+    "location": "Ko Nang Yuan, off Ko Tao",
+    "description": "Famous 15-minute hike from Ko Nang Yuan landing to a spectacular viewpoint over the three sandbar-linked islets. Popular at sunrise. Go early to beat the crowds.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Laem Thian (Ko Tao)",
+    "category": "dive-site",
+    "location": "Ko Tao east coast",
+    "description": "Isolated cape with a small white sand beach, best reached by boat. Known for underwater tunnels and swim-through passages made of limestone. Frequent unicorn fish sightings.",
+    "price_range": "$"
+  },
+  {
+    "name": "Chumphon Pinnacle",
+    "category": "dive-site",
+    "location": "Off Ko Tao, Gulf of Thailand",
+    "description": "One of Ko Tao's best dive sites with excellent visibility often up to 40m. Resident whale sharks, schooling fish, and soft corals. Best May-August.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Hin Daeng / Hin Muang",
+    "category": "dive-site",
+    "location": "Ko Lanta, Krabi province",
+    "description": "Two submerged pinnacles near Ko Lanta among the best dive sites in Thailand. Hin Daeng has manta rays and whale sharks; Hin Muang has leopard sharks, anemones and sea fans.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Ao Mae Hat (Ko Pha Ngan)",
+    "category": "beach",
+    "location": "Ko Pha Ngan northwest",
+    "description": "Beautiful isolated cove with crisp white sand connected to tiny Ko Ma island by a sandbar at low tide. The reefs off Ko Ma are among the best snorkeling spots on Ko Pha Ngan.",
+    "price_range": "$"
+  },
+  {
+    "name": "Ao Chalok Lam (Ko Pha Ngan)",
+    "category": "neighborhood",
+    "location": "Ko Pha Ngan north",
+    "description": "Authentic fishing village where dried squid hangs on the beach. Chao Mae Koan Im shrine nearby. Beaches improve further east toward Khom beach.",
+    "price_range": "$"
+  },
+  {
+    "name": "Phitsanulok",
+    "category": "historical",
+    "location": "Phitsanulok province, North Central Plains",
+    "description": "Northern town on the Nan River with Wat Phra Si Rattana Mahathat, home to the revered Phra Buddha Chinnarat image, one of the most copied Buddha images in Thailand.",
+    "price_range": "$"
+  },
+  {
+    "name": "Ko Sichang",
+    "category": "island",
+    "location": "Chonburi province, Eastern Seaboard",
+    "description": "Small island 12km off the coast of Si Racha. Former royal summer residence, rocky coastline, quiet beaches, Chao Pho Khao Yai shrine, and Chinese temple.",
+    "price_range": "$"
+  },
+  {
+    "name": "Phu Hin Rong Kla National Park",
+    "category": "national-park",
+    "location": "Phitsanulok/Loei border, North Central Plains",
+    "description": "Forested mountain plateau, former Communist Party of Thailand stronghold. Historical sites from the 1960s-80s guerrilla war, waterfalls, and cool climate at 1,820m.",
+    "price_range": "$"
+  },
+  {
+    "name": "Phayao",
+    "category": "neighborhood",
+    "location": "Phayao province, Far North",
+    "description": "Peaceful lakeside town with Kwan Phayao, one of northern Thailand's largest freshwater lakes. Wat Si Khom Kham with 18m Chiang Saen-era bronze Buddha overlooking the water.",
+    "price_range": "$"
+  },
+  {
+    "name": "Mae Sai",
+    "category": "neighborhood",
+    "location": "Chiang Rai province, Thai-Myanmar border",
+    "description": "Thailand's northernmost town and a major border crossing to Myanmar's Tachileik. Busy market with Myanmar lacquerware, jade, gems and cheap goods.",
+    "price_range": "$"
+  },
+  {
+    "name": "Khao Mai Kaew Cave (Ko Lanta)",
+    "category": "attraction",
+    "location": "Ko Lanta, Krabi province",
+    "description": "Large cave system in Ko Lanta's forested interior with stalactites and stalagmites. Guided tours available from Ban Sala Dan. Bats and cave life.",
+    "price_range": "$"
+  },
+  {
+    "name": "Bangrak (Big Buddha Beach, Ko Samui)",
+    "category": "beach",
+    "location": "Ko Samui north coast",
+    "description": "Beach also known as Big Buddha Beach, linked by causeway to Ko Faan island with its large gold-covered Big Buddha statue. Budget accommodations, ferry access to Ko Pha Ngan.",
+    "price_range": "$"
+  },
+  {
+    "name": "Chiang Khan",
+    "category": "neighborhood",
+    "location": "Loei province, Mekong River",
+    "description": "Charming Mekong riverside town with wooden shophouses, morning markets, and bicycle-friendly roads. Popular with Thai tourists for its old-fashioned atmosphere and Mekong sunsets.",
+    "price_range": "$"
+  },
+  {
+    "name": "Rock and Treehouse Resort",
+    "category": "hotel",
+    "location": "Khao Sok National Park, Surat Thani",
+    "description": "Unique resort on the fringes of Khao Sok National Park combining jungle immersion with supreme comfort. Treehouses and rock-perched accommodations in pristine rainforest setting.",
+    "price_range": "$$$"
+  },
+  {
+    "name": "Six Senses Ko Samui",
+    "category": "hotel",
+    "location": "Baan Plai Laem, Bophut, Ko Samui",
+    "description": "Collection of opulent villas in an unrivaled hillside setting overlooking the Gulf of Thailand. Six Senses signature spa and sustainable luxury ethos.",
+    "price_range": "$$$$"
+  },
+  {
+    "name": "Phra Nakhon Khiri (Khao Wang) Historical Park",
+    "category": "historical",
+    "location": "Phetchaburi",
+    "description": "Palace complex commissioned by Rama IV on three hills over Phetchaburi. Royal Palace, observatory, white chedi, and temple murals. Cable car access. Panoramic views.",
+    "price_range": "$"
+  },
+  {
+    "name": "Ko Hong (Phangnga Bay)",
+    "category": "island",
+    "location": "Off Krabi coast, Phangnga Bay",
+    "description": "Island with a vast network of lagoons (hongs), sea caves and tunnels beneath it. Pristine white-sand beaches, mangrove forest. Excellent sea kayaking.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Phi Phi-Hat Nopparat Thara National Marine Park",
+    "category": "national-park",
+    "location": "West of Ao Nang, Krabi province",
+    "description": "150 sq km marine park encompassing Ko Phi Phi, Ko Mai Phai, Ko Yung and 11 other islands. Park headquarters overlook stunning Hat Nopparat Thara beaches.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Khlong Thom",
+    "category": "attraction",
+    "location": "25km south of Krabi Town",
+    "description": "Town with the Wat Khlong Thom museum of archaeological finds including distinctive lukbat beads. Natural hot spring in forest 12km inland ideal for swimming. Tung Tieo forest trail.",
+    "price_range": "$"
+  },
+  {
+    "name": "Thung Khai Botanic Garden",
+    "category": "attraction",
+    "location": "Trang province",
+    "description": "Relaxing botanical garden with rare and lush foliage. Treetop canopy walk with bridges 18m off the ground for birdwatching. Day trip from Trang.",
+    "price_range": "$"
+  },
+  {
+    "name": "JW Marriott Khao Lak Resort",
+    "category": "hotel",
+    "location": "Khao Lak, Phangnga province",
+    "description": "Beautiful beachfront resort with pavilion-style buildings. Mediterranean restaurants, beach access, and proximity to Similan and Surin Island dive trips.",
+    "price_range": "$$$"
+  },
+  {
+    "name": "Pra Baht Mountain (Khao Kitchakut NP)",
+    "category": "viewpoint",
+    "location": "Khao Kitchakut National Park, Chanthaburi",
+    "description": "Four-hour climb to summit with an image of the Buddha's Footprint etched in granite. Major pilgrimage site, especially in Jan-Feb. Krathin waterfall at the base.",
+    "price_range": "$"
+  },
+  {
+    "name": "Masjid Central Songkhla",
+    "category": "attraction",
+    "location": "Songkhla",
+    "description": "Grand mosque on the highway between Hat Yai and Songkhla. Very grand architecture with breathtaking surrounding views. Vendors sell food underneath the building.",
+    "price_range": "free"
+  },
+  {
+    "name": "Trat",
+    "category": "neighborhood",
+    "location": "Trat province, Eastern Seaboard",
+    "description": "Small provincial capital and gateway to Ko Chang. Busy covered market on Sukhumvit Road, gem-mining villages nearby (Bo Rai), and Wat Bupharam in pleasant grounds.",
+    "price_range": "$"
+  }
+]

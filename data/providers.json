@@ -1,0 +1,4068 @@
+{
+  "cambodia": {
+    "banking": [
+      {
+        "id": "cambodia_banking_001",
+        "name": "The Image",
+        "category": "banking",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "ouse / Holly Wilmeth; Keystone-France; Philippe Le Tellier; LightRocket / Ben Davies; Lonely Planet Images / Grant Dixon; Michael Melford; Roland Neve",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_banking_002",
+        "name": "Cambodian Banks (with promotional rates)",
+        "category": "banking",
+        "country": "cambodia",
+        "city": "",
+        "description": "Banks offering attractive interest rates. Author observed 11% promotional rate on US dollar deposits. Useful for Asia-focused investors.",
+        "contact": {},
+        "source_books": [
+          "nomad-capitalist"
+        ]
+      }
+    ],
+    "hospitals": [
+      {
+        "id": "cambodia_hospitals_001",
+        "name": "Royal Phnom Penh",
+        "category": "hospitals",
+        "country": "cambodia",
+        "city": "Phnom Penh",
+        "description": " Safe Space Alliance d pinpoints your nearest place of refuge. Safe Space Alliance ∑ safespacealliance.com Health Healthcare provision is generally po",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_hospitals_002",
+        "name": "Sunrise",
+        "category": "hospitals",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "ivided into two sections covering Cambodia and Laos . These sections have been divided into eight color-coded sightseeing regions, as shown on the map",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      }
+    ],
+    "hotels": [
+      {
+        "id": "cambodia_hotels_001",
+        "name": "Raffles",
+        "category": "hotels",
+        "country": "cambodia",
+        "city": "Phnom Penh",
+        "description": " off the river and an ambience redolent of a Graham Greene or John le Carré novel.  E2 ⌂ 363 Sisowath Quay ∑ fcccambodia.com Elephant Bar Oozing vint",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_hotels_002",
+        "name": "Sambor Village",
+        "category": "hotels",
+        "country": "cambodia",
+        "city": "Kompong Thom",
+        "description": "ttractive kramas (scarves) by local girls; the scarves can be bought in the farm shop. Mulberry trees dot the farm, the leaves of which are fed to the",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_hotels_003",
+        "name": "Nature",
+        "category": "hotels",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": " numerous animals such as gibbons, sun bears, elephants, and tigers. The enigmatic Irrawady dolphins can only be sighted in Cambodia. Discover Reasons",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_hotels_004",
+        "name": "Sokha Beach",
+        "category": "hotels",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "is a mostly privately owned beach, with fine, pale sand and clear water. Visitors can either buy drinks from the hotel’s beach café to avoid paying an",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_hotels_005",
+        "name": "Sahaa Beach",
+        "category": "hotels",
+        "country": "cambodia",
+        "city": "Sihanoukville",
+        "description": " number of small resorts, which offer reasonably priced lodgings close to the beach. The beach is not served by public transport but can be reached by",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_hotels_006",
+        "name": "Asian",
+        "category": "hotels",
+        "country": "cambodia",
+        "city": "Phnom Penh",
+        "description": " at the Phnom Tamao Rescue Center, near Phnom Penh Tigers The very notion of a tiger is enough to fire the imagination,and the fact that an endangered",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_hotels_007",
+        "name": "Tara",
+        "category": "hotels",
+        "country": "cambodia",
+        "city": "Kampot",
+        "description": " at Bokor National Park, Kampot Province Experience Southern Cambodia stay Knai Bang Chatt The striking modernist villas at this upscale resort stand ",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_hotels_008",
+        "name": "Luang Say",
+        "category": "hotels",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": " Buddhism. It also has a temple bell fashioned from an American cluster bomb. Experience Northern Laos stay Pou Villa Half-timbered villas on a forest",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_hotels_009",
+        "name": "Golden",
+        "category": "hotels",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "rkay Beach. Victory Beach is about 984 ft (300 m) long, and its western orientation means that it is perfectly aligned to view sunsets. Late-night ven",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_hotels_010",
+        "name": "Inthira",
+        "category": "hotels",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "mestone leaf warbler. There are exciting adventure and ecotourism facilities here too, including trekking and kayaking. Trips can be organized by visi",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_hotels_011",
+        "name": "Champasak Palace",
+        "category": "hotels",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "town has attractions of its own. The Dao Heuang Market, close to the bridge, is a huge complex rivaling Vientiane’s Talat Sao , where local textiles a",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_hotels_012",
+        "name": "Pakse",
+        "category": "hotels",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "he Dong Natad National Protected Area , northeast of town. Evening Back in Savannakhet, take an evening stroll along the banks of the Mekong, and dine",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_hotels_013",
+        "name": "La Folie",
+        "category": "hotels",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "ht to date back to the time of Wat Phu Champasak. Visitors will find adequate accommodation facilities at the community guesthouse in the village of B",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_hotels_014",
+        "name": "Tadlo",
+        "category": "hotels",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": " the area’s waterfalls are a draw for visitors. Among the more popular are Tat Fane, a 360-ft- (120-m-) high cascade, and the 120-ft- (40-m-) high Tat",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      }
+    ],
+    "other": [
+      {
+        "id": "cambodia_other_001",
+        "name": "Prek Toal Bird",
+        "category": "other",
+        "country": "cambodia",
+        "city": "Siem Reap",
+        "description": "ap, enjoy a hearty lunch at NGO-run Haven restaurant (Chocolate Rd) , then sign up for an afternoon boat trip to Tonlé Sap , the vast lake that lies t",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_other_002",
+        "name": "Kep National",
+        "category": "other",
+        "country": "cambodia",
+        "city": "Sihanoukville",
+        "description": "ver Rd) . Day 6 Morning Enjoy a lazy morning lounging by the riverside or wandering among Kampot’s Colonial buildings. Stop off for coffee and cake at",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_other_003",
+        "name": "Otres",
+        "category": "other",
+        "country": "cambodia",
+        "city": "Sihanoukville",
+        "description": "the most accessible of Cambodia’s protected areas. Evening Take your pick of the bars and restaurants along the riverfront in Kampot. Day 7 Morning En",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_other_004",
+        "name": "Breathtaking Beaches Secluded Paradises Bokor National",
+        "category": "other",
+        "country": "cambodia",
+        "city": "Kep",
+        "description": "Riding like a ship at anchor in the placid waters south of Kep, pretty little Koh Tonsay – also known as Rabbit Island – has all the palm trees, hammo",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_other_005",
+        "name": "Botum Sakor National",
+        "category": "other",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "aradise. Cambodia and Laos for Breathtaking Beaches Secluded Paradises Bokor National Park This mountaintop escape offers stunning views. Don Daeng Qu",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_other_006",
+        "name": "Botum Sakor National Park Botum Sakor National",
+        "category": "other",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "enters. Land and sea lock together here amid some of the best preserved mangrove forests in Asia. The shallow waters and low-lying coastal jungle are ",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_other_007",
+        "name": "Ream National",
+        "category": "other",
+        "country": "cambodia",
+        "city": "Sihanoukville",
+        "description": " Botum Sakor is the least visited of Cambodia’s coastal national parks. Developers have moved into the western section of the park, but its central fo",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_other_008",
+        "name": "Bokor National",
+        "category": "other",
+        "country": "cambodia",
+        "city": "Kep",
+        "description": "id waters south of Kep, pretty little Koh Tonsay – also known as Rabbit Island – has all the palm trees, hammocks, and ramshackle charm you need to cr",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_other_009",
+        "name": "The Kep Thmey",
+        "category": "other",
+        "country": "cambodia",
+        "city": "Kampot",
+        "description": "re active experience, and Vang Vieng has become the kayaking capital of the region. Kitesurfing in Kampot While the Gulf of Thailand seldom stirs up l",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_other_010",
+        "name": "Phnom Kulen National",
+        "category": "other",
+        "country": "cambodia",
+        "city": "Kampot",
+        "description": " love of the vertical. There are enough challenging crags to keep climbing afficionados going for generations, but there are also some great, easy-goi",
+        "contact": {
+          "website": "www.tonkintravel.com"
+        },
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_other_011",
+        "name": "Virachey National",
+        "category": "other",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "ng Ban Lung At the heart of rugged Rattanakiri, Cambodia’s farthest-flung province, Ban Lung feels like a true frontier town under a patina of red dus",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_other_012",
+        "name": "Lean Preah Sre",
+        "category": "other",
+        "country": "cambodia",
+        "city": "Phnom Penh",
+        "description": "tory over Genocide Day (May 9) . Somber gatherings commemorate the atrocities carried out by the Khmer Rouge. △ King’s Birthday (May 13) . Look out fo",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_other_013",
+        "name": "Koki",
+        "category": "other",
+        "country": "cambodia",
+        "city": "Phnom Penh",
+        "description": "o read the labels Experience Phnom Penh Must See 1 Royal Palace and Silver Pagoda Experience More 2 National Museum of Cambodia 3 Wat Ounalom 4 Wat Ph",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_other_014",
+        "name": "Khmer Angkor",
+        "category": "other",
+        "country": "cambodia",
+        "city": "Siem Reap",
+        "description": "range of shows and spectacles – such as apsara dances and fishing ceremonies – provide an insight into the country’s ancient traditions. g Siem Reap a",
+        "contact": {
+          "website": "www.khmerangkortourguide.com"
+        },
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_other_015",
+        "name": "Cardamom",
+        "category": "other",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": " sun bears, elephants, and tigers. The enigmatic Irrawady dolphins can only be sighted in Cambodia. Discover Reasons to Love Cambodia and Laos 9 jungl",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_other_016",
+        "name": "Highland",
+        "category": "other",
+        "country": "cambodia",
+        "city": "Ratanakiri",
+        "description": "fer, with riverine sunset trips operating at inflated prices, and the Chenla period ruins of Prasat Preah Ko a short distance away. Homestay and trekk",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_other_017",
+        "name": "Kirirom National",
+        "category": "other",
+        "country": "cambodia",
+        "city": "Sihanoukville",
+        "description": "Sihanoukville and make for excellent day-trip options. The region is also home to several wildlife preserves. Ream National Park envelops a vast swath",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_other_018",
+        "name": "Independence",
+        "category": "other",
+        "country": "cambodia",
+        "city": "Phnom Penh",
+        "description": " monks’ retreat sees offerings made to monks at temples across the country. △ Sihnouk’s Birthday (Oct 31) . Processions around the Royal Palace in Phn",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_other_019",
+        "name": "Victory",
+        "category": "other",
+        "country": "cambodia",
+        "city": "Phnom Penh",
+        "description": "le, the southern islands, and Kampot Experience Snorkeling over the teeming coral reefs around the southern islands Go To: southern Cambodia i Experie",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_other_020",
+        "name": "Lamherkay",
+        "category": "other",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": " Experience Southern Cambodia n Double-tap image to read the labels  Google Map 1 Victory Beach ⌂ 2 miles (3 km) NW of town center The pretty, white-",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_other_021",
+        "name": "Sokha",
+        "category": "other",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "is a mostly privately owned beach, with fine, pale sand and clear water. Visitors can either buy drinks from the hotel’s beach café to avoid paying an",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_other_022",
+        "name": "Occheuteal",
+        "category": "other",
+        "country": "cambodia",
+        "city": "Sihanoukville",
+        "description": "ling Sokha Beach Resort, which officially owns this stretch of coast. Visitors who want to linger have to pay an entrance fee, which includes use of t",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_other_023",
+        "name": "Serendipity",
+        "category": "other",
+        "country": "cambodia",
+        "city": "Sihanoukville",
+        "description": "he main tourist hotspot in Sihanoukville, and is the closest to the hotel strip. The beach’s northern end is heavily built up, with a strip of shack-l",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_other_024",
+        "name": "Prek Treng",
+        "category": "other",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "eavily built up, with a strip of shack-like bar-restaurants and watersports companies lining the beach. The small rocky cove here, known as Serendipit",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_other_025",
+        "name": "Long",
+        "category": "other",
+        "country": "cambodia",
+        "city": "Sihanoukville",
+        "description": "h has a beach party scene fit to rival those of neighboring Thailand. Nevertheless, there’s plenty of space on Koh Rong to escape the crowds, and most",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_other_026",
+        "name": "Sunset",
+        "category": "other",
+        "country": "cambodia",
+        "city": "Siem Reap",
+        "description": "ap, a sophisticated town with lively nightlife and great restaurants. Best for Exploring the temples of Angkor Home to Angkor Wat, Ta Prohm, and the B",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_other_027",
+        "name": "Lazy",
+        "category": "other",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "r those looking to relax, rather than party. The main point of entry – and main accommodation center – is at Saracen Bay on the east coast, a sheltere",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_other_028",
+        "name": "Kep",
+        "category": "other",
+        "country": "cambodia",
+        "city": "Sihanoukville",
+        "description": "ver Rd) . Day 6 Morning Enjoy a lazy morning lounging by the riverside or wandering among Kampot’s Colonial buildings. Stop off for coffee and cake at",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_other_029",
+        "name": "Coconut",
+        "category": "other",
+        "country": "cambodia",
+        "city": "Kep",
+        "description": "each is about 1 mile (2 km) long and made up of imported yellow sand, which is regularly topped up due to erosion. The bay’s waters are extremely shal",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_other_030",
+        "name": "Angkoul",
+        "category": "other",
+        "country": "cambodia",
+        "city": "Kampot",
+        "description": "reserves in Cambodia, Kep National Park occupies the hilltop directly behind Kep town. A 5-mile- (8-km-) long trail loops around the hillside, passing",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_other_031",
+        "name": "Kaysone Phomvihane Memorial Cave",
+        "category": "other",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "the river, or at the homes of the weavers themselves. Directions to the weavers’ homes are provided by the town’s excellent local tourist office on th",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_other_032",
+        "name": "The Plantation",
+        "category": "other",
+        "country": "cambodia",
+        "city": "",
+        "description": "High-end resort/accommodation. Preferred by wealthy expats and bankers. Luxurious facility for relaxation and networking.",
+        "contact": {},
+        "source_books": [
+          "nomad-capitalist"
+        ]
+      },
+      {
+        "id": "cambodia_other_033",
+        "name": "The Blue Pumpkin",
+        "category": "other",
+        "country": "cambodia",
+        "city": "",
+        "description": "Successful business - fruit and cake stand - started by French expat and Thai wife. Grew to become millionaire-producing enterprise. Example of successful small business in Cambodia.",
+        "contact": {},
+        "source_books": [
+          "nomad-capitalist"
+        ]
+      }
+    ],
+    "restaurants": [
+      {
+        "id": "cambodia_restaurants_001",
+        "name": "Malis",
+        "category": "restaurants",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "gh energy, take in the sunset from Phnom Bakheng – along with hundreds of fellow travelers – before heading back to town. Evening Reward yourself afte",
+        "contact": {
+          "website": "www.malis-restaurant.com/malis-siem-reap"
+        },
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_restaurants_002",
+        "name": "The Little Red Fox Espresso",
+        "category": "restaurants",
+        "country": "cambodia",
+        "city": "Siem Reap",
+        "description": " Night Market. g Discover Cambodia and Laos g Contents Discover Itineraries 7 DAYS A Tour of Cambodia Day 1 Morning Make Siem Reap your entry point fo",
+        "contact": {
+          "website": "www.thelittleredfoxespresso.com"
+        },
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_restaurants_003",
+        "name": "Lonely Tree",
+        "category": "restaurants",
+        "country": "cambodia",
+        "city": "Battambang",
+        "description": "asar Nat and then beside the riverfront. Evening Enjoy a leisurely dinner, then continue south to explore the night market (St 1) at dusk. Day 3 Morni",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_restaurants_004",
+        "name": "Bamboozle",
+        "category": "restaurants",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "ing down, find your bearings with a walk around the town centre. Stop off at the Mines Advisory Group’s Visitor Information Center for some sobering i",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_restaurants_005",
+        "name": "Bakery",
+        "category": "restaurants",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "ead out to explore craggy caves. Evening End your day with a stroll along the riverfront before sampling Vang Vieng’s impressive array of bars and res",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_restaurants_006",
+        "name": "Chokdee",
+        "category": "restaurants",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "election of souvenirs. Next, visit the magnificent Wat Si Muang . Afternoon After lunch in one of the many cafés on Fa Ngum Road, visit the COPE Visit",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_restaurants_007",
+        "name": "Annabelle",
+        "category": "restaurants",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "s has a serious taste for French baguettes. Served filled with pâté, pickles, and salad from stalls in markets and bus terminals all over the country,",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_restaurants_008",
+        "name": "Elephant",
+        "category": "restaurants",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "annels. Bokor National Park Though most visitors only see the Colonial relics and modern Chinese developments at the old Bokor Hill Station, this larg",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_restaurants_009",
+        "name": "Epic Arts",
+        "category": "restaurants",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "in, and rocky shelves that are ideal for sunbathing. There are also plenty of simple open-air cafés serving tasty local food. Keen hikers can head up ",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      }
+    ],
+    "tourist_attractions": [
+      {
+        "id": "cambodia_tourist_attractions_001",
+        "name": "Angkor",
+        "category": "tourist_attractions",
+        "country": "cambodia",
+        "city": "Siem Reap",
+        "description": "e Encounters Cambodia and Laos for Adventurers Cambodia and Laos for Photographers Cambodia and Laos for Mesmerizing Markets Cambodia and Laos for Off",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_tourist_attractions_002",
+        "name": "Angkor Night",
+        "category": "tourist_attractions",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": " head farther out to the Prek Toal Bird Sanctuary or the pretty stilt village of Kompong Phhluk, which is particularly photogenic late in the day. Eve",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_tourist_attractions_003",
+        "name": "Silver",
+        "category": "tourist_attractions",
+        "country": "cambodia",
+        "city": "Phnom Penh",
+        "description": " an express minibus to Phnom Penh, then sit back and enjoy the six-hour ride along one of Cambodia’s better highways. Afternoon Arrive in the heaving ",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_tourist_attractions_004",
+        "name": "Night",
+        "category": "tourist_attractions",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "arther out to the Prek Toal Bird Sanctuary or the pretty stilt village of Kompong Phhluk, which is particularly photogenic late in the day. Evening On",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_tourist_attractions_005",
+        "name": "Chao Mahesak",
+        "category": "tourist_attractions",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "noon Charter a tuk-tuk for a foray into the forests of the Dong Natad National Protected Area , northeast of town. Evening Back in Savannakhet, take a",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_tourist_attractions_006",
+        "name": "Angkor Night Market Angkor Night",
+        "category": "tourist_attractions",
+        "country": "cambodia",
+        "city": "Siem Reap",
+        "description": " social institution and an engine house of culinary and craft-based culture. Known as psar in Cambodia and talat in Laos, they run the gamut from gent",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_tourist_attractions_007",
+        "name": "Handicraft Night",
+        "category": "tourist_attractions",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "arket is an extravaganza of handicrafts, featuring every imaginable take-home trinket, and a few real treasures for those prepared to hunt. In among t",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_tourist_attractions_008",
+        "name": "Phnom Penh Central",
+        "category": "tourist_attractions",
+        "country": "cambodia",
+        "city": "Phnom Penh",
+        "description": " introduction to the world of Southeast Asian market commerce, this nightly souvenir bazaar may be thoroughly tourist-oriented, but the vendors avoid ",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_tourist_attractions_009",
+        "name": "Battambang Night",
+        "category": "tourist_attractions",
+        "country": "cambodia",
+        "city": "Phnom Penh",
+        "description": "ibrant circus of flavors, served up with minimal fuss. All the classic Cambodian dishes are designed to be eaten on the go and can be found at street ",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_tourist_attractions_010",
+        "name": "Ta Prohm",
+        "category": "tourist_attractions",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "fused with a certain wild romance – Cambodia and Laos have an irresistible allure for travelers. There are many reasons to love these beautiful countr",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_tourist_attractions_011",
+        "name": "The Silver",
+        "category": "tourist_attractions",
+        "country": "cambodia",
+        "city": "Phnom Penh",
+        "description": "isitors. Next to this building stands the royal guesthouse known as Villa Kantha Bopha, which was built in 1956 and named after the late Princess Kant",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_tourist_attractions_012",
+        "name": "Russian",
+        "category": "tourist_attractions",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": " visitors to understand the brutal history of the Khmer Rouge period. Visitors need to cover their shoulders and legs while visiting the museum.  Goo",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_tourist_attractions_013",
+        "name": "From Central",
+        "category": "tourist_attractions",
+        "country": "cambodia",
+        "city": "Phnom Penh",
+        "description": "y lasting one or two hours, some include dinner and drinks. Smaller boats can also be hired on the spot for private trips, a short way north of the ma",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_tourist_attractions_014",
+        "name": "Picture Perfect Angkor",
+        "category": "tourist_attractions",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "andoned, though a handful of monks keep Angkor Wat itself active until the Colonial era. 1860 French explorer Henri Mouhot visits Angkor Wat. Though n",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_tourist_attractions_015",
+        "name": "Temple Angkor",
+        "category": "tourist_attractions",
+        "country": "cambodia",
+        "city": "Siem Reap",
+        "description": "lected in the giant pool, head to the temple shortly before it closes at 6pm, when the five towers are bathed in golden light. Crouch down by the pool",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_tourist_attractions_016",
+        "name": "Sacred",
+        "category": "tourist_attractions",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "t the history of the palace.  Google Map 1 Royal Treasury Also called the “bronze palace” this narrow building contains regalia used in royal coronat",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_tourist_attractions_017",
+        "name": "Lion",
+        "category": "tourist_attractions",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "mi-cleared jungle, the ruins are all that remain of the ancient capital of Isanapura. There are three main complexes here – Preah Sambor (North Group)",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_tourist_attractions_018",
+        "name": "Crab",
+        "category": "tourist_attractions",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "and Laos Your Way Coastal Wildlife Hawksbill Turtles Found in shallow waters, mostly feeding off of sponges. The White-Tip Reef Shark Growing up to 5 ",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_tourist_attractions_019",
+        "name": "Boun",
+        "category": "tourist_attractions",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "oMa Bakery Café (Setthathirat Rd) . Afternoon Explore the lively streets northeast of the river, stopping off at Haw Pha Kaew to admire the bronze Bud",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_tourist_attractions_020",
+        "name": "Morning",
+        "category": "tourist_attractions",
+        "country": "cambodia",
+        "city": "Siem Reap",
+        "description": "varied countries. Discover Itineraries 2 Days in Angkor and Siem Reap 7 Days A Tour of Cambodia 7 Days A Tour of Northern Laos 2 Weeks Along the Mekon",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_tourist_attractions_021",
+        "name": "Forest",
+        "category": "tourist_attractions",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "Sok Pa Luang  E5 ⌂ Off Khu Vieng Rd # 8am–3pm daily A visit to this simple wat, in a quiet outer suburb, presents an interesting alternative to visit",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_tourist_attractions_022",
+        "name": "Experience Luang Prabang Lao",
+        "category": "tourist_attractions",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "vations to the older buildings. Insider tip Visit Early The temple gets very busy from around 10am onwards. To see it at its best, with just monks and",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_tourist_attractions_023",
+        "name": "Luang Prabang Night",
+        "category": "tourist_attractions",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "built in 1904, the main buildings blend the Beaux Arts style with traditional Lao elements. When the monarchy was overthrown in 1975, the country’s Co",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_tourist_attractions_024",
+        "name": "Between Dara",
+        "category": "tourist_attractions",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "ll boots, and with a parrot on each shoulder. The window shutters show a long-haired Westerner with a dog at his feet. t Monks descending the steps fr",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_tourist_attractions_025",
+        "name": "From",
+        "category": "tourist_attractions",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "nd Laos Lush, intoxicating, and suffused with a certain wild romance – Cambodia and Laos have an irresistible allure for travelers. There are many rea",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_tourist_attractions_026",
+        "name": "Peace",
+        "category": "tourist_attractions",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "ap 21 \" Santi Chedi  B2 ⌂ 3 miles (5 km) E of Luang Prabang # 8am–5pm daily t Golden stupa of Santi Chedi, overlooking the Nam Khan Built in 1988 wit",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_tourist_attractions_027",
+        "name": "Mountain",
+        "category": "tourist_attractions",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "s, elephants, and tigers. The enigmatic Irrawady dolphins can only be sighted in Cambodia. Discover Reasons to Love Cambodia and Laos 9 jungle adventu",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_tourist_attractions_028",
+        "name": "The Main",
+        "category": "tourist_attractions",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "that these served as separate worship facilities for men and women. Beyond these lie the smaller Nandi Pavilion, dedicated to the sacred bull Nandi, t",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_tourist_attractions_029",
+        "name": "The Dao Heuang",
+        "category": "tourist_attractions",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "ekong. The completion of a bridge across the Mekong just south of town, has enabled brisker trade with Thailand. Although Pakse serves as a jumping-of",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      }
+    ],
+    "transport": [
+      {
+        "id": "cambodia_transport_001",
+        "name": "Public",
+        "category": "transport",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "ID-19 Increased rates of infection may result in temporary opening hours and/or closures. Always check ahead before visiting museums, attractions and ",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_transport_002",
+        "name": "Glance Public",
+        "category": "transport",
+        "country": "cambodia",
+        "city": "Siem Reap",
+        "description": "vestment, both Siem Reap and Sihanoukville are more pedestrian-friendly, while the historic heart of Battambang is a delight to walk around. For a hik",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_transport_003",
+        "name": "City Taxi Fare Public",
+        "category": "transport",
+        "country": "cambodia",
+        "city": "Siem Reap",
+        "description": "ublic Transport costs TOP TIP Make sure you agree tuk-tuk, moto, and cyclo fares before you begin your journey. Need to know Getting Around Cambodia S",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      },
+      {
+        "id": "cambodia_transport_004",
+        "name": "Private",
+        "category": "transport",
+        "country": "cambodia",
+        "city": "Cambodia",
+        "description": "alled in advance for pick-ups. In other places it is possible to find a car with a driver, but this usually needs to be arranged in advance of your vi",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-cambodia-laos"
+        ]
+      }
+    ]
+  },
+  "global": {
+    "architects": [
+      {
+        "id": "global_architects_001",
+        "name": "Jean-Michel Cousteau",
+        "category": "architects",
+        "country": "global",
+        "city": "Los Angeles/Monaco",
+        "description": "Ocean conservationist and eco-resort developer, founder of Jean-Michel Cousteau Fiji Islands Resort",
+        "contact": {},
+        "source_books": [
+          "eco-resorts-bromberek"
+        ]
+      },
+      {
+        "id": "global_architects_002",
+        "name": "Steven V. Szokolay",
+        "category": "architects",
+        "country": "global",
+        "city": "Brisbane",
+        "description": "Leading expert in tropical architecture, climate-responsive design, and passive solar design. Multiple authored works on tropical building design",
+        "contact": {},
+        "source_books": [
+          "eco-resorts-bromberek"
+        ]
+      },
+      {
+        "id": "global_architects_003",
+        "name": "Simon Velez",
+        "category": "architects",
+        "country": "global",
+        "city": "Bogota",
+        "description": "Pioneering architect of bamboo structures and sustainable design. Author of 'Grow Your Own House'",
+        "contact": {},
+        "source_books": [
+          "eco-resorts-bromberek"
+        ]
+      },
+      {
+        "id": "global_architects_004",
+        "name": "Victor Olgyay",
+        "category": "architects",
+        "country": "global",
+        "city": "Princeton",
+        "description": "Pioneer of bioclimatic architecture. Author 'Design with Climate' - foundational work on climate-responsive design",
+        "contact": {},
+        "source_books": [
+          "eco-resorts-bromberek"
+        ]
+      },
+      {
+        "id": "global_architects_005",
+        "name": "Aladar Olgyay",
+        "category": "architects",
+        "country": "global",
+        "city": "Princeton",
+        "description": "Co-author with Victor Olgyay on climate-responsive architectural design principles",
+        "contact": {},
+        "source_books": [
+          "eco-resorts-bromberek"
+        ]
+      },
+      {
+        "id": "global_architects_006",
+        "name": "Susan Roaf",
+        "category": "architects",
+        "country": "global",
+        "city": "Oxford/Denver",
+        "description": "Expert in energy-efficient building design and ecohouse design. Multiple publications on sustainable architecture",
+        "contact": {},
+        "source_books": [
+          "eco-resorts-bromberek"
+        ]
+      },
+      {
+        "id": "global_architects_007",
+        "name": "Mark Hancock",
+        "category": "architects",
+        "country": "global",
+        "city": "Oxford",
+        "description": "Co-author on energy-efficient building design, sustainable architecture",
+        "contact": {},
+        "source_books": [
+          "eco-resorts-bromberek"
+        ]
+      },
+      {
+        "id": "global_architects_008",
+        "name": "Peter Smith",
+        "category": "architects",
+        "country": "global",
+        "city": "London",
+        "description": "Specialist in eco-refurbishment and sustainable design. Author on solar systems and building design",
+        "contact": {},
+        "source_books": [
+          "eco-resorts-bromberek"
+        ]
+      },
+      {
+        "id": "global_architects_009",
+        "name": "Vittorio Garatti",
+        "category": "architects",
+        "country": "global",
+        "city": "",
+        "description": "Modernist architect with sustainable design principles, influenced tropical modernism",
+        "contact": {},
+        "source_books": [
+          "eco-resorts-bromberek"
+        ]
+      },
+      {
+        "id": "global_architects_010",
+        "name": "Greater Vancouver Regional District",
+        "category": "architects",
+        "country": "global",
+        "city": "Vancouver",
+        "description": "Published 'Best practical guide: material choices for sustainable design'",
+        "contact": {},
+        "source_books": [
+          "eco-resorts-bromberek"
+        ]
+      },
+      {
+        "id": "global_architects_011",
+        "name": "Bureau of Meteorology (National Climate Centre)",
+        "category": "architects",
+        "country": "global",
+        "city": "Melbourne",
+        "description": "Meteorological data provider for climate and weather analysis in tropical regions",
+        "contact": {},
+        "source_books": [
+          "eco-resorts-bromberek"
+        ]
+      },
+      {
+        "id": "global_architects_012",
+        "name": "Conservation International",
+        "category": "architects",
+        "country": "global",
+        "city": "Washington, DC",
+        "description": "Environmental consulting organization. Published practical guide for environmental and social issues in accommodations",
+        "contact": {},
+        "source_books": [
+          "eco-resorts-bromberek"
+        ]
+      },
+      {
+        "id": "global_architects_013",
+        "name": "Northern Territory University",
+        "category": "architects",
+        "country": "global",
+        "city": "Darwin",
+        "description": "Research institution for tropical building energy management and catering establishment efficiency",
+        "contact": {},
+        "source_books": [
+          "eco-resorts-bromberek"
+        ]
+      },
+      {
+        "id": "global_architects_014",
+        "name": "University of Queensland",
+        "category": "architects",
+        "country": "global",
+        "city": "Brisbane",
+        "description": "Research on climatic design of houses, tropical housing standards, and thermal design",
+        "contact": {},
+        "source_books": [
+          "eco-resorts-bromberek"
+        ]
+      },
+      {
+        "id": "global_architects_015",
+        "name": "RAIA Education Division",
+        "category": "architects",
+        "country": "global",
+        "city": "Canberra",
+        "description": "Royal Australian Institute of Architects education and research on climatic design",
+        "contact": {},
+        "source_books": [
+          "eco-resorts-bromberek"
+        ]
+      },
+      {
+        "id": "global_architects_016",
+        "name": "Markus Heinsdorff",
+        "category": "architects",
+        "country": "global",
+        "city": "Unknown",
+        "description": "Architect known for pavilion designs, furniture design with bamboo",
+        "contact": {},
+        "source_books": [
+          "building-with-bamboo"
+        ]
+      },
+      {
+        "id": "global_architects_017",
+        "name": "Simón Vélez",
+        "category": "architects",
+        "country": "global",
+        "city": "Unknown",
+        "description": "Prominent Colombian architect specializing in bamboo construction",
+        "contact": {},
+        "source_books": [
+          "building-with-bamboo"
+        ]
+      },
+      {
+        "id": "global_architects_018",
+        "name": "Simón Vélez, Marcelo Villegas",
+        "category": "architects",
+        "country": "global",
+        "city": "Unknown",
+        "description": "Architectural team working with bamboo in Colombia",
+        "contact": {},
+        "source_books": [
+          "building-with-bamboo"
+        ]
+      },
+      {
+        "id": "global_architects_019",
+        "name": "Auwi Stübbe",
+        "category": "architects",
+        "country": "global",
+        "city": "Coburg",
+        "description": "Architect and educator at Coburg University of Applied Sciences",
+        "contact": {},
+        "source_books": [
+          "building-with-bamboo"
+        ]
+      },
+      {
+        "id": "global_architects_020",
+        "name": "Werner Schmidt",
+        "category": "architects",
+        "country": "global",
+        "city": "Chur",
+        "description": "Swiss architect designer of bamboo sculptures",
+        "contact": {},
+        "source_books": [
+          "building-with-bamboo"
+        ]
+      },
+      {
+        "id": "global_architects_021",
+        "name": "David Sands",
+        "category": "architects",
+        "country": "global",
+        "city": "Cali",
+        "description": "Architect working on projects in Colombia",
+        "contact": {},
+        "source_books": [
+          "building-with-bamboo"
+        ]
+      },
+      {
+        "id": "global_architects_022",
+        "name": "Enrique José Castro",
+        "category": "architects",
+        "country": "global",
+        "city": "Unknown",
+        "description": "Colombian architect",
+        "contact": {},
+        "source_books": [
+          "building-with-bamboo"
+        ]
+      },
+      {
+        "id": "global_architects_023",
+        "name": "Carolina Zuluaga",
+        "category": "architects",
+        "country": "global",
+        "city": "Unknown",
+        "description": "Colombian architect",
+        "contact": {},
+        "source_books": [
+          "building-with-bamboo"
+        ]
+      },
+      {
+        "id": "global_architects_024",
+        "name": "Clara Ángel Ospina",
+        "category": "architects",
+        "country": "global",
+        "city": "Unknown",
+        "description": "Colombian architect",
+        "contact": {},
+        "source_books": [
+          "building-with-bamboo"
+        ]
+      },
+      {
+        "id": "global_architects_025",
+        "name": "Fernando Orozco",
+        "category": "architects",
+        "country": "global",
+        "city": "Unknown",
+        "description": "Colombian architect",
+        "contact": {},
+        "source_books": [
+          "building-with-bamboo"
+        ]
+      },
+      {
+        "id": "global_architects_026",
+        "name": "Ricardo Leyva Cervantes",
+        "category": "architects",
+        "country": "global",
+        "city": "Unknown",
+        "description": "Mexican architect",
+        "contact": {},
+        "source_books": [
+          "building-with-bamboo"
+        ]
+      },
+      {
+        "id": "global_architects_027",
+        "name": "Hamura Shoei Yoh",
+        "category": "architects",
+        "country": "global",
+        "city": "Unknown",
+        "description": "Japanese architect",
+        "contact": {},
+        "source_books": [
+          "building-with-bamboo"
+        ]
+      },
+      {
+        "id": "global_architects_028",
+        "name": "Pradeep Sachdeva",
+        "category": "architects",
+        "country": "global",
+        "city": "Unknown",
+        "description": "Indian architect",
+        "contact": {},
+        "source_books": [
+          "building-with-bamboo"
+        ]
+      },
+      {
+        "id": "global_architects_029",
+        "name": "Jörg Stamm",
+        "category": "architects",
+        "country": "global",
+        "city": "Unknown",
+        "description": "German architect",
+        "contact": {},
+        "source_books": [
+          "building-with-bamboo"
+        ]
+      },
+      {
+        "id": "global_architects_030",
+        "name": "Hentrich Petschnigg & Partner",
+        "category": "architects",
+        "country": "global",
+        "city": "Unknown",
+        "description": "German architectural firm",
+        "contact": {},
+        "source_books": [
+          "building-with-bamboo"
+        ]
+      },
+      {
+        "id": "global_architects_031",
+        "name": "MUDI Architects",
+        "category": "architects",
+        "country": "global",
+        "city": "Shanghai",
+        "description": "Shanghai architectural firm",
+        "contact": {},
+        "source_books": [
+          "building-with-bamboo"
+        ]
+      }
+    ]
+  },
+  "indonesia": {
+    "architects": [
+      {
+        "id": "indonesia_architects_001",
+        "name": "Elora Hardy",
+        "category": "architects",
+        "country": "indonesia",
+        "city": "Ubud, Bali",
+        "description": "Architect and founder of IBUKU studio. Specialist in bamboo and sustainable architecture in Bali",
+        "contact": {},
+        "source_books": [
+          "eco-resorts-bromberek"
+        ]
+      }
+    ],
+    "hospitals": [
+      {
+        "id": "indonesia_hospitals_001",
+        "name": "BIMC (Bali International Medical Centre)",
+        "category": "hospitals",
+        "country": "indonesia",
+        "city": "Bali",
+        "description": "International medical center serving medical tourists in Bali. The text mentions Indonesia and Bali as emerging medical tourism destinations with growth in healthcare infrastructure.",
+        "contact": {
+          "phone": "Available through embassy/travel services",
+          "website": "bimcbali.com",
+          "address": "Bali, INDONESIA"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      }
+    ],
+    "hotels": [
+      {
+        "id": "indonesia_hotels_001",
+        "name": "Oberoi Hotel",
+        "category": "hotels",
+        "country": "indonesia",
+        "city": "",
+        "description": "Jalan Petitenget, Seminyak",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_hotels_002",
+        "name": "Four Seasons Resort",
+        "category": "hotels",
+        "country": "indonesia",
+        "city": "",
+        "description": "Jalan Bukit Permai, Jimbaran",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_hotels_003",
+        "name": "Banyan Tree Resort",
+        "category": "hotels",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_hotels_004",
+        "name": "W Retreat",
+        "category": "hotels",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_hotels_005",
+        "name": "Ayana Resort & Spa",
+        "category": "hotels",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_hotels_006",
+        "name": "Karma Beach Club",
+        "category": "hotels",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_hotels_007",
+        "name": "Sunday's Beach Club",
+        "category": "hotels",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_hotels_008",
+        "name": "Kuta Beach Hotel",
+        "category": "hotels",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_hotels_009",
+        "name": "Grand Inna Bali Beach Hotel",
+        "category": "hotels",
+        "country": "indonesia",
+        "city": "",
+        "description": "Jalan Hang Tuah",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_hotels_010",
+        "name": "Segara Village Hotel",
+        "category": "hotels",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_hotels_011",
+        "name": "Novotel",
+        "category": "hotels",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_hotels_012",
+        "name": "Cili Emas Oceanside Resort",
+        "category": "hotels",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_hotels_013",
+        "name": "Menjangan Dynasty Resort",
+        "category": "hotels",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_hotels_014",
+        "name": "Menjangan Resort",
+        "category": "hotels",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_hotels_015",
+        "name": "Mimpi Resort Menjangan",
+        "category": "hotels",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_hotels_016",
+        "name": "Komune Resort",
+        "category": "hotels",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_hotels_017",
+        "name": "Rinjani Lodge",
+        "category": "hotels",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_hotels_018",
+        "name": "Ayodya Resort",
+        "category": "hotels",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_hotels_019",
+        "name": "New Kuta Golf Course",
+        "category": "hotels",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_hotels_020",
+        "name": "Potato Head Beachclub",
+        "category": "hotels",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      }
+    ],
+    "other": [
+      {
+        "id": "indonesia_other_001",
+        "name": "Spa Alila Manggis",
+        "category": "other",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_other_002",
+        "name": "Maya Ubud Spa",
+        "category": "other",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_other_003",
+        "name": "Prana Spa",
+        "category": "other",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_other_004",
+        "name": "The Bali Spa Experience",
+        "category": "other",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_other_005",
+        "name": "Thermes Marins Bali Aquatonic Pool",
+        "category": "other",
+        "country": "indonesia",
+        "city": "",
+        "description": "Bukit",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_other_006",
+        "name": "Menjangan Island Dive Area",
+        "category": "other",
+        "country": "indonesia",
+        "city": "",
+        "description": "Famous for marine life",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_other_007",
+        "name": "Gili Islands Dive Sites",
+        "category": "other",
+        "country": "indonesia",
+        "city": "",
+        "description": "Gili Meno Wall, Blue Coral Point",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_other_008",
+        "name": "Tanjung Benoa Water Sports",
+        "category": "other",
+        "country": "indonesia",
+        "city": "",
+        "description": "Wake-boarding, jet-skiing",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      }
+    ],
+    "restaurants": [
+      {
+        "id": "indonesia_restaurants_001",
+        "name": "Vincent's Restaurant",
+        "category": "restaurants",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_restaurants_002",
+        "name": "Sails Restaurant",
+        "category": "restaurants",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_restaurants_003",
+        "name": "Indus Restaurant",
+        "category": "restaurants",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_restaurants_004",
+        "name": "The View Restaurant",
+        "category": "restaurants",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_restaurants_005",
+        "name": "Bucu Restaurant and Bar",
+        "category": "restaurants",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_restaurants_006",
+        "name": "Square Restaurant",
+        "category": "restaurants",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_restaurants_007",
+        "name": "Kori Restaurant & Bar",
+        "category": "restaurants",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_restaurants_008",
+        "name": "Poppies Restaurant",
+        "category": "restaurants",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_restaurants_009",
+        "name": "Warung Damar",
+        "category": "restaurants",
+        "country": "indonesia",
+        "city": "",
+        "description": "Jalan Kartika Plaza",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_restaurants_010",
+        "name": "Queen's of India",
+        "category": "restaurants",
+        "country": "indonesia",
+        "city": "",
+        "description": "Jalan Kartika Plaza",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_restaurants_011",
+        "name": "Rinjani Lodge Restaurant",
+        "category": "restaurants",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_restaurants_012",
+        "name": "Fat Chow Temple Hill",
+        "category": "restaurants",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      }
+    ],
+    "tourist_attractions": [
+      {
+        "id": "indonesia_tourist_attractions_001",
+        "name": "Pura Besakih",
+        "category": "tourist_attractions",
+        "country": "indonesia",
+        "city": "",
+        "description": "Bali's mother temple, 900m altitude",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_tourist_attractions_002",
+        "name": "Pura Penataran Agung",
+        "category": "tourist_attractions",
+        "country": "indonesia",
+        "city": "",
+        "description": "Central temple complex",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_tourist_attractions_003",
+        "name": "Tanah Lot Temple",
+        "category": "tourist_attractions",
+        "country": "indonesia",
+        "city": "",
+        "description": "On island off coast",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_tourist_attractions_004",
+        "name": "Pura Ulun Danu Batur",
+        "category": "tourist_attractions",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_tourist_attractions_005",
+        "name": "Goa Lawah Bat Cave Temple",
+        "category": "tourist_attractions",
+        "country": "indonesia",
+        "city": "",
+        "description": "",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_tourist_attractions_006",
+        "name": "Pura Puncak Manik",
+        "category": "tourist_attractions",
+        "country": "indonesia",
+        "city": "",
+        "description": "Sacred spring temple",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_tourist_attractions_007",
+        "name": "Pura Tahun",
+        "category": "tourist_attractions",
+        "country": "indonesia",
+        "city": "",
+        "description": "11-roofed meru temple",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_tourist_attractions_008",
+        "name": "Pura Gubug",
+        "category": "tourist_attractions",
+        "country": "indonesia",
+        "city": "",
+        "description": "Farmers' Temple",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_tourist_attractions_009",
+        "name": "Pura Arjuna Metapa",
+        "category": "tourist_attractions",
+        "country": "indonesia",
+        "city": "",
+        "description": "Meditating temple",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_tourist_attractions_010",
+        "name": "Pura Kebo Edan",
+        "category": "tourist_attractions",
+        "country": "indonesia",
+        "city": "",
+        "description": "Crazy Giant Temple",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_tourist_attractions_011",
+        "name": "Pura Pusering Jagat",
+        "category": "tourist_attractions",
+        "country": "indonesia",
+        "city": "",
+        "description": "Navel of the World Temple",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      },
+      {
+        "id": "indonesia_tourist_attractions_012",
+        "name": "Pura Prajapati",
+        "category": "tourist_attractions",
+        "country": "indonesia",
+        "city": "",
+        "description": "Funeral temple",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-bali-lombok"
+        ]
+      }
+    ]
+  },
+  "malaysia": {
+    "banking": [
+      {
+        "id": "malaysia_banking_001",
+        "name": "Malaysian Banks (General)",
+        "category": "banking",
+        "country": "malaysia",
+        "city": "Kuala Lumpur",
+        "description": "Good for holding assets while living in cost-effective Malaysia. Can coordinate with Singapore banking.",
+        "contact": {},
+        "source_books": [
+          "nomad-capitalist"
+        ]
+      }
+    ],
+    "dental": [
+      {
+        "id": "malaysia_dental_001",
+        "name": "Dentalpro Dental Specialist Centre",
+        "category": "dental",
+        "country": "malaysia",
+        "city": "Kuala Lumpur",
+        "description": "Specialized dental center offering comprehensive dental treatments and implants for international patients.",
+        "contact": {
+          "phone": "+603 2094.3333; +603 4141.3086",
+          "website": "dentalpro.org",
+          "email": "thedentist@dentalpro.org",
+          "address": "Kuala Lumpur, MALAYSIA"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      }
+    ],
+    "hospitals": [
+      {
+        "id": "malaysia_hospitals_001",
+        "name": "Gleneagles Kuala Lumpur",
+        "category": "hospitals",
+        "country": "malaysia",
+        "city": "Kuala Lumpur",
+        "description": "International hospital offering comprehensive medical services. Languages: English, Mandarin, some Malay and Bahasa Indonesian spoken. Accreditation and specialties on par with top hospitals.",
+        "contact": {
+          "phone": "+603 4141.3086",
+          "website": "gleneagles.com.my",
+          "email": "inquiry@gleneagleskl.com.my",
+          "address": "Kuala Lumpur, MALAYSIA"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "malaysia_hospitals_002",
+        "name": "Gleneagles Penang",
+        "category": "hospitals",
+        "country": "malaysia",
+        "city": "Penang",
+        "description": "International hospital serving patients from Indonesia, Malaysia, and nearby regions. Multiple specialty centers with English-language staff.",
+        "contact": {
+          "phone": "+604 2229.111",
+          "website": "gleneagles-penang.com",
+          "email": "enquiry@gleneaglespg.com.my",
+          "address": "Pulau Pinang, MALAYSIA"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "malaysia_hospitals_003",
+        "name": "Beacon Hospital",
+        "category": "hospitals",
+        "country": "malaysia",
+        "city": "Kuala Lumpur",
+        "description": "International hospital with multi-specialty departments. Member of Association of Private Hospitals of Malaysia. Services for international patients.",
+        "contact": {
+          "phone": "+603 7620.7979",
+          "website": "beaconhospital.com.my",
+          "email": "info@beaconhospital.com.my",
+          "address": "Kuala Lumpur, MALAYSIA"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "malaysia_hospitals_004",
+        "name": "Prince Court Medical Centre",
+        "category": "hospitals",
+        "country": "malaysia",
+        "city": "Kuala Lumpur",
+        "description": "Luxury private hospital offering high-end medical services. International patient center available.",
+        "contact": {
+          "phone": "+603 2160.0000",
+          "website": "princecourt.com",
+          "email": "ibI2@princecourt.com",
+          "address": "Kuala Lumpur, MALAYSIA"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "malaysia_hospitals_005",
+        "name": "Pantai Hospital Kuala Lumpur",
+        "category": "hospitals",
+        "country": "malaysia",
+        "city": "Kuala Lumpur",
+        "description": "Comprehensive hospital with international patient services. Multi-specialty medical care.",
+        "contact": {
+          "phone": "+603 2296.0888",
+          "website": "pantai.com.my",
+          "email": "phkl@pantai.com.my",
+          "address": "Kuala Lumpur, MALAYSIA"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "malaysia_hospitals_006",
+        "name": "National Heart Institute",
+        "category": "hospitals",
+        "country": "malaysia",
+        "city": "Kuala Lumpur",
+        "description": "Specialized heart and cardiovascular hospital with advanced diagnostic and surgical facilities.",
+        "contact": {
+          "phone": "+603 2600.6336; +603 2600.6337",
+          "website": "ijn.com.my",
+          "email": "info@ijn.com.my",
+          "address": "Kuala Lumpur, MALAYSIA"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "malaysia_hospitals_007",
+        "name": "KPJ Damansara Specialist Hospital",
+        "category": "hospitals",
+        "country": "malaysia",
+        "city": "Kuala Lumpur",
+        "description": "Part of KPJ Healthcare group offering specialist medical services for international patients.",
+        "contact": {
+          "phone": "+603 7722.2692",
+          "website": "kpjdamansara.com",
+          "email": "dsh@dsh.kpjhealth.com.my",
+          "address": "Kuala Lumpur, MALAYSIA"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "malaysia_hospitals_008",
+        "name": "Ramsay Sime Darby Ara Damansara Medical Centre",
+        "category": "hospitals",
+        "country": "malaysia",
+        "city": "Kuala Lumpur",
+        "description": "Joint venture between Ramsay Health Care and Sime Darby offering international standard medical services.",
+        "contact": {
+          "phone": "+603 5639.1212",
+          "website": "ramsaysimedarby.asia",
+          "email": "healthcare@simedarby.com",
+          "address": "Kuala Lumpur, MALAYSIA"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "malaysia_hospitals_009",
+        "name": "Ramsay Sime Darby Subang Jaya Medical Centre",
+        "category": "hospitals",
+        "country": "malaysia",
+        "city": "Kuala Lumpur",
+        "description": "Part of Ramsay Sime Darby network serving international patients with comprehensive medical care.",
+        "contact": {
+          "phone": "+603 5639.1666",
+          "website": "ramsaysimedarby.asia",
+          "email": "sdhipc@simedarby.com",
+          "address": "Kuala Lumpur, MALAYSIA"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "malaysia_hospitals_010",
+        "name": "Prince Court Medical Center",
+        "category": "hospitals",
+        "country": "malaysia",
+        "city": "Kuala Lumpur",
+        "description": "Ranked the #1 medical tourism hospital on planet Earth. Offers exceptional efficiency and care. Doctors speak excellent English and have studied in London. No rush, excellent patient consultation.",
+        "contact": {},
+        "source_books": [
+          "nomad-capitalist"
+        ]
+      }
+    ],
+    "other": [
+      {
+        "id": "malaysia_other_001",
+        "name": "Nilai Medical Centre",
+        "category": "other",
+        "country": "malaysia",
+        "city": "Selangor",
+        "description": "Medical tourism center offering various medical procedures and treatments.",
+        "contact": {
+          "phone": "+606 8500.999; +606 7990.999",
+          "website": "nilaimc.com",
+          "email": "enquiry@nilaimc.com",
+          "address": "Nilai, MALAYSIA"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      }
+    ]
+  },
+  "singapore": {
+    "architects": [
+      {
+        "id": "singapore_architects_001",
+        "name": "Robert Powell",
+        "category": "architects",
+        "country": "singapore",
+        "city": "Singapore",
+        "description": "Architect specializing in modern Thai and tropical residential design. Innovative tropical architecture solutions",
+        "contact": {},
+        "source_books": [
+          "eco-resorts-bromberek"
+        ]
+      }
+    ],
+    "banking": [
+      {
+        "id": "singapore_banking_001",
+        "name": "Singapore's Major Retail Banks (3 primary banks)",
+        "category": "banking",
+        "country": "singapore",
+        "city": "Singapore",
+        "description": "Singapore maintains exactly three major retail banks. All three are listed among the 15 safest banks on planet Earth. Singapore has never had a bank failure in its 50+ year history. Banks keep cash on hand, offer multiple currency accounts, competitive exchange rates, excellent online banking, and lower fees than US banks. Strong deposit insurance.",
+        "contact": {},
+        "source_books": [
+          "nomad-capitalist"
+        ]
+      },
+      {
+        "id": "singapore_banking_002",
+        "name": "Le Freeport (formerly The Freeport)",
+        "category": "banking",
+        "country": "singapore",
+        "city": "Singapore",
+        "description": "Among the world's most secure private vaults. Allows storage of physical assets and valuables. Singapore's push to be world wealth haven. Sophisticated security and discretion.",
+        "contact": {},
+        "source_books": [
+          "nomad-capitalist"
+        ]
+      }
+    ],
+    "dental": [
+      {
+        "id": "singapore_dental_001",
+        "name": "National Dental Centre Singapore",
+        "category": "dental",
+        "country": "singapore",
+        "city": "Singapore",
+        "description": "Specialized dental center with comprehensive dental services.",
+        "contact": {
+          "phone": "+65 6324.2215",
+          "website": "www.ndc.com.sg",
+          "email": "appointment@ndc.com.sg",
+          "address": "Singapore"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "singapore_dental_002",
+        "name": "Specialist Dental Group",
+        "category": "dental",
+        "country": "singapore",
+        "city": "Singapore",
+        "description": "Dental specialist group offering comprehensive dental treatments.",
+        "contact": {
+          "phone": "+65 6734.9393",
+          "website": "specialistdentalgroup.com",
+          "email": "info@specialistdentalgroup.com",
+          "address": "Singapore"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      }
+    ],
+    "hospitals": [
+      {
+        "id": "singapore_hospitals_001",
+        "name": "Changi General Hospital",
+        "category": "hospitals",
+        "country": "singapore",
+        "city": "Singapore",
+        "description": "General hospital with comprehensive medical services and international patient center.",
+        "contact": {
+          "phone": "+65 6788.8833",
+          "website": "www.cgh.com.sg",
+          "email": "international@cgh.com.sg",
+          "address": "Singapore"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "singapore_hospitals_002",
+        "name": "Gleneagles Hospital Singapore",
+        "category": "hospitals",
+        "country": "singapore",
+        "city": "Singapore",
+        "description": "Premium private hospital offering comprehensive medical services with international patient services. Part of Parkway Pantai group serving regional patients.",
+        "contact": {
+          "phone": "+65 6575.7575",
+          "website": "gleneagles.com.sg/en/",
+          "email": "gpac@parkway.sg",
+          "address": "Singapore"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "singapore_hospitals_003",
+        "name": "Mount Elizabeth Hospital",
+        "category": "hospitals",
+        "country": "singapore",
+        "city": "Singapore",
+        "description": "One of Singapore's leading hospitals with international patient center (PPAC). Part of Parkway Pantai network. Comprehensive medical and surgical specialties.",
+        "contact": {
+          "phone": "+65 6250.0000",
+          "website": "mountelizabeth.com.sg",
+          "email": "ppac@parkway.sg",
+          "address": "Singapore"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "singapore_hospitals_004",
+        "name": "National University Hospital (NUH)",
+        "category": "hospitals",
+        "country": "singapore",
+        "city": "Singapore",
+        "description": "Major teaching hospital with International Patient Liaison Centre (IPLC) serving international patients. Full range of tertiary healthcare.",
+        "contact": {
+          "phone": "+65 6779.2777",
+          "website": "nuh.com.sg/iplc",
+          "email": "iplc@nuhs.edu.sg",
+          "address": "Singapore"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "singapore_hospitals_005",
+        "name": "Singapore National Eye Centre (SNEC)",
+        "category": "hospitals",
+        "country": "singapore",
+        "city": "Singapore",
+        "description": "Specialized eye center offering comprehensive ophthalmological services. International patient services available.",
+        "contact": {
+          "phone": "+65 6100.9393",
+          "website": "snec.com.sg",
+          "email": "ips@snec.com.sg",
+          "address": "Singapore"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "singapore_hospitals_006",
+        "name": "Tan Tock Seng Hospital (TTSH)",
+        "category": "hospitals",
+        "country": "singapore",
+        "city": "Singapore",
+        "description": "Teaching hospital with International Patient Liaison Centre. Comprehensive medical services including orthopedics and other specialties.",
+        "contact": {
+          "phone": "+65 6357.1590",
+          "website": "ttsh.com.sg/IPLC",
+          "email": "plc@ttsh.com.sg",
+          "address": "Singapore"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "singapore_hospitals_007",
+        "name": "National Cancer Centre Singapore",
+        "category": "hospitals",
+        "country": "singapore",
+        "city": "Singapore",
+        "description": "Specialized cancer center with international patient services. Offers advanced cancer diagnosis and treatment.",
+        "contact": {
+          "phone": "+65 6236.9433",
+          "website": "www.nccs.com.sg",
+          "email": "foreign_patient@nccs.com.sg",
+          "address": "Singapore"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "singapore_hospitals_008",
+        "name": "KK Women's and Children's Hospital",
+        "category": "hospitals",
+        "country": "singapore",
+        "city": "Singapore",
+        "description": "Specialized hospital for women's health, pediatrics, and craniofacial surgery. International patient services.",
+        "contact": {
+          "phone": "+65 6394.8888",
+          "website": "www.kkh.com.sg",
+          "email": "international@kkh.com.sg",
+          "address": "Singapore"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      }
+    ],
+    "other": [
+      {
+        "id": "singapore_other_001",
+        "name": "Raffles Medical Group",
+        "category": "other",
+        "country": "singapore",
+        "city": "Singapore",
+        "description": "Private healthcare provider with multiple clinics and hospitals. JCI accredited Raffles Hospital. International patient center (IPC) services.",
+        "contact": {
+          "phone": "+65 6311.1666",
+          "website": "rafflesmedicalgroup.com",
+          "email": "rafflesipc@raffleshospital.com",
+          "address": "Singapore"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "singapore_other_002",
+        "name": "Healthway Medical Group",
+        "category": "other",
+        "country": "singapore",
+        "city": "Singapore",
+        "description": "Healthcare provider with multiple clinics offering comprehensive medical services.",
+        "contact": {
+          "phone": "+65 6323.4415",
+          "website": "healthwaymedical.com",
+          "email": "care@healthwaymedical.com",
+          "address": "Singapore"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      }
+    ]
+  },
+  "thailand": {
+    "architects": [
+      {
+        "id": "thailand_architects_001",
+        "name": "Bill Bensley",
+        "category": "architects",
+        "country": "thailand",
+        "city": "Bangkok/Los Angeles",
+        "description": "World-renowned resort architect with 200+ designs across Southeast Asia. Specializes in luxury tropical and eco-resort design",
+        "contact": {},
+        "source_books": [
+          "eco-resorts-bromberek"
+        ]
+      }
+    ],
+    "banking": [
+      {
+        "id": "thailand_banking_001",
+        "name": "Kasikornbank (KBank)",
+        "category": "banking",
+        "country": "thailand",
+        "city": "Multiple",
+        "description": "Major Thai bank providing financing for foreign property purchases",
+        "contact": {},
+        "source_books": [
+          "buying-thailand"
+        ]
+      },
+      {
+        "id": "thailand_banking_002",
+        "name": "Bangkok Bank",
+        "category": "banking",
+        "country": "thailand",
+        "city": "Multiple",
+        "description": "Thailand's largest bank offering property financing to foreign investors",
+        "contact": {},
+        "source_books": [
+          "buying-thailand"
+        ]
+      },
+      {
+        "id": "thailand_banking_003",
+        "name": "Siam Commercial Bank (SCB)",
+        "category": "banking",
+        "country": "thailand",
+        "city": "Multiple",
+        "description": "Thai bank with property financing services for international clients",
+        "contact": {},
+        "source_books": [
+          "buying-thailand"
+        ]
+      }
+    ],
+    "dental": [
+      {
+        "id": "thailand_dental_001",
+        "name": "Bangkok International Dental Center",
+        "category": "dental",
+        "country": "thailand",
+        "city": "Bangkok",
+        "description": "One of Thailand's largest dental networks with 60+ treatment rooms and 100+ dentists and dental specialists. Many dentists graduated from UK, Americas, Australia universities. 4,500-square-meter headquarters with 7-story dental clinic, 30-room hotel. First center in Thailand to offer SLActive and Bone Level Straumann Dental Implants. JCI accredited.",
+        "contact": {
+          "phone": "+66 2692.4433",
+          "website": "bangkokdentalcenter.com",
+          "email": "contact@bangkokdentalcenter.com",
+          "address": "157 Ratchadaphisek Road, Din Daeng, Bangkok 10400, THAILAND"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      }
+    ],
+    "hospitals": [
+      {
+        "id": "thailand_hospitals_001",
+        "name": "Bangkok Hospital Medical Center",
+        "category": "hospitals",
+        "country": "thailand",
+        "city": "Bangkok",
+        "description": "Flagship of Thailand's largest hospital group (Dusit Medical Group). State-of-the-art 93,000-square-meter facility with multiple hospital buildings including Bangkok International Hospital, Bangkok Heart Hospital, and Wattanasoth Cancer Hospital. Offers cardiology, dentistry, neurology, spine surgery, oncology, and orthopedics. JCI accredited.",
+        "contact": {
+          "phone": "+66 2 310.3000",
+          "website": "bangkokhospital.com",
+          "email": "info@bangkokhospital.com",
+          "address": "Bangkok 10310, THAILAND"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "thailand_hospitals_002",
+        "name": "Bangkok Hospital Phuket",
+        "category": "hospitals",
+        "country": "thailand",
+        "city": "Phuket",
+        "description": "Full-service hospital on Phuket Island near Patong Beach. 1,000+ bed capacity with 24 specialized care centers, 5 operating rooms, 11 ICU beds, 8 CCU beds. Specialty centers for colorectal disease, cosmetic surgery, pediatrics, diabetes, endocrinology, cardiology, rehabilitation, women's health. JCI accredited 2009.",
+        "contact": {
+          "phone": "+66 7625.4425",
+          "website": "phukethospital.com",
+          "email": "info@phukethospital.com",
+          "address": "2/1 Hongyok Utis Road, Muang District, Phuket 83000, THAILAND"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "thailand_hospitals_003",
+        "name": "BNH Hospital",
+        "category": "hospitals",
+        "country": "thailand",
+        "city": "Bangkok",
+        "description": "One of Thailand's oldest healthcare facilities (founded 19th century) and first international hospital. 75,000+ international patients annually from 150 countries. 440+ physicians across all medical specialties. Specialty centers include Spine Center, Women's Health Center, International Travel Medicine Clinic, and Preecha Aesthetic Institute. JCI accredited.",
+        "contact": {
+          "phone": "+66 2686.2700",
+          "website": "bnhhospital.com",
+          "email": "info@bnh.co.th",
+          "address": "9/1 Convent Road, Silom, Bangkok 10500, THAILAND"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "thailand_hospitals_004",
+        "name": "Bumrungrad International Hospital",
+        "category": "hospitals",
+        "country": "thailand",
+        "city": "Bangkok",
+        "description": "Established 1980, Asia's first JCI accredited hospital (2002). 580-bed facility serving 1M+ patients/year including 400,000+ international patients from 190 countries. 19 operating rooms for general surgery, cardiothoracic, orthopedic, urological, ophthalmological, laser, transplant, and ENT surgeries. Full tertiary healthcare.",
+        "contact": {
+          "phone": "+66 2667.1000",
+          "website": "bumrungrad.com",
+          "email": "info@bumrungrad.com",
+          "address": "33 Sukhumvit 3 (Soi Nana Nua), Wattana, Bangkok 10101, THAILAND"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "thailand_hospitals_005",
+        "name": "Phuket International Hospital",
+        "category": "hospitals",
+        "country": "thailand",
+        "city": "Phuket",
+        "description": "Founded 1982, JCI accredited 2012. Full-service international hospital in Phuket offering comprehensive medical care.",
+        "contact": {
+          "phone": "+66 7 624.9400",
+          "website": "phuketinternationalhospital.com",
+          "email": "info@phuketinternationalhospital.com",
+          "address": "Phuket 83000, THAILAND"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "thailand_hospitals_006",
+        "name": "Piyavate International Hospital",
+        "category": "hospitals",
+        "country": "thailand",
+        "city": "Bangkok",
+        "description": "International medical center offering comprehensive healthcare services including cardiology, orthopedics, cosmetic surgery, and medical tourism packages.",
+        "contact": {
+          "phone": "+66 2 625.6650",
+          "website": "piyavate.com",
+          "email": "imcc@piyavate.net",
+          "address": "Bangkok 10310, THAILAND"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "thailand_hospitals_007",
+        "name": "Samitivej Srinakarin Hospital",
+        "category": "hospitals",
+        "country": "thailand",
+        "city": "Bangkok",
+        "description": "Full-service hospital offering comprehensive medical services including cardiology, orthopedics, and specialized surgical care.",
+        "contact": {
+          "phone": "+66 0 2378.9000",
+          "website": "samitivejhospitals.com",
+          "email": "info.srinakarin@samitivej.co.th",
+          "address": "Bangkok 10250, THAILAND"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "thailand_hospitals_008",
+        "name": "Samitivej Sriracha Hospital",
+        "category": "hospitals",
+        "country": "thailand",
+        "city": "Chonburi",
+        "description": "Part of Samitivej hospital network providing full medical services in Chonburi province.",
+        "contact": {
+          "phone": "+66 0 3832.0300",
+          "website": "samitivejhospitals.com/Sriracha/en",
+          "email": "infossh@samitivej.co.th",
+          "address": "Chonburi 20110, THAILAND"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "thailand_hospitals_009",
+        "name": "Samitivej Sukhumvit Hospital",
+        "category": "hospitals",
+        "country": "thailand",
+        "city": "Bangkok",
+        "description": "Part of Samitivej hospital group offering comprehensive medical services in central Bangkok location.",
+        "contact": {
+          "phone": "+66 2 711.8000",
+          "website": "samitivejhospitals.com/sukhumvit/en",
+          "email": "info@samitivej.co.th",
+          "address": "Bangkok, THAILAND"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "thailand_hospitals_010",
+        "name": "Yanhee International Hospital",
+        "category": "hospitals",
+        "country": "thailand",
+        "city": "Bangkok",
+        "description": "International hospital specializing in cosmetic surgery, orthopedics, and general medical care.",
+        "contact": {
+          "phone": "+66 2 879.0300",
+          "website": "yanhee.net",
+          "email": "info@yanhee.net",
+          "address": "Bangkok, THAILAND"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "thailand_hospitals_011",
+        "name": "Bangkok Heart Hospital",
+        "category": "hospitals",
+        "country": "thailand",
+        "city": "Bangkok",
+        "description": "Thailand's first and only dedicated private heart hospital with advanced technology for diagnostics, interventional cardiology, cardiac surgery, rehabilitation. Features da Vinci robotic-assisted system. Offers cardiac MRI, CT angiogram, adult stem cell therapies, radiofrequency ablation, pacemaker, and bypass surgery.",
+        "contact": {
+          "phone": "Contact through Bangkok Hospital Medical Center",
+          "website": "bangkokhospital.com",
+          "address": "Bangkok, THAILAND"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "thailand_hospitals_012",
+        "name": "Wattanasoth Cancer Hospital",
+        "category": "hospitals",
+        "country": "thailand",
+        "city": "Bangkok",
+        "description": "Only dedicated private cancer hospital in Thailand. Offers PET/CT scanning, NOVALIS for intensity-modulated radiosurgery and radiotherapy, and Gamma Knife for radiosurgery of the brain.",
+        "contact": {
+          "phone": "Contact through Bangkok Hospital Medical Center",
+          "website": "bangkokhospital.com",
+          "address": "Bangkok, THAILAND"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "thailand_hospitals_013",
+        "name": "Bangkok Neuroscience Center",
+        "category": "hospitals",
+        "country": "thailand",
+        "city": "Bangkok",
+        "description": "12 neurologists and 14 neurosurgeons treating headache, dizziness, stroke, seizures, Parkinson's, Alzheimer's, brain/spinal cord injury, tumors, and genetic anomalies. Features Leskell Gamma Knife radiosurgery without open-skull surgery.",
+        "contact": {
+          "phone": "Contact through Bangkok Hospital Medical Center",
+          "website": "bangkokhospital.com",
+          "address": "Bangkok, THAILAND"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "thailand_hospitals_014",
+        "name": "Thai Hospitals (General)",
+        "category": "hospitals",
+        "country": "thailand",
+        "city": "",
+        "description": "High-quality hospitals with English-speaking doctors trained in London. Excellent patient care similar to Prince Court Medical Center. Good medical tourism destination.",
+        "contact": {},
+        "source_books": [
+          "nomad-capitalist"
+        ]
+      }
+    ],
+    "hotels": [
+      {
+        "id": "thailand_hotels_001",
+        "name": "Mandarin Oriental Bangkok",
+        "category": "hotels",
+        "country": "thailand",
+        "city": "",
+        "description": "Luxury hotel, swanky property along Chao Phraya River",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-thailand"
+        ]
+      },
+      {
+        "id": "thailand_hotels_002",
+        "name": "Bangrak Beach Club",
+        "category": "hotels",
+        "country": "thailand",
+        "city": "",
+        "description": "Beach club on Bangrak Beach with seafood dining",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-thailand"
+        ]
+      },
+      {
+        "id": "thailand_hotels_003",
+        "name": "Anantara Golden Triangle",
+        "category": "hotels",
+        "country": "thailand",
+        "city": "",
+        "description": "Resort in the Golden Triangle region",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-thailand"
+        ]
+      }
+    ],
+    "immigration": [
+      {
+        "id": "thailand_immigration_001",
+        "name": "Thai Embassy",
+        "category": "immigration",
+        "country": "thailand",
+        "city": "Kuala Lumpur",
+        "description": "Processes Thai visas. Simple application: fill out form, provide flight ticket. Pickup next day.",
+        "contact": {},
+        "source_books": [
+          "nomad-capitalist"
+        ]
+      },
+      {
+        "id": "thailand_immigration_002",
+        "name": "Thai Immigration Bureau",
+        "category": "immigration",
+        "country": "thailand",
+        "city": "Bangkok",
+        "description": "Handles visa applications including Elite and Retirement visas for property investors",
+        "contact": {},
+        "source_books": [
+          "buying-thailand"
+        ]
+      },
+      {
+        "id": "thailand_immigration_003",
+        "name": "Thai Visa Elite",
+        "category": "immigration",
+        "country": "thailand",
+        "city": "Bangkok",
+        "description": "Premium visa service for high-net-worth property investors",
+        "contact": {},
+        "source_books": [
+          "buying-thailand"
+        ]
+      }
+    ],
+    "legal": [
+      {
+        "id": "thailand_legal_001",
+        "name": "Tilleke & Gibbins",
+        "category": "legal",
+        "country": "thailand",
+        "city": "Bangkok",
+        "description": "Leading full-service law firm specializing in real estate, property law, and foreign investment in Thailand",
+        "contact": {},
+        "source_books": [
+          "buying-thailand"
+        ]
+      },
+      {
+        "id": "thailand_legal_002",
+        "name": "Baker & McKenzie Thailand",
+        "category": "legal",
+        "country": "thailand",
+        "city": "Bangkok",
+        "description": "International law firm with Thailand offices handling property transactions and Thai legal structures",
+        "contact": {},
+        "source_books": [
+          "buying-thailand"
+        ]
+      },
+      {
+        "id": "thailand_legal_003",
+        "name": "Landor & Associates",
+        "category": "legal",
+        "country": "thailand",
+        "city": "Bangkok",
+        "description": "Specialized in property and real estate transactions for foreign buyers",
+        "contact": {},
+        "source_books": [
+          "buying-thailand"
+        ]
+      }
+    ],
+    "other": [
+      {
+        "id": "thailand_other_001",
+        "name": "Khao Yai National Park",
+        "category": "other",
+        "country": "thailand",
+        "city": "",
+        "description": "Thailand's largest national park with gibbons, elephants, and jungle trekking",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-thailand"
+        ]
+      },
+      {
+        "id": "thailand_other_002",
+        "name": "Khao Sok National Park",
+        "category": "other",
+        "country": "thailand",
+        "city": "",
+        "description": "Ancient rainforest with Cheow Lan Lake and Rafflesia flowers",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-thailand"
+        ]
+      },
+      {
+        "id": "thailand_other_003",
+        "name": "Doi Inthanon National Park",
+        "category": "other",
+        "country": "thailand",
+        "city": "",
+        "description": "Mountain national park in North Thailand",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-thailand"
+        ]
+      },
+      {
+        "id": "thailand_other_004",
+        "name": "Tarutao National Marine Park",
+        "category": "other",
+        "country": "thailand",
+        "city": "",
+        "description": "Marine national park with islands and pristine waters",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-thailand"
+        ]
+      },
+      {
+        "id": "thailand_other_005",
+        "name": "Sukhothai Historical Park",
+        "category": "other",
+        "country": "thailand",
+        "city": "",
+        "description": "Ancient capital ruins and historical park",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-thailand"
+        ]
+      },
+      {
+        "id": "thailand_other_006",
+        "name": "Si Satchanalai-Chalieng Historical Park",
+        "category": "other",
+        "country": "thailand",
+        "city": "",
+        "description": "Historical park with ancient ruins",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-thailand"
+        ]
+      },
+      {
+        "id": "thailand_other_007",
+        "name": "Mekong River",
+        "category": "other",
+        "country": "thailand",
+        "city": "",
+        "description": "Major river with boat trips and border views",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-thailand"
+        ]
+      },
+      {
+        "id": "thailand_other_008",
+        "name": "Similan Islands",
+        "category": "other",
+        "country": "thailand",
+        "city": "",
+        "description": "Premier diving destination with colorful coral reefs",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-thailand"
+        ]
+      },
+      {
+        "id": "thailand_other_009",
+        "name": "Phangnga Bay",
+        "category": "other",
+        "country": "thailand",
+        "city": "",
+        "description": "Famous limestone stacks and protected areas",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-thailand"
+        ]
+      },
+      {
+        "id": "thailand_other_010",
+        "name": "Doi Phu Kha National Park",
+        "category": "other",
+        "country": "thailand",
+        "city": "",
+        "description": "National park with stunning scenery",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-thailand"
+        ]
+      },
+      {
+        "id": "thailand_other_011",
+        "name": "Erawan National Park",
+        "category": "other",
+        "country": "thailand",
+        "city": "",
+        "description": "National park with monumental bronze elephant monument",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-thailand"
+        ]
+      },
+      {
+        "id": "thailand_other_012",
+        "name": "Preecha Aesthetic Institute",
+        "category": "other",
+        "country": "thailand",
+        "city": "Bangkok",
+        "description": "Renowned aesthetic institute specializing in cosmetic and reconstructive surgery. Known for high-quality cosmetic procedures and innovative techniques.",
+        "contact": {
+          "phone": "+66 2 715.0111",
+          "website": "pai.co.th",
+          "email": "consult@pai.co.th",
+          "address": "Bangkok 10110, THAILAND"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "thailand_other_013",
+        "name": "TRSC International LASIK Center",
+        "category": "other",
+        "country": "thailand",
+        "city": "Bangkok",
+        "description": "Specialized center for LASIK eye surgery and refractive procedures.",
+        "contact": {
+          "phone": "+66 2 733.2020",
+          "website": "lasikthai.com",
+          "email": "inter@lasikthai.com",
+          "address": "Bangkok, THAILAND"
+        },
+        "source_books": [
+          "patients-beyond-borders"
+        ]
+      },
+      {
+        "id": "thailand_other_014",
+        "name": "Phuket Land",
+        "category": "other",
+        "country": "thailand",
+        "city": "Phuket",
+        "description": "Property agent for residential and resort properties in Phuket region",
+        "contact": {},
+        "source_books": [
+          "buying-thailand"
+        ]
+      },
+      {
+        "id": "thailand_other_015",
+        "name": "Bangkok Real Estate",
+        "category": "other",
+        "country": "thailand",
+        "city": "Bangkok",
+        "description": "Metropolitan property sales and leasing services",
+        "contact": {},
+        "source_books": [
+          "buying-thailand"
+        ]
+      },
+      {
+        "id": "thailand_other_016",
+        "name": "Thailand Board of Investment (BOI)",
+        "category": "other",
+        "country": "thailand",
+        "city": "Bangkok",
+        "description": "Government agency providing BOI certificates for foreign property and business investments with tax incentives",
+        "contact": {},
+        "source_books": [
+          "buying-thailand"
+        ]
+      },
+      {
+        "id": "thailand_other_017",
+        "name": "Thailand Property Fund Managers",
+        "category": "other",
+        "country": "thailand",
+        "city": "Bangkok",
+        "description": "Thai property development companies offering residential, commercial, and resort properties",
+        "contact": {},
+        "source_books": [
+          "buying-thailand"
+        ]
+      },
+      {
+        "id": "thailand_other_018",
+        "name": "Deloitte Thailand",
+        "category": "other",
+        "country": "thailand",
+        "city": "Bangkok",
+        "description": "International accounting firm handling tax and financial compliance for foreign property owners",
+        "contact": {},
+        "source_books": [
+          "buying-thailand"
+        ]
+      },
+      {
+        "id": "thailand_other_019",
+        "name": "EY Thailand",
+        "category": "other",
+        "country": "thailand",
+        "city": "Bangkok",
+        "description": "Provides tax planning and financial advisory for property investments",
+        "contact": {},
+        "source_books": [
+          "buying-thailand"
+        ]
+      },
+      {
+        "id": "thailand_other_020",
+        "name": "KPMG Thailand",
+        "category": "other",
+        "country": "thailand",
+        "city": "Bangkok",
+        "description": "Accounting and consulting for foreign property investments",
+        "contact": {},
+        "source_books": [
+          "buying-thailand"
+        ]
+      },
+      {
+        "id": "thailand_other_021",
+        "name": "Thai Surveyor Association",
+        "category": "other",
+        "country": "thailand",
+        "city": "Bangkok",
+        "description": "Licensed surveyors for property boundary verification and land surveys",
+        "contact": {},
+        "source_books": [
+          "buying-thailand"
+        ]
+      },
+      {
+        "id": "thailand_other_022",
+        "name": "Thai Insurance Council",
+        "category": "other",
+        "country": "thailand",
+        "city": "Bangkok",
+        "description": "Provides information on property and liability insurance for overseas property owners",
+        "contact": {},
+        "source_books": [
+          "buying-thailand"
+        ]
+      }
+    ],
+    "restaurants": [
+      {
+        "id": "thailand_restaurants_001",
+        "name": "Chanthorn Phochana",
+        "category": "restaurants",
+        "country": "thailand",
+        "city": "",
+        "description": "Famous restaurant featuring Thai and Chinese culinary influences",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-thailand"
+        ]
+      }
+    ],
+    "tourist_attractions": [
+      {
+        "id": "thailand_tourist_attractions_001",
+        "name": "Damnoen Saduak Floating Market",
+        "category": "tourist_attractions",
+        "country": "thailand",
+        "city": "",
+        "description": "Famous floating market with boat trips among the stalls",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-thailand"
+        ]
+      },
+      {
+        "id": "thailand_tourist_attractions_002",
+        "name": "Chatuchak Market",
+        "category": "tourist_attractions",
+        "country": "thailand",
+        "city": "",
+        "description": "Weekend market for shopping silk and highland Indigenous artifacts",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-thailand"
+        ]
+      },
+      {
+        "id": "thailand_tourist_attractions_003",
+        "name": "Chiang Mai Night Bazaar",
+        "category": "tourist_attractions",
+        "country": "thailand",
+        "city": "",
+        "description": "Night market to purchase teak carvings and lacquerware",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-thailand"
+        ]
+      },
+      {
+        "id": "thailand_tourist_attractions_004",
+        "name": "Chanthaburi Gem Quarter",
+        "category": "tourist_attractions",
+        "country": "thailand",
+        "city": "",
+        "description": "Browse precious stones in Chanthaburi's Gem Quarter",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-thailand"
+        ]
+      },
+      {
+        "id": "thailand_tourist_attractions_005",
+        "name": "Wat Pho",
+        "category": "tourist_attractions",
+        "country": "thailand",
+        "city": "",
+        "description": "One of Bangkok's oldest temples, offers meditation sessions in English",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-thailand"
+        ]
+      },
+      {
+        "id": "thailand_tourist_attractions_006",
+        "name": "Wat Chedi Luang",
+        "category": "tourist_attractions",
+        "country": "thailand",
+        "city": "",
+        "description": "Major temple in Chiang Mai",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-thailand"
+        ]
+      },
+      {
+        "id": "thailand_tourist_attractions_007",
+        "name": "Wat Rong Khun",
+        "category": "tourist_attractions",
+        "country": "thailand",
+        "city": "",
+        "description": "One of Thailand's most photographed temples with ornately rendered Buddhist mythology scenes",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-thailand"
+        ]
+      },
+      {
+        "id": "thailand_tourist_attractions_008",
+        "name": "Wat Pa Maha Chedi Kaew",
+        "category": "tourist_attractions",
+        "country": "thailand",
+        "city": "",
+        "description": "Temple built from 1.5 million recycled beer bottles, eco-friendly and unique",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-thailand"
+        ]
+      },
+      {
+        "id": "thailand_tourist_attractions_009",
+        "name": "Grand Palace",
+        "category": "tourist_attractions",
+        "country": "thailand",
+        "city": "",
+        "description": "Thailand's grandest palace and major attraction",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-thailand"
+        ]
+      },
+      {
+        "id": "thailand_tourist_attractions_010",
+        "name": "National Museum Bangkok",
+        "category": "tourist_attractions",
+        "country": "thailand",
+        "city": "",
+        "description": "Best museums in Bangkok",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-thailand"
+        ]
+      },
+      {
+        "id": "thailand_tourist_attractions_011",
+        "name": "Jim Thompson House",
+        "category": "tourist_attractions",
+        "country": "thailand",
+        "city": "",
+        "description": "Historic house museum in Bangkok",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-thailand"
+        ]
+      },
+      {
+        "id": "thailand_tourist_attractions_012",
+        "name": "Wat Arun",
+        "category": "tourist_attractions",
+        "country": "thailand",
+        "city": "",
+        "description": "Temple of Dawn, iconic Bangkok landmark",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-thailand"
+        ]
+      },
+      {
+        "id": "thailand_tourist_attractions_013",
+        "name": "Prasat Hin Phimai",
+        "category": "tourist_attractions",
+        "country": "thailand",
+        "city": "",
+        "description": "Ancient temple complex thought to be around a thousand years old",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-thailand"
+        ]
+      },
+      {
+        "id": "thailand_tourist_attractions_014",
+        "name": "Phra Pathom Chedi",
+        "category": "tourist_attractions",
+        "country": "thailand",
+        "city": "",
+        "description": "Buddhist stupa temple",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-thailand"
+        ]
+      },
+      {
+        "id": "thailand_tourist_attractions_015",
+        "name": "Lanna Folklife Museum",
+        "category": "tourist_attractions",
+        "country": "thailand",
+        "city": "",
+        "description": "Museum featuring intricately detailed murals and Lanna culture",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-thailand"
+        ]
+      },
+      {
+        "id": "thailand_tourist_attractions_016",
+        "name": "Talat Pratu Night Market",
+        "category": "tourist_attractions",
+        "country": "thailand",
+        "city": "",
+        "description": "Night market in Bangkok",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-thailand"
+        ]
+      }
+    ]
+  },
+  "vietnam": {
+    "banking": [
+      {
+        "id": "vietnam_banking_001",
+        "name": "Vietnam's Largest Western Bank",
+        "category": "banking",
+        "country": "vietnam",
+        "city": "Saigon",
+        "description": "Western bank with significant presence in Vietnam. Author met with CEO.",
+        "contact": {},
+        "source_books": [
+          "nomad-capitalist"
+        ]
+      }
+    ],
+    "hotels": [
+      {
+        "id": "vietnam_hotels_001",
+        "name": "Grand",
+        "category": "hotels",
+        "country": "vietnam",
+        "city": "",
+        "description": "grand ancient capital of Hue, reminders of the Vietnam War in the Demiliatrized Zone, the weathered ancient Cham temples rising from the jungle at My ",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_hotels_002",
+        "name": "Palace",
+        "category": "hotels",
+        "country": "vietnam",
+        "city": "",
+        "description": "palaces, pagodas, and tombs at",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_hotels_003",
+        "name": "Accor",
+        "category": "hotels",
+        "country": "vietnam",
+        "city": "",
+        "description": "Accords, this narrow band of terrain saw heavy fighting during the war",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_hotels_004",
+        "name": "Sheraton",
+        "category": "hotels",
+        "country": "vietnam",
+        "city": "",
+        "description": "Sheraton Saigon (88 Dong Khoi)",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_hotels_005",
+        "name": "Plaza",
+        "category": "hotels",
+        "country": "vietnam",
+        "city": "",
+        "description": "plaza that adjoins a grotto set in a fish and turtle pond, while the north side houses the main temple complex",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_hotels_006",
+        "name": "Four Seasons",
+        "category": "hotels",
+        "country": "vietnam",
+        "city": "",
+        "description": "four seasons and five elements – earth, metal, wood, water, and fire",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_hotels_007",
+        "name": "Sofitel",
+        "category": "hotels",
+        "country": "vietnam",
+        "city": "",
+        "description": "Sofitel Legend Metropole Hotel",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_hotels_008",
+        "name": "Hilton",
+        "category": "hotels",
+        "country": "vietnam",
+        "city": "",
+        "description": "Hilton",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      }
+    ],
+    "other": [
+      {
+        "id": "vietnam_other_001",
+        "name": "My Son",
+        "category": "other",
+        "country": "vietnam",
+        "city": "",
+        "description": "My Son, and pretty, pastel-colored French and Chinese buildings in Hoi An",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_other_002",
+        "name": "Con Dao",
+        "category": "other",
+        "country": "vietnam",
+        "city": "",
+        "description": "Con Dao Islands",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_other_003",
+        "name": "Thang Long Water Puppet Theatre",
+        "category": "other",
+        "country": "vietnam",
+        "city": "",
+        "description": "Thang Long Water Puppet Theatre",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_other_004",
+        "name": "Halong Bay",
+        "category": "other",
+        "country": "vietnam",
+        "city": "",
+        "description": "Halong Bay",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_other_005",
+        "name": "Phong Nha-Ke Bang National Park",
+        "category": "other",
+        "country": "vietnam",
+        "city": "",
+        "description": "Phong Nha-Ke Bang National Park is truely awe-inspiring",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_other_006",
+        "name": "Yok Don",
+        "category": "other",
+        "country": "vietnam",
+        "city": "",
+        "description": "Yok Don, Vietnam’s largest national park, home to a huge number of flora and fauna",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_other_007",
+        "name": "Cuc Phuong National Park",
+        "category": "other",
+        "country": "vietnam",
+        "city": "",
+        "description": "Cuc Phuong National Park",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_other_008",
+        "name": "Imperial City",
+        "category": "other",
+        "country": "vietnam",
+        "city": "",
+        "description": "Imperial City",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_other_009",
+        "name": "Hue Citadel",
+        "category": "other",
+        "country": "vietnam",
+        "city": "",
+        "description": "Hue Citadel, the nation’s capital from 1805 to 1945",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_other_010",
+        "name": "Royal Tombs",
+        "category": "other",
+        "country": "vietnam",
+        "city": "",
+        "description": "Royal Tombs",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_other_011",
+        "name": "Museum of Cham Sculpture",
+        "category": "other",
+        "country": "vietnam",
+        "city": "",
+        "description": "Museum of Cham Sculpture",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_other_012",
+        "name": "Marble Mountains",
+        "category": "other",
+        "country": "vietnam",
+        "city": "",
+        "description": "Marble Mountains",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_other_013",
+        "name": "Dragon Bridge",
+        "category": "other",
+        "country": "vietnam",
+        "city": "",
+        "description": "Dragon Bridge, which literally breathes fire after 9pm every evening",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      }
+    ],
+    "restaurants": [
+      {
+        "id": "vietnam_restaurants_001",
+        "name": "Lanterns",
+        "category": "restaurants",
+        "country": "vietnam",
+        "city": "",
+        "description": "lanterns in a shop in Hoi An",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_restaurants_002",
+        "name": "Red Bean",
+        "category": "restaurants",
+        "country": "vietnam",
+        "city": "",
+        "description": "Red Bean (94 Ma May Street), wander south to the pretty",
+        "contact": {
+          "address": "94 Ma May Street"
+        },
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_restaurants_003",
+        "name": "Namaste",
+        "category": "restaurants",
+        "country": "vietnam",
+        "city": "",
+        "description": "Namaste (46 Tho Nhuom Street) on superb Indian cuisine",
+        "contact": {
+          "address": "46 Tho Nhuom Street"
+        },
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_restaurants_004",
+        "name": "Morning Glory",
+        "category": "restaurants",
+        "country": "vietnam",
+        "city": "",
+        "description": "Morning Glory Original",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_restaurants_005",
+        "name": "Ben Thanh",
+        "category": "restaurants",
+        "country": "vietnam",
+        "city": "",
+        "description": "Ben Thanh Market",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_restaurants_006",
+        "name": "Dong Khoi",
+        "category": "restaurants",
+        "country": "vietnam",
+        "city": "",
+        "description": "Dong Khoi, the city’s main street, to see the",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_restaurants_007",
+        "name": "Bun Cha Huong Lien",
+        "category": "restaurants",
+        "country": "vietnam",
+        "city": "",
+        "description": "Bun Cha Huong Lien (24 Le Van Huu, Hanoi)",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      }
+    ],
+    "tourist_attractions": [
+      {
+        "id": "vietnam_tourist_attractions_001",
+        "name": "Jade Emperor Pagoda",
+        "category": "tourist_attractions",
+        "country": "vietnam",
+        "city": "",
+        "description": "Jade Emperor Pagoda; Cao Dai Holy See",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_tourist_attractions_002",
+        "name": "Cao Dai Holy See",
+        "category": "tourist_attractions",
+        "country": "vietnam",
+        "city": "",
+        "description": "Cao Dai Holy See",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_tourist_attractions_003",
+        "name": "Thien Hau Pagoda",
+        "category": "tourist_attractions",
+        "country": "vietnam",
+        "city": "",
+        "description": "Thien Hau Pagoda",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_tourist_attractions_004",
+        "name": "Temple of Literature",
+        "category": "tourist_attractions",
+        "country": "vietnam",
+        "city": "",
+        "description": "Temple of Literature",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_tourist_attractions_005",
+        "name": "Perfume Pagoda",
+        "category": "tourist_attractions",
+        "country": "vietnam",
+        "city": "",
+        "description": "Perfume Pagoda",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_tourist_attractions_006",
+        "name": "Nha Trang Cathedral",
+        "category": "tourist_attractions",
+        "country": "vietnam",
+        "city": "",
+        "description": "Nha Trang Cathedral, before heading for the ornate hilltop Long Son Pagoda",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_tourist_attractions_007",
+        "name": "Long Son Pagoda",
+        "category": "tourist_attractions",
+        "country": "vietnam",
+        "city": "",
+        "description": "Long Son Pagoda",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_tourist_attractions_008",
+        "name": "Po Nagar Cham Towers",
+        "category": "tourist_attractions",
+        "country": "vietnam",
+        "city": "",
+        "description": "Po Nagar Cham Towers",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_tourist_attractions_009",
+        "name": "Thap Doi Cham",
+        "category": "tourist_attractions",
+        "country": "vietnam",
+        "city": "",
+        "description": "Thap Doi Cham, sample delicious seafood, and take a motorbike ride along the coast road south of town, stopping off at picture-postcard beaches lapped",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_tourist_attractions_010",
+        "name": "Thai Hoa Palace",
+        "category": "tourist_attractions",
+        "country": "vietnam",
+        "city": "",
+        "description": "Thai Hoa Palace with its splendidly decorated throne hall and the beautifully restored The Mieu temple",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_tourist_attractions_011",
+        "name": "The Mieu",
+        "category": "tourist_attractions",
+        "country": "vietnam",
+        "city": "",
+        "description": "The Mieu temple",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      },
+      {
+        "id": "vietnam_tourist_attractions_012",
+        "name": "Bach Ma Temple",
+        "category": "tourist_attractions",
+        "country": "vietnam",
+        "city": "",
+        "description": "Bach Ma Temple, then check out the streets specializing in particular crafts, most famously Hang Gai (Silk Street) or Hang Ma Street (Votive Paper Str",
+        "contact": {},
+        "source_books": [
+          "dk-eyewitness-vietnam"
+        ]
+      }
+    ]
+  }
+}

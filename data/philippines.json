@@ -1,0 +1,2492 @@
+{
+  "country": {
+    "key": "philippines",
+    "display_name": "Philippines",
+    "tagline": "Surf culture, island paradise, and emerging eco-resort scene with English-speaking locals",
+    "daily_budget": "$35-60",
+    "currency": "PHP",
+    "num_spots": 118
+  },
+  "spots": [
+    {
+      "name": "Bacolod",
+      "category": "attraction",
+      "description": "Sugar capital of the Philippines known as the 'City of Smiles,' home to the colorful MassKara Festival held every October, featuring elaborately costumed dancers with smiling mask-like headdresses.",
+      "location": "Bacolod, Negros Occidental",
+      "price_range": null,
+      "why_visit": "Sugar capital of the Philippines known as the 'City of Smiles,' home to the colorful MassKara Festival held every October, featuring elaborately costumed dancers with smiling mask-like headdresses.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Historical_Marker_Negros_Occidental_High_School.jpg/960px-Historical_Marker_Negros_Occidental_High_School.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Negros_Occidental_HS_%28Araneta_Avenue%2C_Bacolod%2C_Negros_Occidental%3B_10-21-2023%29.jpg/960px-Negros_Occidental_HS_%28Araneta_Avenue%2C_Bacolod%2C_Negros_Occidental%3B_10-21-2023%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Negros_Occidental_HS_%28Araneta_Avenue%2C_Bacolod%2C_Negros_Occidental%3B_10-25-2022%29.jpg/960px-Negros_Occidental_HS_%28Araneta_Avenue%2C_Bacolod%2C_Negros_Occidental%3B_10-25-2022%29.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Historical_Marker_Negros_Occidental_High_School.jpg/960px-Historical_Marker_Negros_Occidental_High_School.jpg"
+    },
+    {
+      "name": "Baguio",
+      "category": "attraction",
+      "description": "Summer capital of the Philippines in the Cordillera mountains, with a cool climate, pine forests, and the Botanical Garden and Club John Hay highland resort.",
+      "location": "Benguet, Cordillera",
+      "price_range": null,
+      "why_visit": "Summer capital of the Philippines in the Cordillera mountains, with a cool climate, pine forests, and the Botanical Garden and Club John Hay highland resort.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/6433Kennon_Road_Tuba%2C_Benguet_section_12.jpg/960px-6433Kennon_Road_Tuba%2C_Benguet_section_12.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/6433Kennon_Road_Tuba%2C_Benguet_section_13.jpg/960px-6433Kennon_Road_Tuba%2C_Benguet_section_13.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/6433Kennon_Road_Tuba%2C_Benguet_section_21.jpg/960px-6433Kennon_Road_Tuba%2C_Benguet_section_21.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/6433Kennon_Road_Tuba%2C_Benguet_section_12.jpg/960px-6433Kennon_Road_Tuba%2C_Benguet_section_12.jpg"
+    },
+    {
+      "name": "Bais Dolphin and Whale Watching",
+      "category": "attraction",
+      "description": "One of the best spots in the Philippines for dolphin and whale watching in the Tanon Strait, with spinner dolphins regularly encountered on morning boat trips.",
+      "location": "Bais City, Negros Oriental",
+      "price_range": null,
+      "why_visit": "One of the best spots in the Philippines for dolphin and whale watching in the Tanon Strait, with spinner dolphins regularly encountered on morning boat trips.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Gray%27s_spinner_dolphin_%28Stenella_longirostris_longirostris%29_Panglao.jpg"
+    },
+    {
+      "name": "Banaue Rice Terraces",
+      "category": "attraction",
+      "description": "UNESCO World Heritage Site known as the 'Eighth Wonder of the World' — 2,000-year-old hand-carved rice terraces stretching 10,360 square kilometers through the Cordillera mountains.",
+      "location": "Ifugao Province",
+      "price_range": null,
+      "why_visit": "UNESCO World Heritage Site known as the 'Eighth Wonder of the World' — 2,000-year-old hand-carved rice terraces stretching 10,360 square kilometers through the Cordillera mountains.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Banaue_Philippines_Ifugao-Tribesman-01.jpg/960px-Banaue_Philippines_Ifugao-Tribesman-01.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Batad_Rice_Terraces%2C_Banaue%2C_Ifugao%2C_Philippines.jpg/960px-Batad_Rice_Terraces%2C_Banaue%2C_Ifugao%2C_Philippines.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Batad_Village%2C_Banaue%2C_Ifugao%2C_Philippines.jpg/960px-Batad_Village%2C_Banaue%2C_Ifugao%2C_Philippines.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Gray%27s_spinner_dolphin_%28Stenella_longirostris_longirostris%29_Panglao.jpg"
+    },
+    {
+      "name": "Basco",
+      "category": "attraction",
+      "description": "Capital of Batanes province on Batan Island, featuring traditional Ivatan stone houses and fortified structures that have withstood typhoons for centuries.",
+      "location": "Batan Island, Batanes",
+      "price_range": null,
+      "why_visit": "Capital of Batanes province on Batan Island, featuring traditional Ivatan stone houses and fortified structures that have withstood typhoons for centuries.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Basco%2C_Batanes%2C_Cagayan_Valley%2C_3900%2C_Philippines_%28CAPELLA_C11_SS_GEO_HH_20241116230728_20241116230743%29.png/960px-Basco%2C_Batanes%2C_Cagayan_Valley%2C_3900%2C_Philippines_%28CAPELLA_C11_SS_GEO_HH_20241116230728_20241116230743%29.png",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Batanes_Island.jpg/960px-Batanes_Island.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Landing_Fields_-_Philippines_-_Batan_Islands_-_NARA_-_68160482.jpg/960px-Landing_Fields_-_Philippines_-_Batan_Islands_-_NARA_-_68160482.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Basco%2C_Batanes%2C_Cagayan_Valley%2C_3900%2C_Philippines_%28CAPELLA_C11_SS_GEO_HH_20241116230728_20241116230743%29.png/960px-Basco%2C_Batanes%2C_Cagayan_Valley%2C_3900%2C_Philippines_%28CAPELLA_C11_SS_GEO_HH_20241116230728_20241116230743%29.png"
+    },
+    {
+      "name": "Batad Village",
+      "category": "attraction",
+      "description": "Remote amphitheater-shaped rice terrace village accessible only by foot, with a dramatic ring of ancient rice terraces and traditional Ifugao thatched-roof homes.",
+      "location": "Banaue, Ifugao",
+      "price_range": null,
+      "why_visit": "Remote amphitheater-shaped rice terrace village accessible only by foot, with a dramatic ring of ancient rice terraces and traditional Ifugao thatched-roof homes.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Batad_Philippines_Batad-Village-01.jpg/960px-Batad_Philippines_Batad-Village-01.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Batad_Village%2C_Banaue%2C_Ifugao%2C_Philippines.jpg/960px-Batad_Village%2C_Banaue%2C_Ifugao%2C_Philippines.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Traditional_building_in_Batad_village%2C_Banaue.jpg/960px-Traditional_building_in_Batad_village%2C_Banaue.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Batad_Philippines_Batad-Village-01.jpg/960px-Batad_Philippines_Batad-Village-01.jpg"
+    },
+    {
+      "name": "Coron",
+      "category": "attraction",
+      "description": "Town on Busuanga Island in northern Palawan, gateway to world-famous WWII Japanese shipwreck diving and the stunning turquoise lakes of the Coron Island group.",
+      "location": "Coron, Busuanga, Palawan",
+      "price_range": null,
+      "why_visit": "Town on Busuanga Island in northern Palawan, gateway to world-famous WWII Japanese shipwreck diving and the stunning turquoise lakes of the Coron Island group.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Coron_Palawan%2C_Philippines_04.jpg/960px-Coron_Palawan%2C_Philippines_04.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Coron_Palawan%2C_Philippines_07.jpg/960px-Coron_Palawan%2C_Philippines_07.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Coron_Palawan%2C_Philippines_08.jpg/960px-Coron_Palawan%2C_Philippines_08.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Coron_Palawan%2C_Philippines_04.jpg/960px-Coron_Palawan%2C_Philippines_04.jpg"
+    },
+    {
+      "name": "Davao City",
+      "category": "attraction",
+      "description": "Largest city in Mindanao and the Philippines by land area, known for durian fruit, the Philippine Eagle Nature Center, Puentaspina Orchid Gardens, and as the gateway to Mount Apo.",
+      "location": "Davao del Sur, Mindanao",
+      "price_range": null,
+      "why_visit": "Largest city in Mindanao and the Philippines by land area, known for durian fruit, the Philippine Eagle Nature Center, Puentaspina Orchid Gardens, and as the gateway to Mount Apo.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/2022-10-07_Davao-Samal_Bridge_001.jpg/960px-2022-10-07_Davao-Samal_Bridge_001.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/2022-10-07_Davao-Samal_Bridge_002.jpg/960px-2022-10-07_Davao-Samal_Bridge_002.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Davao_City_Coastal_Road.jpg/960px-Davao_City_Coastal_Road.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/2022-10-07_Davao-Samal_Bridge_001.jpg/960px-2022-10-07_Davao-Samal_Bridge_001.jpg"
+    },
+    {
+      "name": "Donsol Whale Shark Site",
+      "category": "attraction",
+      "description": "Premier destination for swimming with whale sharks (butanding), the world's largest fish. The WWF-managed program operates from January to May when whale sharks aggregate in the bay to feed.",
+      "location": "Donsol, Sorsogon",
+      "price_range": null,
+      "why_visit": "Premier destination for swimming with whale sharks (butanding), the world's largest fish. The WWF-managed program operates from January to May when whale sharks aggregate in the bay to feed.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Whale_shark_eating_plankton.JPG"
+    },
+    {
+      "name": "Dumaguete",
+      "category": "attraction",
+      "description": "University city on the southern coast of Negros known as the 'City of Gentle People,' with a lively cafe culture along the Rizal Boulevard promenade and access to Apo Island and whale-watching.",
+      "location": "Negros Oriental",
+      "price_range": null,
+      "why_visit": "University city on the southern coast of Negros known as the 'City of Gentle People,' with a lively cafe culture along the Rizal Boulevard promenade and access to Apo Island and whale-watching.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Mount_Talinis_%28Cuernos_de_Negros%29%2C_Negros_Oriental%2C_Philippines_01.JPG/960px-Mount_Talinis_%28Cuernos_de_Negros%29%2C_Negros_Oriental%2C_Philippines_01.JPG",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Mount_Talinis_%28Cuernos_de_Negros%29%2C_Negros_Oriental%2C_Philippines_02.JPG/960px-Mount_Talinis_%28Cuernos_de_Negros%29%2C_Negros_Oriental%2C_Philippines_02.JPG",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Oriental_Negros_Capitol.jpg/960px-Oriental_Negros_Capitol.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Whale_shark_eating_plankton.JPG"
+    },
+    {
+      "name": "El Nido",
+      "category": "attraction",
+      "description": "Stunning bay of Bacuit with over 45 islands and islets featuring towering limestone karst cliffs, hidden lagoons, pristine beaches, and some of the Philippines' finest diving and snorkeling.",
+      "location": "El Nido, Palawan",
+      "price_range": null,
+      "why_visit": "Stunning bay of Bacuit with over 45 islands and islets featuring towering limestone karst cliffs, hidden lagoons, pristine beaches, and some of the Philippines' finest diving and snorkeling.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Corong_Corong%2C_El_Nido%2C_Palawan_Island%2C_Philippines.jpg/960px-Corong_Corong%2C_El_Nido%2C_Palawan_Island%2C_Philippines.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/El_Nido%2C_Twilight%2C_Palawan%2C_Philippines.jpg/960px-El_Nido%2C_Twilight%2C_Palawan%2C_Philippines.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/El_Nido_Bay%2C_Desert_tropical_island%2C_Coastline%2C_Palawan_Island%2C_Philippines.jpg/960px-El_Nido_Bay%2C_Desert_tropical_island%2C_Coastline%2C_Palawan_Island%2C_Philippines.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Corong_Corong%2C_El_Nido%2C_Palawan_Island%2C_Philippines.jpg/960px-Corong_Corong%2C_El_Nido%2C_Palawan_Island%2C_Philippines.jpg"
+    },
+    {
+      "name": "El Nido / Bacuit Bay",
+      "category": "attraction",
+      "description": "Spectacular bay with over 45 limestone karst islands rising from emerald water, with hidden lagoons, pristine beaches, and world-class dive sites. Home to the exclusive Miniloc Island and Lagen Island resorts.",
+      "location": "El Nido, Palawan",
+      "price_range": null,
+      "why_visit": "Spectacular bay with over 45 limestone karst islands rising from emerald water, with hidden lagoons, pristine beaches, and world-class dive sites. Home to the exclusive Miniloc Island and Lagen Island resorts.",
+      "source_books": [
+        "1000-places-to-see"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Island_lagoon_in_Bacuit_Bay%2C_El_Nido%2C_Palawan%2C_Philippines.jpg/960px-Island_lagoon_in_Bacuit_Bay%2C_El_Nido%2C_Palawan%2C_Philippines.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Limestone_island_in_Bacuit_Bay%2C_El_Nido%2C_Palawan%2C_Philippines.jpg/960px-Limestone_island_in_Bacuit_Bay%2C_El_Nido%2C_Palawan%2C_Philippines.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Tropical_lagoon_in_Bacuit_Bay%2C_El_Nido%2C_Palawan%2C_Philippines.jpg/960px-Tropical_lagoon_in_Bacuit_Bay%2C_El_Nido%2C_Palawan%2C_Philippines.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Island_lagoon_in_Bacuit_Bay%2C_El_Nido%2C_Palawan%2C_Philippines.jpg/960px-Island_lagoon_in_Bacuit_Bay%2C_El_Nido%2C_Palawan%2C_Philippines.jpg"
+    },
+    {
+      "name": "Kalibo Ati-Atihan Festival",
+      "category": "attraction",
+      "description": "Philippines' oldest and most celebrated festival, held every January in honor of the Santo Nino. Participants paint their faces black and dance through the streets in tribal costumes, called the 'Mother of All Philippine Festivals.'",
+      "location": "Kalibo, Aklan",
+      "price_range": null,
+      "why_visit": "Philippines' oldest and most celebrated festival, held every January in honor of the Santo Nino. Participants paint their faces black and dance through the streets in tribal costumes, called the 'Mother of All Philippine Festivals.'",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/A_Woman_At_The_Kalibo_Ati-Atihan_Festival%2C_Philippines.jpg/960px-A_Woman_At_The_Kalibo_Ati-Atihan_Festival%2C_Philippines.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Dancers_Kalibo_Ati-Atihan_Festival%2C_Philippines.jpg/960px-Dancers_Kalibo_Ati-Atihan_Festival%2C_Philippines.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Festival-Goers_at_the_Kalibo_Ati-Atihan_Festival%2C_Philippines.jpg/960px-Festival-Goers_at_the_Kalibo_Ati-Atihan_Festival%2C_Philippines.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/A_Woman_At_The_Kalibo_Ati-Atihan_Festival%2C_Philippines.jpg/960px-A_Woman_At_The_Kalibo_Ati-Atihan_Festival%2C_Philippines.jpg"
+    },
+    {
+      "name": "Kayangan Lake",
+      "category": "attraction",
+      "description": "Dramatically beautiful lagoon lake on Coron Island (also known as Barracuda Lake), enclosed by towering limestone cliffs. The water is uniquely layered with fresh water above and salt water below.",
+      "location": "Coron Island, Palawan",
+      "price_range": null,
+      "why_visit": "Dramatically beautiful lagoon lake on Coron Island (also known as Barracuda Lake), enclosed by towering limestone cliffs. The water is uniquely layered with fresh water above and salt water below.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Kayangan_Lake_Coron_Palawan%2C_Philippines_12.jpg/960px-Kayangan_Lake_Coron_Palawan%2C_Philippines_12.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Kayangan_Lake_Coron_Palawan%2C_Philippines_13.jpg/960px-Kayangan_Lake_Coron_Palawan%2C_Philippines_13.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Lagoon_from_Kayangan_Lake%2C_Coron_-_panoramio.jpg/960px-Lagoon_from_Kayangan_Lake%2C_Coron_-_panoramio.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Kayangan_Lake_Coron_Palawan%2C_Philippines_12.jpg/960px-Kayangan_Lake_Coron_Palawan%2C_Philippines_12.jpg"
+    },
+    {
+      "name": "Laguna de Bay",
+      "category": "attraction",
+      "description": "Largest lake in the Philippines, bordered by the Los Banos hot springs area and Mount Makiling rainforest. A popular weekend escape from Manila.",
+      "location": "Laguna/Metro Manila",
+      "price_range": null,
+      "why_visit": "Largest lake in the Philippines, bordered by the Los Banos hot springs area and Mount Makiling rainforest. A popular weekend escape from Manila.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/20230509_Luzon_daytime_overflight_13.jpg/960px-20230509_Luzon_daytime_overflight_13.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/8/8b/Baseco_Compound_Engineer%27s_Island_Manila_%28cropped%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Luzon_20231101_night_overflight_03.jpg/960px-Luzon_20231101_night_overflight_03.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/20230509_Luzon_daytime_overflight_13.jpg/960px-20230509_Luzon_daytime_overflight_13.jpg"
+    },
+    {
+      "name": "Lake Taal",
+      "category": "attraction",
+      "description": "Volcanic crater lake containing Taal Island, itself a volcano with a crater lake inside — making it one of the most unique geological features in the world. Boat trips visit Taal Volcano Island.",
+      "location": "Batangas",
+      "price_range": null,
+      "why_visit": "Volcanic crater lake containing Taal Island, itself a volcano with a crater lake inside — making it one of the most unique geological features in the world. Boat trips visit Taal Volcano Island.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/A_view_of_Taal_Volcano_from_Tanauan%2C_Batangas.jpg/960px-A_view_of_Taal_Volcano_from_Tanauan%2C_Batangas.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Laurel%2CBatangasjf8895_05.JPG/960px-Laurel%2CBatangasjf8895_05.JPG",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Taal_Volcano_eruption_on_January_12%2C_2020.jpg/960px-Taal_Volcano_eruption_on_January_12%2C_2020.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/A_view_of_Taal_Volcano_from_Tanauan%2C_Batangas.jpg/960px-A_view_of_Taal_Volcano_from_Tanauan%2C_Batangas.jpg"
+    },
+    {
+      "name": "Los Banos Hot Springs",
+      "category": "attraction",
+      "description": "Resort town at the foot of Mount Makiling known for its natural geothermal hot spring pools, popular with Manila visitors seeking a weekend wellness escape.",
+      "location": "Los Banos, Laguna",
+      "price_range": null,
+      "why_visit": "Resort town at the foot of Mount Makiling known for its natural geothermal hot spring pools, popular with Manila visitors seeking a weekend wellness escape.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Amegilla_stantoni%2C_f%2C_face%2C_Los_Banos_2021-11-10-18.57.33_ZS_PMax_UDR_copy_-_Flickr_-_Sam_Droege.jpg/960px-Amegilla_stantoni%2C_f%2C_face%2C_Los_Banos_2021-11-10-18.57.33_ZS_PMax_UDR_copy_-_Flickr_-_Sam_Droege.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Amegilla_stantoni%2C_f%2C_face%2C_Los_Banos_2021-11-10-18.57.33_ZS_PMax_UDR_copy_-_Flickr_-_Sam_Droege.jpg/960px-Amegilla_stantoni%2C_f%2C_face%2C_Los_Banos_2021-11-10-18.57.33_ZS_PMax_UDR_copy_-_Flickr_-_Sam_Droege.jpg"
+    },
+    {
+      "name": "Mambucal Hot Springs",
+      "category": "attraction",
+      "description": "Mountain resort at the foot of Kanlaon Volcano with natural hot and cold spring pools, waterfalls, and a gateway for treks into the national park.",
+      "location": "Murcia, Negros Occidental",
+      "price_range": null,
+      "why_visit": "Mountain resort at the foot of Kanlaon Volcano with natural hot and cold spring pools, waterfalls, and a gateway for treks into the national park.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Mambukal_resort_Kanla-on_Volcano%2C_Murcia%2C_Negros_Occ._Philippines.jpg/960px-Mambukal_resort_Kanla-on_Volcano%2C_Murcia%2C_Negros_Occ._Philippines.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Mambukal_resort_Kanla-on_Volcano%2C_Murcia%2C_Negros_Occ._Philippines.jpg/960px-Mambukal_resort_Kanla-on_Volcano%2C_Murcia%2C_Negros_Occ._Philippines.jpg"
+    },
+    {
+      "name": "Mount Mayon",
+      "category": "attraction",
+      "description": "World's most perfectly conical active volcano, dominating the skyline around Legaspi City in Bicol. One of the most photographed natural landmarks in the Philippines.",
+      "location": "Legaspi, Albay",
+      "price_range": null,
+      "why_visit": "World's most perfectly conical active volcano, dominating the skyline around Legaspi City in Bicol. One of the most photographed natural landmarks in the Philippines.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Legazpi_Port_District.jpg/960px-Legazpi_Port_District.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Mount_Mayon_sunrise%2C_Legazpi_Port_%28Legazpi%2C_Albay%3B_04-17-2023%29.jpg/960px-Mount_Mayon_sunrise%2C_Legazpi_Port_%28Legazpi%2C_Albay%3B_04-17-2023%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Mount_Mayon_sunrise_view_from_Puro_%28Legazpi%2C_Albay%3B_04-25-2023%29.jpg/960px-Mount_Mayon_sunrise_view_from_Puro_%28Legazpi%2C_Albay%3B_04-25-2023%29.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Legazpi_Port_District.jpg/960px-Legazpi_Port_District.jpg"
+    },
+    {
+      "name": "Mount Pinatubo",
+      "category": "attraction",
+      "description": "Active stratovolcano famous for its catastrophic 1991 eruption. The crater lake formed in the caldera is now a stunning teal-colored destination reached by 4WD and trekking.",
+      "location": "Zambales/Tarlac/Pampanga",
+      "price_range": null,
+      "why_visit": "Active stratovolcano famous for its catastrophic 1991 eruption. The crater lake formed in the caldera is now a stunning teal-colored destination reached by 4WD and trekking.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Mt.Pinatubo.jpg/960px-Mt.Pinatubo.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/The_Crater_Lake_of_Mt._Pinatubo.jpg/960px-The_Crater_Lake_of_Mt._Pinatubo.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Mt.Pinatubo.jpg/960px-Mt.Pinatubo.jpg"
+    },
+    {
+      "name": "Philippine Eagle Nature Center",
+      "category": "attraction",
+      "description": "Conservation center dedicated to the Philippine Eagle, the national bird and one of the world's largest and most endangered raptors. Houses a breeding program and educational facilities.",
+      "location": "Malagos, Davao City",
+      "price_range": null,
+      "why_visit": "Conservation center dedicated to the Philippine Eagle, the national bird and one of the world's largest and most endangered raptors. Houses a breeding program and educational facilities.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Philippine_Eagle-Owl_-_Bubo_philippensis_-_Ninoy_Aquino_Parks_%26_Wildlife_Center_01.jpg/960px-Philippine_Eagle-Owl_-_Bubo_philippensis_-_Ninoy_Aquino_Parks_%26_Wildlife_Center_01.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Philippine_Eagle-Owl_-_Bubo_philippensis_-_Ninoy_Aquino_Parks_%26_Wildlife_Center_02.jpg/960px-Philippine_Eagle-Owl_-_Bubo_philippensis_-_Ninoy_Aquino_Parks_%26_Wildlife_Center_02.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Philippine_Eagle-Owl_-_Bubo_philippensis_-_Ninoy_Aquino_Parks_%26_Wildlife_Center_03.jpg/960px-Philippine_Eagle-Owl_-_Bubo_philippensis_-_Ninoy_Aquino_Parks_%26_Wildlife_Center_03.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Philippine_Eagle-Owl_-_Bubo_philippensis_-_Ninoy_Aquino_Parks_%26_Wildlife_Center_01.jpg/960px-Philippine_Eagle-Owl_-_Bubo_philippensis_-_Ninoy_Aquino_Parks_%26_Wildlife_Center_01.jpg"
+    },
+    {
+      "name": "Puentaspina Orchid Gardens",
+      "category": "attraction",
+      "description": "Famous orchid garden in Davao showcasing Waling-waling, the Queen of Philippine orchids, along with hundreds of other tropical orchid varieties and exotic plants.",
+      "location": "Davao City",
+      "price_range": null,
+      "why_visit": "Famous orchid garden in Davao showcasing Waling-waling, the Queen of Philippine orchids, along with hundreds of other tropical orchid varieties and exotic plants.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Fruit_Bat_of_Samal_Island.jpg/960px-Fruit_Bat_of_Samal_Island.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Fruit_Bat_of_Samal_Island.jpg/960px-Fruit_Bat_of_Samal_Island.jpg"
+    },
+    {
+      "name": "Puerto Galera",
+      "category": "attraction",
+      "description": "Protected UNESCO Biosphere Reserve on Mindoro Island across from Batangas, offering excellent diving, beaches like Big La Laguna, and a lively expat community.",
+      "location": "Oriental Mindoro",
+      "price_range": null,
+      "why_visit": "Protected UNESCO Biosphere Reserve on Mindoro Island across from Batangas, offering excellent diving, beaches like Big La Laguna, and a lively expat community.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Mullue_Port_of_Puerto_Galera%2C_Mindoro_Oriental%2C_Philippines_-_panoramio.jpg/960px-Mullue_Port_of_Puerto_Galera%2C_Mindoro_Oriental%2C_Philippines_-_panoramio.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Puerto_Galera%2C_Oriental_Mindoro%2C_Philippines_-_panoramio.jpg/960px-Puerto_Galera%2C_Oriental_Mindoro%2C_Philippines_-_panoramio.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Puerto_Galera%2C_Oriental_Mindoro%2C_Philippines_-_panoramio_%281%29.jpg/960px-Puerto_Galera%2C_Oriental_Mindoro%2C_Philippines_-_panoramio_%281%29.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Mullue_Port_of_Puerto_Galera%2C_Mindoro_Oriental%2C_Philippines_-_panoramio.jpg/960px-Mullue_Port_of_Puerto_Galera%2C_Mindoro_Oriental%2C_Philippines_-_panoramio.jpg"
+    },
+    {
+      "name": "Puerto Princesa",
+      "category": "attraction",
+      "description": "Capital of Palawan province and gateway to the Puerto Princesa Subterranean River National Park — a UNESCO World Heritage Site featuring an 8.2 km navigable underground river flowing directly into the sea.",
+      "location": "Palawan",
+      "price_range": null,
+      "why_visit": "Capital of Palawan province and gateway to the Puerto Princesa Subterranean River National Park — a UNESCO World Heritage Site featuring an 8.2 km navigable underground river flowing directly into the sea.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Palawan%2C_Aircraft%2C_Puerto_Princesa_Airport%2C_Philippines.jpg/960px-Palawan%2C_Aircraft%2C_Puerto_Princesa_Airport%2C_Philippines.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Palawan_Island%2C_Dirt_road%2C_Philippines.jpg/960px-Palawan_Island%2C_Dirt_road%2C_Philippines.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Palawan_Island%2C_Road_in_the_forest%2C_Philippines.jpg/960px-Palawan_Island%2C_Road_in_the_forest%2C_Philippines.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Palawan%2C_Aircraft%2C_Puerto_Princesa_Airport%2C_Philippines.jpg/960px-Palawan%2C_Aircraft%2C_Puerto_Princesa_Airport%2C_Philippines.jpg"
+    },
+    {
+      "name": "Rizal Park",
+      "category": "attraction",
+      "description": "Large urban park in the heart of Manila adjacent to Intramuros, site of the monument to national hero Jose Rizal and a popular gathering place for Manila residents.",
+      "location": "Manila",
+      "price_range": null,
+      "why_visit": "Large urban park in the heart of Manila adjacent to Intramuros, site of the monument to national hero Jose Rizal and a popular gathering place for Manila residents.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Manila%2C_Rizal_Park%2C_Philippines.jpg/960px-Manila%2C_Rizal_Park%2C_Philippines.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Manila%2C_Rizal_Park_2%2C_Philippines.jpg/960px-Manila%2C_Rizal_Park_2%2C_Philippines.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Manila%2C_Rizal_Park_3%2C_Philippines.jpg/960px-Manila%2C_Rizal_Park_3%2C_Philippines.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Manila%2C_Rizal_Park%2C_Philippines.jpg/960px-Manila%2C_Rizal_Park%2C_Philippines.jpg"
+    },
+    {
+      "name": "Sagada",
+      "category": "attraction",
+      "description": "Misty mountain town famous for its hanging coffins at Echo Valley, limestone caves, Kiltepan sunrise viewpoint, and traditional Kankanaey culture.",
+      "location": "Mountain Province",
+      "price_range": null,
+      "why_visit": "Misty mountain town famous for its hanging coffins at Echo Valley, limestone caves, Kiltepan sunrise viewpoint, and traditional Kankanaey culture.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Demang%2C_Sagada%2C_Mountain_Province%2C_Philippines_-_panoramio.jpg/960px-Demang%2C_Sagada%2C_Mountain_Province%2C_Philippines_-_panoramio.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Sagada%2C_Mountain_Province%2C_Philippines_-_panoramio_%282%29.jpg/960px-Sagada%2C_Mountain_Province%2C_Philippines_-_panoramio_%282%29.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Demang%2C_Sagada%2C_Mountain_Province%2C_Philippines_-_panoramio.jpg/960px-Demang%2C_Sagada%2C_Mountain_Province%2C_Philippines_-_panoramio.jpg"
+    },
+    {
+      "name": "San Fernando",
+      "category": "attraction",
+      "description": "Coastal city in La Union known for its surf beaches and laid-back atmosphere, a growing destination for surfers from Manila.",
+      "location": "La Union",
+      "price_range": null,
+      "why_visit": "Coastal city in La Union known for its surf beaches and laid-back atmosphere, a growing destination for surfers from Manila.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/659Damortis%2C_Rosario%2C_La_Union_63.jpg/960px-659Damortis%2C_Rosario%2C_La_Union_63.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/659Damortis%2C_Rosario%2C_La_Union_64.jpg/960px-659Damortis%2C_Rosario%2C_La_Union_64.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/8401Boy%E2%80%91utan_Calumbaya%2C_Bauang%2C_La_Union_63.jpg/960px-8401Boy%E2%80%91utan_Calumbaya%2C_Bauang%2C_La_Union_63.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/659Damortis%2C_Rosario%2C_La_Union_63.jpg/960px-659Damortis%2C_Rosario%2C_La_Union_63.jpg"
+    },
+    {
+      "name": "Subic Bay",
+      "category": "attraction",
+      "description": "Former US naval base turned freeport zone, known for excellent diving on WWII shipwrecks and coral reefs, and outdoor adventure activities.",
+      "location": "Olongapo, Zambales",
+      "price_range": null,
+      "why_visit": "Former US naval base turned freeport zone, known for excellent diving on WWII shipwrecks and coral reefs, and outdoor adventure activities.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Ayala_Harbor_Point%2C_Subic_Bay_Freeport_Zone%2C_Zambales%2C_Philippines_-_panoramio.jpg/960px-Ayala_Harbor_Point%2C_Subic_Bay_Freeport_Zone%2C_Zambales%2C_Philippines_-_panoramio.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Subic_Bay_Freeport_Zone%2C_Zambales%2C_Philippines_-_panoramio.jpg/960px-Subic_Bay_Freeport_Zone%2C_Zambales%2C_Philippines_-_panoramio.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Subic_Bay_Freeport_Zone%2C_Zambales%2C_Philippines_-_panoramio_%281%29.jpg/960px-Subic_Bay_Freeport_Zone%2C_Zambales%2C_Philippines_-_panoramio_%281%29.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Ayala_Harbor_Point%2C_Subic_Bay_Freeport_Zone%2C_Zambales%2C_Philippines_-_panoramio.jpg/960px-Ayala_Harbor_Point%2C_Subic_Bay_Freeport_Zone%2C_Zambales%2C_Philippines_-_panoramio.jpg"
+    },
+    {
+      "name": "Taal Volcano Island",
+      "category": "attraction",
+      "description": "One of the world's smallest active volcanoes, located on an island within a lake on an island. Accessible by boat from Talisay, with trekking to the active crater.",
+      "location": "Taal Lake, Batangas",
+      "price_range": null,
+      "why_visit": "One of the world's smallest active volcanoes, located on an island within a lake on an island. Accessible by boat from Talisay, with trekking to the active crater.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Crater_lake_02.jpg/960px-Crater_lake_02.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Glimpse_of_Taal_Volcano.jpg/960px-Glimpse_of_Taal_Volcano.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Taal_Volcano_Lake.jpg/960px-Taal_Volcano_Lake.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Crater_lake_02.jpg/960px-Crater_lake_02.jpg"
+    },
+    {
+      "name": "Zamboanga City",
+      "category": "attraction",
+      "description": "Gateway to the Sulu Archipelago, known as the 'City of Flowers.' The colorful vinta outrigger boats, Fort Pilar, and nearby Basilan Island define this culturally distinct Philippine-Muslim city.",
+      "location": "Zamboanga City",
+      "price_range": null,
+      "why_visit": "Gateway to the Sulu Archipelago, known as the 'City of Flowers.' The colorful vinta outrigger boats, Fort Pilar, and nearby Basilan Island define this culturally distinct Philippine-Muslim city.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Barangay_Cawit_Zamboanga_City_Philippines.jpg/960px-Barangay_Cawit_Zamboanga_City_Philippines.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Plaza_Pershing%2C_Zamboanga%2C_P._I.jpg/960px-Plaza_Pershing%2C_Zamboanga%2C_P._I.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Zamboanga_City%27s_Sunset.jpg/960px-Zamboanga_City%27s_Sunset.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Barangay_Cawit_Zamboanga_City_Philippines.jpg/960px-Barangay_Cawit_Zamboanga_City_Philippines.jpg"
+    },
+    {
+      "name": "Alona Beach",
+      "category": "beach",
+      "description": "Lively beach on the southern tip of Panglao Island, a hub for divers, snorkelers, and budget travelers. Known for close-up whale shark encounters offshore and the nearby Balicasag Island dive sites.",
+      "location": "Panglao, Bohol",
+      "price_range": null,
+      "why_visit": "Lively beach on the southern tip of Panglao Island, a hub for divers, snorkelers, and budget travelers. Known for close-up whale shark encounters offshore and the nearby Balicasag Island dive sites.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Alona_Beach_Rd%2C_Panglao%2C_Bohol%2C_Philippines_-_panoramio.jpg/960px-Alona_Beach_Rd%2C_Panglao%2C_Bohol%2C_Philippines_-_panoramio.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Alona_Beach_Rd%2C_Panglao%2C_Bohol%2C_Philippines_-_panoramio_%281%29.jpg/960px-Alona_Beach_Rd%2C_Panglao%2C_Bohol%2C_Philippines_-_panoramio_%281%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Alona_Beach_Rd%2C_Panglao%2C_Bohol%2C_Philippines_-_panoramio_%282%29.jpg/960px-Alona_Beach_Rd%2C_Panglao%2C_Bohol%2C_Philippines_-_panoramio_%282%29.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Alona_Beach_Rd%2C_Panglao%2C_Bohol%2C_Philippines_-_panoramio.jpg/960px-Alona_Beach_Rd%2C_Panglao%2C_Bohol%2C_Philippines_-_panoramio.jpg"
+    },
+    {
+      "name": "Bauang Beach",
+      "category": "beach",
+      "description": "Long stretch of beach south of San Fernando popular with weekend visitors from Manila, lined with resorts and beach clubs.",
+      "location": "Bauang, La Union",
+      "price_range": null,
+      "why_visit": "Long stretch of beach south of San Fernando popular with weekend visitors from Manila, lined with resorts and beach clubs.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/4/4a/Bauang_Beach.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Sunset_in_Bauang_Beach.JPG/960px-Sunset_in_Bauang_Beach.JPG",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/WV_banner_La_Union_Bauang_beach.jpg/960px-WV_banner_La_Union_Bauang_beach.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Bauang_Beach.jpg"
+    },
+    {
+      "name": "Big La Laguna Beach",
+      "category": "beach",
+      "description": "Popular beach in Puerto Galera with good snorkeling and diving just offshore, surrounded by hills and lined with resorts and dive shops.",
+      "location": "Puerto Galera, Oriental Mindoro",
+      "price_range": null,
+      "why_visit": "Popular beach in Puerto Galera with good snorkeling and diving just offshore, surrounded by hills and lined with resorts and dive shops.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Big_La_Laguna_Beach%2C_Puerto_Galera_%2833635029683%29.jpg/960px-Big_La_Laguna_Beach%2C_Puerto_Galera_%2833635029683%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Big_La_Laguna_Beach%2C_Puerto_Galera_%2833635059403%29.jpg/960px-Big_La_Laguna_Beach%2C_Puerto_Galera_%2833635059403%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Big_La_Laguna_Beach%2C_Puerto_Galera_%2834285385542%29.jpg/960px-Big_La_Laguna_Beach%2C_Puerto_Galera_%2834285385542%29.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Big_La_Laguna_Beach%2C_Puerto_Galera_%2833635029683%29.jpg/960px-Big_La_Laguna_Beach%2C_Puerto_Galera_%2833635029683%29.jpg"
+    },
+    {
+      "name": "Boracay White Beach",
+      "category": "beach",
+      "description": "Consistently voted one of Asia's best beaches — four kilometers of impossibly fine white sand on Boracay Island's sheltered western shore, with calm water, vivid sunsets, and a vibrant beach scene.",
+      "location": "Boracay, Aklan",
+      "price_range": null,
+      "why_visit": "Consistently voted one of Asia's best beaches — four kilometers of impossibly fine white sand on Boracay Island's sheltered western shore, with calm water, vivid sunsets, and a vibrant beach scene.",
+      "source_books": [
+        "1000-places-to-see"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Boracay_White_Beach_-_panoramio.jpg/960px-Boracay_White_Beach_-_panoramio.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Boracay_White_Beach_-_panoramio_%281%29.jpg/960px-Boracay_White_Beach_-_panoramio_%281%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Boracay_White_Beach_-_panoramio_-_Tuderna.jpg/960px-Boracay_White_Beach_-_panoramio_-_Tuderna.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Boracay_White_Beach_-_panoramio.jpg/960px-Boracay_White_Beach_-_panoramio.jpg"
+    },
+    {
+      "name": "Matabungkay Beach",
+      "category": "beach",
+      "description": "One of Batangas' most popular beaches, known for its calm waters and floating rafts anchored offshore where visitors can swim, snorkel, and relax.",
+      "location": "Lian, Batangas",
+      "price_range": null,
+      "why_visit": "One of Batangas' most popular beaches, known for its calm waters and floating rafts anchored offshore where visitors can swim, snorkel, and relax.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Matabungkay_Beach.jpg/960px-Matabungkay_Beach.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Matabungkay_Beach_Philippines.jpg/960px-Matabungkay_Beach_Philippines.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Matabungkay_Beach.jpg/960px-Matabungkay_Beach.jpg"
+    },
+    {
+      "name": "Nasugbu Beach",
+      "category": "beach",
+      "description": "Popular weekend beach escape from Manila on the Batangas coast, with calm waters, beach resorts, and access to nearby dive sites.",
+      "location": "Nasugbu, Batangas",
+      "price_range": null,
+      "why_visit": "Popular weekend beach escape from Manila on the Batangas coast, with calm waters, beach resorts, and access to nearby dive sites.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/5/5f/A_Cliff_Jump_Site_in_Tali_Beach_House%2C_Nasugbu_Batanga.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/NasugbuBatangasjf0319_24.JPG/960px-NasugbuBatangasjf0319_24.JPG",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Pagdaong_sa_Nasugbu_plaque_vicinity.jpg/960px-Pagdaong_sa_Nasugbu_plaque_vicinity.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/A_Cliff_Jump_Site_in_Tali_Beach_House%2C_Nasugbu_Batanga.jpg"
+    },
+    {
+      "name": "Panagsama Beach",
+      "category": "beach",
+      "description": "Popular dive resort beach in Moalboal with a world-class house reef accessible directly from shore, known for incredible marine life including sea turtles and dense schools of fish.",
+      "location": "Moalboal, Cebu",
+      "price_range": null,
+      "why_visit": "Popular dive resort beach in Moalboal with a world-class house reef accessible directly from shore, known for incredible marine life including sea turtles and dense schools of fish.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Children_playing_on_Panagsama_beach.jpg/960px-Children_playing_on_Panagsama_beach.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Panagsama_beach_-_panoramio.jpg/960px-Panagsama_beach_-_panoramio.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/8/89/View_of_Pescador_Island.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Children_playing_on_Panagsama_beach.jpg/960px-Children_playing_on_Panagsama_beach.jpg"
+    },
+    {
+      "name": "Yapak Beach",
+      "category": "beach",
+      "description": "Quieter northern beach on Boracay known for excellent snorkeling along a coral wall and a more secluded atmosphere compared to the busy White Beach.",
+      "location": "Boracay, Aklan",
+      "price_range": null,
+      "why_visit": "Quieter northern beach on Boracay known for excellent snorkeling along a coral wall and a more secluded atmosphere compared to the busy White Beach.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Yapak%2C_Malay%2C_Aklan%2C_Philippines_-_panoramio_%284%29.jpg/960px-Yapak%2C_Malay%2C_Aklan%2C_Philippines_-_panoramio_%284%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Yapak_Beach_-_panoramio.jpg/960px-Yapak_Beach_-_panoramio.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Yapak_Beach_-_panoramio_%281%29.jpg/960px-Yapak_Beach_-_panoramio_%281%29.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Yapak%2C_Malay%2C_Aklan%2C_Philippines_-_panoramio_%284%29.jpg/960px-Yapak%2C_Malay%2C_Aklan%2C_Philippines_-_panoramio_%284%29.jpg"
+    },
+    {
+      "name": "Bambusa Construction Corporation",
+      "category": "builder",
+      "description": "Full bamboo construction company pushing innovation in sustainable and responsible building. Newer company worth meeting for premium resort-grade builds. Focuses on bamboo as a primary structural material, not just decoration.",
+      "location": "Philippines",
+      "price_range": "Contact for quote — full design + build",
+      "why_visit": "Worth meeting for premium builds. They're pushing bamboo construction innovation beyond basic nipa huts into resort-grade structural work.",
+      "scooter_distance": "Philippines-based",
+      "contact": "Search Bambusa Construction Corporation Philippines on Facebook / Google",
+      "booking_url": "https://www.bambusaconstruction.com/",
+      "verification_notes": "ACTIVE. Based in Pasig, Metro Manila. Official website: bambusaconstruction.com. 28,000+ likes on Facebook. Holistic approach: responsible harvesting, treatment, innovative joineries, post-construction maintenance. Full design + build capability.",
+      "verified_date": "2026-03-26",
+      "nearby_services": {
+        "global_architects": [
+          "global_architects_001",
+          "global_architects_002",
+          "global_architects_003",
+          "global_architects_006",
+          "global_architects_007",
+          "global_architects_008",
+          "global_architects_009",
+          "global_architects_010",
+          "global_architects_011",
+          "global_architects_013",
+          "global_architects_014",
+          "global_architects_016",
+          "global_architects_017",
+          "global_architects_018",
+          "global_architects_020"
+        ]
+      },
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/1088MacArthur_Highway_Malolos_City_public_transport_in_the_Philippines_pandemic_29.jpg/960px-1088MacArthur_Highway_Malolos_City_public_transport_in_the_Philippines_pandemic_29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/1088MacArthur_Highway_Malolos_City_public_transport_in_the_Philippines_pandemic_30.jpg/960px-1088MacArthur_Highway_Malolos_City_public_transport_in_the_Philippines_pandemic_30.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/1088MacArthur_Highway_Malolos_City_public_transport_in_the_Philippines_pandemic_31.jpg/960px-1088MacArthur_Highway_Malolos_City_public_transport_in_the_Philippines_pandemic_31.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/1088MacArthur_Highway_Malolos_City_public_transport_in_the_Philippines_pandemic_29.jpg/960px-1088MacArthur_Highway_Malolos_City_public_transport_in_the_Philippines_pandemic_29.jpg"
+    },
+    {
+      "name": "BASE Bahay Foundation",
+      "category": "builder",
+      "description": "Cement Bamboo Frame Technology (CBFT) pioneer. 6,000+ disaster-resilient bamboo houses built across the Philippines. Engineering expertise for typhoon zones — critical for Visayas, Catanduanes, and Samar builds.",
+      "location": "Philippines-wide",
+      "price_range": "Contact for quote — engineering + construction",
+      "why_visit": "If building anywhere in a typhoon corridor, this is the engineering partner you need. CBFT combines bamboo aesthetics with concrete-core typhoon resistance. 6,000+ builds proves the technology at scale.",
+      "scooter_distance": "Manila-based, projects nationwide",
+      "contact": "base-builds.com",
+      "booking_url": "https://base-builds.com/",
+      "email": "info@base-bahay.com",
+      "phone": "+63 2 968 5156",
+      "verification_notes": "ACTIVE. Non-profit initiated by Hilti Foundation (Liechtenstein). Address: UPRC III Building, 2289 Pasong Tamo Extension, Makati City 1231. Now reports 2,400+ CBFT units built in Philippines, Nepal, India, Sri Lanka (note: original listing said 6,000+ which may include partner builds). Global leader in bamboo construction. Active on LinkedIn and Facebook.",
+      "verified_date": "2026-03-26",
+      "nearby_services": {
+        "global_architects": [
+          "global_architects_001",
+          "global_architects_002",
+          "global_architects_003",
+          "global_architects_006",
+          "global_architects_007",
+          "global_architects_008",
+          "global_architects_009",
+          "global_architects_010",
+          "global_architects_011",
+          "global_architects_013",
+          "global_architects_014",
+          "global_architects_016",
+          "global_architects_017",
+          "global_architects_018",
+          "global_architects_020"
+        ]
+      },
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Cebu_Home_and_Builders_Centre_in_Carcar_%282025-04-20%29.jpg/960px-Cebu_Home_and_Builders_Centre_in_Carcar_%282025-04-20%29.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Cebu_Home_and_Builders_Centre_in_Carcar_%282025-04-20%29.jpg/960px-Cebu_Home_and_Builders_Centre_in_Carcar_%282025-04-20%29.jpg"
+    },
+    {
+      "name": "Cebu Bamboo Construction Firms",
+      "category": "builder",
+      "description": "Bamboo construction companies based in Cebu with experience in resort and residential projects. More established than Siargao builders.",
+      "location": "Cebu",
+      "price_range": "Contact for quote",
+      "why_visit": "More established bamboo construction scene. Good for larger project references.",
+      "scooter_distance": "Cebu City area",
+      "contact": "Research Cebu architecture firms",
+      "verification_notes": "General category entry — no single firm to verify. Cebu has growing bamboo construction sector. Moalboal Eco Lodge is a good reference project. Consider Kawayan Collective (Dauin-based but serves Cebu) as a specific contact.",
+      "verified_date": "2026-03-26",
+      "nearby_services": {
+        "global_architects": [
+          "global_architects_001",
+          "global_architects_002",
+          "global_architects_003",
+          "global_architects_006",
+          "global_architects_007",
+          "global_architects_008",
+          "global_architects_009",
+          "global_architects_010",
+          "global_architects_011",
+          "global_architects_013",
+          "global_architects_014",
+          "global_architects_016",
+          "global_architects_017",
+          "global_architects_018",
+          "global_architects_020"
+        ]
+      },
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Cebu_Home_Builders_Centre_in_Consolacion_%2802-28-2021%29.jpg/960px-Cebu_Home_Builders_Centre_in_Consolacion_%2802-28-2021%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Cebu_Home_and_Builders_Centre_%2806-06-2021%29.jpg/960px-Cebu_Home_and_Builders_Centre_%2806-06-2021%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Cebu_Home_and_Builders_Centre_in_Carcar_%282025-04-20%29.jpg/960px-Cebu_Home_and_Builders_Centre_in_Carcar_%282025-04-20%29.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Cebu_Home_Builders_Centre_in_Consolacion_%2802-28-2021%29.jpg/960px-Cebu_Home_Builders_Centre_in_Consolacion_%2802-28-2021%29.jpg"
+    },
+    {
+      "name": "Kawayan Collective",
+      "category": "builder",
+      "description": "Leading bamboo supply company in the Philippines. 55,000+ poles graded and treated to ISO 19624 standard. Bamboo U alumni-run. Supplied Wooloo Resort's 40sqm dorm villa. Not a full builder but the essential material partner for any premium bamboo build.",
+      "location": "Philippines-wide",
+      "price_range": "Contact for quote — pole supply + grading/treatment",
+      "why_visit": "The go-to treated bamboo pole supplier. ISO-certified quality. Critical first contact for any serious bamboo resort project in the Philippines.",
+      "scooter_distance": "Philippines-wide operations",
+      "contact": "kawawancollective.com — search Instagram @kawawancollective",
+      "booking_url": "https://sites.google.com/view/kawayancollective/home",
+      "email": "kawayancollective@gmail.com",
+      "phone": "Contact via email",
+      "verification_notes": "ACTIVE. Website is a Google Sites page. Based in Dauin, Negros Oriental with facility at 25 Romulo Highway, Camiling, Tarlac. Note: original listing had typo 'kawawancollective' — correct spelling is 'kawayancollective'. Aggregates, processes and distributes Philippine bamboo. Mon-Fri 9AM-5PM. Also on LinkedIn and Facebook.",
+      "verified_date": "2026-03-26",
+      "nearby_services": {
+        "global_architects": [
+          "global_architects_001",
+          "global_architects_002",
+          "global_architects_003",
+          "global_architects_006",
+          "global_architects_007",
+          "global_architects_008",
+          "global_architects_009",
+          "global_architects_010",
+          "global_architects_011",
+          "global_architects_013",
+          "global_architects_014",
+          "global_architects_016",
+          "global_architects_017",
+          "global_architects_018",
+          "global_architects_020"
+        ]
+      },
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Cebu_Home_and_Builders_Centre_in_Carcar_%282025-04-20%29.jpg/960px-Cebu_Home_and_Builders_Centre_in_Carcar_%282025-04-20%29.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Cebu_Home_and_Builders_Centre_in_Carcar_%282025-04-20%29.jpg/960px-Cebu_Home_and_Builders_Centre_in_Carcar_%282025-04-20%29.jpg"
+    },
+    {
+      "name": "Local Siargao Contractors",
+      "category": "builder",
+      "description": "Network of local builders with growing experience in resort construction. Best accessed through resort owner introductions in General Luna.",
+      "location": "Siargao",
+      "price_range": "Contact for quote",
+      "why_visit": "Ground-level builder connections. Growing expertise from resort construction boom.",
+      "scooter_distance": "General Luna, Siargao",
+      "contact": "Network through resort owners",
+      "verification_notes": "No specific company to verify — this is a networking-based entry. Siargao construction boom continues as of 2025-2026. Best accessed through Harana, Bravo, or local expat community in General Luna.",
+      "verified_date": "2026-03-26",
+      "nearby_services": {
+        "global_architects": [
+          "global_architects_001",
+          "global_architects_002",
+          "global_architects_003",
+          "global_architects_006",
+          "global_architects_007",
+          "global_architects_008",
+          "global_architects_009",
+          "global_architects_010",
+          "global_architects_011",
+          "global_architects_013",
+          "global_architects_014",
+          "global_architects_016",
+          "global_architects_017",
+          "global_architects_018",
+          "global_architects_020"
+        ]
+      },
+      "images": [],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Siargao_island.jpg"
+    },
+    {
+      "name": "Anilao",
+      "category": "dive-site",
+      "description": "The birthplace of Philippine diving, with some of the richest macro diving in Asia. World-class coral reefs, seahorses, nudibranchs, and frogfish draw underwater photographers from around the world.",
+      "location": "Mabini, Batangas",
+      "price_range": null,
+      "why_visit": "The birthplace of Philippine diving, with some of the richest macro diving in Asia. World-class coral reefs, seahorses, nudibranchs, and frogfish draw underwater photographers from around the world.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/9/91/Nudibranch_-_Anilao%2C_Mabini%2C_Batangas_-_Philippines.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/5/53/Spotfin_Lionfish%2C_caban_cove%2C_Anilao_Mabini%2C_Batangas%2C_Philippines_imported_from_iNaturalist_photo_35547799.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Springtime%2C_Mabini%2C_Batangas_-_panoramio.jpg/960px-Springtime%2C_Mabini%2C_Batangas_-_panoramio.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Nudibranch_-_Anilao%2C_Mabini%2C_Batangas_-_Philippines.jpg"
+    },
+    {
+      "name": "Apo Island",
+      "category": "dive-site",
+      "description": "Protected marine sanctuary off the southern coast of Negros, considered one of the finest dive sites in the world. Home to sea turtles that have become remarkably comfortable with divers.",
+      "location": "Dauin, Negros Oriental",
+      "price_range": null,
+      "why_visit": "Protected marine sanctuary off the southern coast of Negros, considered one of the finest dive sites in the world. Home to sea turtles that have become remarkably comfortable with divers.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Apo_Island_Over-Under.jpg/960px-Apo_Island_Over-Under.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Swimming-with-turtles-apo-island-archie-mercader.jpg/960px-Swimming-with-turtles-apo-island-archie-mercader.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Siargao_island.jpg"
+    },
+    {
+      "name": "Balicasag Island",
+      "category": "dive-site",
+      "description": "Tiny protected marine sanctuary off Panglao Island with pristine coral reefs and a dramatic wall dive dropping to 40 meters. Regularly encounters sea turtles, jackfish tornadoes, and dolphins.",
+      "location": "Panglao, Bohol",
+      "price_range": null,
+      "why_visit": "Tiny protected marine sanctuary off Panglao Island with pristine coral reefs and a dramatic wall dive dropping to 40 meters. Regularly encounters sea turtles, jackfish tornadoes, and dolphins.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Tawala%2C_Panglao%2C_Bohol%2C_Philippines_-_panoramio.jpg/960px-Tawala%2C_Panglao%2C_Bohol%2C_Philippines_-_panoramio.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Tawala%2C_Panglao%2C_Bohol%2C_Philippines_-_panoramio_%281%29.jpg/960px-Tawala%2C_Panglao%2C_Bohol%2C_Philippines_-_panoramio_%281%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Tawala%2C_Panglao%2C_Bohol%2C_Philippines_-_panoramio_%282%29.jpg/960px-Tawala%2C_Panglao%2C_Bohol%2C_Philippines_-_panoramio_%282%29.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Tawala%2C_Panglao%2C_Bohol%2C_Philippines_-_panoramio.jpg/960px-Tawala%2C_Panglao%2C_Bohol%2C_Philippines_-_panoramio.jpg"
+    },
+    {
+      "name": "Moalboal",
+      "category": "dive-site",
+      "description": "Premier dive and snorkel destination on Cebu's southwest coast, famous for the spectacular sardine run at Pescador Island and the house reef at Panagsama Beach.",
+      "location": "Moalboal, Cebu",
+      "price_range": null,
+      "why_visit": "Premier dive and snorkel destination on Cebu's southwest coast, famous for the spectacular sardine run at Pescador Island and the house reef at Panagsama Beach.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Moalboal_Cebu_2.jpg/960px-Moalboal_Cebu_2.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Moalboal_Cebu_3.jpg/960px-Moalboal_Cebu_3.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Moalboal_Cebu_4.JPG/960px-Moalboal_Cebu_4.JPG"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Moalboal_Cebu_2.jpg/960px-Moalboal_Cebu_2.jpg"
+    },
+    {
+      "name": "Pescador Island",
+      "category": "dive-site",
+      "description": "Small protected island off Moalboal surrounded by a spectacular wall dive and famous for millions of sardines that swirl in shimmering tornadoes, one of the Philippines' most dramatic marine spectacles.",
+      "location": "Moalboal, Cebu",
+      "price_range": null,
+      "why_visit": "Small protected island off Moalboal surrounded by a spectacular wall dive and famous for millions of sardines that swirl in shimmering tornadoes, one of the Philippines' most dramatic marine spectacles.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/A_view_from_the_top_of_Pescador_Island_%28Unsplash%29.jpg/960px-A_view_from_the_top_of_Pescador_Island_%28Unsplash%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Pescador_Island_%28Unsplash%29.jpg/960px-Pescador_Island_%28Unsplash%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Pescadores_Seaview_Suites_%286%29.jpg/960px-Pescadores_Seaview_Suites_%286%29.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/A_view_from_the_top_of_Pescador_Island_%28Unsplash%29.jpg/960px-A_view_from_the_top_of_Pescador_Island_%28Unsplash%29.jpg"
+    },
+    {
+      "name": "Tanon Strait",
+      "category": "dive-site",
+      "description": "Protected seascape between Negros and Cebu islands, one of the richest marine biodiversity zones in the Philippines and a prime area for cetacean watching.",
+      "location": "Between Negros and Cebu",
+      "price_range": null,
+      "why_visit": "Protected seascape between Negros and Cebu islands, one of the richest marine biodiversity zones in the Philippines and a prime area for cetacean watching.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Seagrass_meadows_of_Ta%C3%B1on_Strait%2C_Philippines_%28Copernicus_2026-03-01%29.png/960px-Seagrass_meadows_of_Ta%C3%B1on_Strait%2C_Philippines_%28Copernicus_2026-03-01%29.png",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Ta%C3%B1on_Strait.jpg/960px-Ta%C3%B1on_Strait.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Seagrass_meadows_of_Ta%C3%B1on_Strait%2C_Philippines_%28Copernicus_2026-03-01%29.png/960px-Seagrass_meadows_of_Ta%C3%B1on_Strait%2C_Philippines_%28Copernicus_2026-03-01%29.png"
+    },
+    {
+      "name": "Tubbataha Reef National Marine Park",
+      "category": "dive-site",
+      "description": "UNESCO World Heritage Site and one of the finest dive sites in the world — a remote atoll in the Sulu Sea accessible only by liveaboard during March to June, with spectacular wall dives and abundant sharks and rays.",
+      "location": "Sulu Sea, Palawan",
+      "price_range": null,
+      "why_visit": "UNESCO World Heritage Site and one of the finest dive sites in the world — a remote atoll in the Sulu Sea accessible only by liveaboard during March to June, with spectacular wall dives and abundant sharks and rays.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Let%27s_go_to_the_beach%21.jpg/960px-Let%27s_go_to_the_beach%21.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Let%27s_go_to_the_beach%21.jpg/960px-Let%27s_go_to_the_beach%21.jpg"
+    },
+    {
+      "name": "Atmosphere Resorts & Spa",
+      "category": "eco-resort",
+      "description": "Luxury PADI 5-star dive resort in Dauin, near Dumaguete. Farm-to-table restaurant, full spa, world-class macro diving and sea turtle encounters at Apo Island marine sanctuary. University town workforce means excellent English and educated staff.",
+      "location": "Dauin, Dumaguete (Negros Oriental)",
+      "price_range": "$150-350/night",
+      "why_visit": "Premium ADR benchmark for dive-eco resort model. Proves $200-400/night in Dumaguete corridor. Easiest build environment in the entire Philippines — airport, paved roads, university workforce. Lowest risk location.",
+      "scooter_distance": "30 min south of Dumaguete, near Dumaguete-Sibulan Airport (DGT)",
+      "contact": "atmosphereresorts.com",
+      "booking_url": "https://atmosphereresorts.com/",
+      "email": "enquiries@atmosphereresorts.com",
+      "phone": "+63 917 700 2048",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Dumaguete_Negros_Oriental_3.jpg",
+      "verification_notes": "OPEN. 36 guestrooms in former coconut plantation. PADI 5-Star CDC Resort. 3 pools, 2 poolside bars, beach bar. Bungalows, family suites, premium rooms with private pools, penthouses. Address: Maayong Tubig, Dauin 6217, Negros Oriental. WhatsApp/Viber available. Price range confirmed.",
+      "verified_date": "2026-03-26",
+      "scores": {
+        "difficulty": 3,
+        "roi_potential": 7,
+        "gentrification": 6,
+        "restaurant_viability": 8,
+        "tourism_activities": 9,
+        "english": 9
+      },
+      "nearby_services": {
+        "global_architects": [
+          "global_architects_001",
+          "global_architects_002",
+          "global_architects_003",
+          "global_architects_006",
+          "global_architects_007",
+          "global_architects_008",
+          "global_architects_009",
+          "global_architects_010",
+          "global_architects_011",
+          "global_architects_013",
+          "global_architects_014",
+          "global_architects_016",
+          "global_architects_017",
+          "global_architects_018",
+          "global_architects_020"
+        ]
+      },
+      "images": []
+    },
+    {
+      "name": "Bohol Bee Farm Hotel",
+      "category": "eco-resort",
+      "description": "Eco-brand success story on cliff-top in Panglao, Bohol. Organic farm-to-table restaurant is a destination in itself. Pioneered the farm-stay model in the Philippines. Flower and herb gardens, organic ice cream, bee products.",
+      "location": "Panglao, Bohol",
+      "price_range": "$40-120/night",
+      "why_visit": "The farm-to-table pioneer of Philippine eco-tourism. Study how they turned a restaurant into a resort marketing engine. Restaurant is the brand — everything else follows.",
+      "scooter_distance": "20 min from Panglao International Airport",
+      "contact": "boholbeefarm.com",
+      "booking_url": "https://boholbeefarm.com/",
+      "email": "thebuzzzcafe@gmail.com",
+      "phone": "+63 38 510 1822",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Bohol_Bee_Farm%2C_Bohol.png",
+      "verification_notes": "OPEN. 28 rooms total, built in 2004. Room types include The Barn, Garden Bungalows, Beehive Suites, Honeycomb Suites, The Colony. 4 on-site restaurants. Located in Purok 1, Brgy. Dao, Dauis, Bohol. Kayak shows from $39/night. Price range slightly updated from $60-120 to $40-120.",
+      "verified_date": "2026-03-26",
+      "scores": {
+        "difficulty": 4,
+        "roi_potential": 7,
+        "gentrification": 7,
+        "restaurant_viability": 8,
+        "tourism_activities": 9,
+        "english": 9
+      },
+      "nearby_services": {
+        "global_architects": [
+          "global_architects_001",
+          "global_architects_002",
+          "global_architects_003",
+          "global_architects_006",
+          "global_architects_007",
+          "global_architects_008",
+          "global_architects_009",
+          "global_architects_010",
+          "global_architects_011",
+          "global_architects_013",
+          "global_architects_014",
+          "global_architects_016",
+          "global_architects_017",
+          "global_architects_018",
+          "global_architects_020"
+        ]
+      },
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/6/61/Bohol_Bee_Farm%2C_Bohol.png",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Herbs_at_Bohol_Bee_Farm_a.jpg/960px-Herbs_at_Bohol_Bee_Farm_a.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Herbs_at_Bohol_Bee_Farm_d.jpg/960px-Herbs_at_Bohol_Bee_Farm_d.jpg"
+      ]
+    },
+    {
+      "name": "Bravo Beach Resort",
+      "category": "eco-resort",
+      "description": "Beachfront budget resort on General Luna beach. Simple but clean with direct beach access. Good base for exploring Siargao.",
+      "location": "Siargao",
+      "price_range": "$40-80/night",
+      "why_visit": "Budget beachfront model. Study how they maintain quality at low price points.",
+      "scooter_distance": "2 km from Cloud 9",
+      "contact": "bravosiargao.com",
+      "booking_url": "https://www.bravosiargao.com/",
+      "email": "stay@bravoresort.com",
+      "phone": "+63 917 707 2696",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Picturesque_Guyam_Island%2C_Siargao.jpg",
+      "verification_notes": "OPEN. 22 rooms, 3 room categories. Pool onsite. Ranked #2 of 122 specialty lodging on TripAdvisor. Price range updated slightly — Kayak shows from $153 for some dates, but base rooms still accessible at $40-80.",
+      "verified_date": "2026-03-26",
+      "nearby_services": {
+        "global_architects": [
+          "global_architects_001",
+          "global_architects_002",
+          "global_architects_003",
+          "global_architects_006",
+          "global_architects_007",
+          "global_architects_008",
+          "global_architects_009",
+          "global_architects_010",
+          "global_architects_011",
+          "global_architects_013",
+          "global_architects_014",
+          "global_architects_016",
+          "global_architects_017",
+          "global_architects_018",
+          "global_architects_020"
+        ]
+      },
+      "images": []
+    },
+    {
+      "name": "Camiguin Volcan Beach Eco Retreat",
+      "category": "eco-resort",
+      "description": "Eco-built beachfront resort in a palm grove on Camiguin, the volcanic 'Island Born of Fire.' Dive resort meets eco-lodge. Hot springs nearby are a massive spa/wellness differentiator. 7 volcanoes, hot springs, cold springs, sunken cemetery, White Island sandbar.",
+      "location": "Camiguin",
+      "price_range": "$40-80/night",
+      "why_visit": "Study eco-lodge model on volcanic island. Hot springs integration is unique USP — volcanic treehouse concept could go viral. Bintana Sa Paraiso nearby proves $120-250/night luxury works on Camiguin.",
+      "scooter_distance": "Small airport (limited flights) or ferry from Cagayan de Oro (2-3 hrs)",
+      "contact": "Search Camiguin Volcan Beach on Booking.com",
+      "booking_url": "https://www.booking.com/hotel/ph/camiguin-volcan-beach-eco-retreat-amp-dive-resort.html",
+      "email": "info@camiguinvolcanbeach.com",
+      "phone": "+63 88 889 0014",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Dumaguete_Negros_Oriental_3.jpg",
+      "verification_notes": "OPEN. Full name is Camiguin Volcan Beach Eco Retreat & Dive Resort. Located on Camiguin Circumferential Road, Baring, Naasag, Mambajao. Official website: camiguinvolcanbeach.com. Also on Agoda, Expedia, Klook. Price range confirmed $40-80 (MakeMyTrip shows from $50).",
+      "verified_date": "2026-03-26",
+      "scores": {
+        "difficulty": 6,
+        "roi_potential": 7,
+        "gentrification": 2,
+        "restaurant_viability": 4,
+        "tourism_activities": 7,
+        "english": 7
+      },
+      "nearby_services": {
+        "global_architects": [
+          "global_architects_001",
+          "global_architects_002",
+          "global_architects_003",
+          "global_architects_006",
+          "global_architects_007",
+          "global_architects_008",
+          "global_architects_009",
+          "global_architects_010",
+          "global_architects_011",
+          "global_architects_013",
+          "global_architects_014",
+          "global_architects_016",
+          "global_architects_017",
+          "global_architects_018",
+          "global_architects_020"
+        ]
+      },
+      "images": []
+    },
+    {
+      "name": "El Nido Resorts",
+      "category": "eco-resort",
+      "description": "Eco-resort chain across Palawan's islands. Multiple properties from rustic to luxury. Pioneer of Philippine eco-tourism with strong conservation programs.",
+      "location": "Palawan",
+      "price_range": "$100-400/night",
+      "why_visit": "Study multi-property eco-resort chain model. Strong conservation integration. Various price points to analyze.",
+      "scooter_distance": "El Nido, Palawan",
+      "contact": "elnidoresorts.com",
+      "booking_url": "https://elnidoresorts.com/",
+      "email": "holiday@elnidoresorts.com",
+      "phone": "+63 2 902 5900",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Boat_Watching_El_Nido_Sunset.jpg/960px-Boat_Watching_El_Nido_Sunset.jpg",
+      "verification_notes": "OPEN. Operated by Ten Knots Development Corp / Ayala Land Hospitality. Four properties: Lagen Island, Miniloc Island, Pangulasian Island, Apulit Island. Current promos include 30% off and free 4th night. HQ at 18/F BA Lepanto Building, Makati City. Price range updated to $100-400.",
+      "verified_date": "2026-03-26",
+      "nearby_services": {
+        "global_architects": [
+          "global_architects_001",
+          "global_architects_002",
+          "global_architects_003",
+          "global_architects_006",
+          "global_architects_007",
+          "global_architects_008",
+          "global_architects_009",
+          "global_architects_010",
+          "global_architects_011",
+          "global_architects_013",
+          "global_architects_014",
+          "global_architects_016",
+          "global_architects_017",
+          "global_architects_018",
+          "global_architects_020"
+        ]
+      },
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Boat_Watching_El_Nido_Sunset.jpg/960px-Boat_Watching_El_Nido_Sunset.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/EL_NIDO_MINILOC_sunrise.JPG/960px-EL_NIDO_MINILOC_sunrise.JPG",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/El_Nido%2C_Palawan_beachside.jpg/960px-El_Nido%2C_Palawan_beachside.jpg"
+      ]
+    },
+    {
+      "name": "Flotsam & Jetsam",
+      "category": "eco-resort",
+      "description": "Container and industrial-chic hostel-resort hybrid in La Union, the Philippines' surf capital. Artist hostel meets surf culture. San Juan is the Canggu of the Philippines — surfers, digital nomads, coffee shops, co-working. Year-round surf.",
+      "location": "San Juan, La Union",
+      "price_range": "$40-80/night",
+      "why_visit": "Creative architecture reference — container/industrial meets beach. Study the surf-lifestyle brand positioning. La Union's nomad community is growing fast. Strong cafe/restaurant scene already thriving.",
+      "scooter_distance": "5-6 hours from Manila by car, Urbiztondo Beach",
+      "contact": "flotsamandjetsam.ph",
+      "booking_url": "https://www.flotsamandjetsamhostel.com/book-now",
+      "email": "hostel@flotsamandjetsamhostel.com",
+      "phone": "+63 917 802 1328",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Picturesque_Guyam_Island%2C_Siargao.jpg",
+      "verification_notes": "OPEN. Correct URL is flotsamandjetsamhostel.com (not flotsamandjetsam.ph). Self-described as 'artsy social hostel.' Run by friends and family who love travel. Celebrates art, music, design, surfing. Located in Surf Town, Manila North Road, San Juan, La Union. Price range confirmed.",
+      "verified_date": "2026-03-26",
+      "scores": {
+        "difficulty": 3,
+        "roi_potential": 6,
+        "gentrification": 7,
+        "restaurant_viability": 9,
+        "tourism_activities": 7,
+        "english": 9
+      },
+      "nearby_services": {
+        "global_architects": [
+          "global_architects_001",
+          "global_architects_002",
+          "global_architects_003",
+          "global_architects_006",
+          "global_architects_007",
+          "global_architects_008",
+          "global_architects_009",
+          "global_architects_010",
+          "global_architects_011",
+          "global_architects_013",
+          "global_architects_014",
+          "global_architects_016",
+          "global_architects_017",
+          "global_architects_018",
+          "global_architects_020"
+        ]
+      },
+      "images": []
+    },
+    {
+      "name": "Fundacion Pacita",
+      "category": "eco-resort",
+      "description": "Ivatan-inspired suites in a former artist's studio on Batanes, the northernmost Philippines. Each room unique, adorned with art. Stone house heritage architecture. Rolling hills, lighthouses, dramatic cliffs — feels like Ireland meets the Philippines. Extreme remoteness = extreme exclusivity.",
+      "location": "Basco, Batanes",
+      "price_range": "$80-180/night",
+      "why_visit": "Cultural boutique benchmark. Study Ivatan stone house conversion model. Ultra-exclusive positioning possible ($500+/night) but 4-5 month weather closure. Content gold — UNESCO-worthy architecture, dramatic landscapes.",
+      "scooter_distance": "Near Basco, flights from Manila only (PAL, limited schedule). Weather window March-June.",
+      "contact": "fundacionpacita.ph",
+      "booking_url": "https://www.fundacionpacita.com/reserve",
+      "email": "info@fundacionpacita.ph",
+      "phone": "+63 939 901 6353",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/ALLAN_JAY_QUESADA_-_CAMIGUIN_01_DJI_0611.jpg",
+      "verification_notes": "OPEN. Former home studio of artist Pacita Abad. 12 rooms, each with en suite bathroom and private balcony. Official website: fundacionpacita.com. Also listed on Trip.com, Audley Travel. Two phone numbers available. Price range confirmed.",
+      "verified_date": "2026-03-26",
+      "scores": {
+        "difficulty": 9,
+        "roi_potential": 5,
+        "gentrification": 2,
+        "restaurant_viability": 3,
+        "tourism_activities": 6,
+        "english": 7
+      },
+      "nearby_services": {
+        "global_architects": [
+          "global_architects_001",
+          "global_architects_002",
+          "global_architects_003",
+          "global_architects_006",
+          "global_architects_007",
+          "global_architects_008",
+          "global_architects_009",
+          "global_architects_010",
+          "global_architects_011",
+          "global_architects_013",
+          "global_architects_014",
+          "global_architects_016",
+          "global_architects_017",
+          "global_architects_018",
+          "global_architects_020"
+        ]
+      },
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Fundacion_Pacita%2C_Batanes_Island%2C_Philippines.JPG/960px-Fundacion_Pacita%2C_Batanes_Island%2C_Philippines.JPG",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/View_from_Fundacion_Pacita.jpg/960px-View_from_Fundacion_Pacita.jpg"
+      ]
+    },
+    {
+      "name": "Gota Village Resort",
+      "category": "eco-resort",
+      "description": "Village-style cottages on Gota Beach in Caramoan, Camarines Sur. Famous as a Survivor TV filming location (French, Israeli, US editions). Limestone karst formations, hidden lagoons, pristine beaches. Mainland Bicol region connected by road to Manila.",
+      "location": "Caramoan, Camarines Sur",
+      "price_range": "$50-100/night",
+      "why_visit": "Study group/family cottage resort model in a Survivor-famous location. Tugawe Cove nearby proves $150-300/night ADR. Extremely cheap land ($13-18/sqm beachfront). Remoteness creates exclusivity.",
+      "scooter_distance": "Fly to Naga (1 hr from Manila) + 3-4 hr drive. No airport in Caramoan.",
+      "contact": "Search Gota Village Resort Caramoan on Booking.com",
+      "booking_url": "https://www.traveloka.com/en-ph/hotel/philippines/gota-village-resort-4000001053995",
+      "email": "reservations@gotavillage.com",
+      "phone": "+63 917 580 0750",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Caramoan_Island.jpg",
+      "verification_notes": "OPEN. Address: Ilawod, Caramoan, Camarines Sur 4429. Manila liaison office available. Multiple phone numbers. Available on Klook, Traveloka, Hotels.com, Trip.com. Offers kayaking and snorkeling onsite. Price range confirmed.",
+      "verified_date": "2026-03-26",
+      "scores": {
+        "difficulty": 7,
+        "roi_potential": 7,
+        "gentrification": 2,
+        "restaurant_viability": 3,
+        "tourism_activities": 8,
+        "english": 6
+      },
+      "nearby_services": {
+        "global_architects": [
+          "global_architects_001",
+          "global_architects_002",
+          "global_architects_003",
+          "global_architects_006",
+          "global_architects_007",
+          "global_architects_008",
+          "global_architects_009",
+          "global_architects_010",
+          "global_architects_011",
+          "global_architects_013",
+          "global_architects_014",
+          "global_architects_016",
+          "global_architects_017",
+          "global_architects_018",
+          "global_architects_020"
+        ]
+      },
+      "images": []
+    },
+    {
+      "name": "Harana Surf Resort",
+      "category": "eco-resort",
+      "description": "Mid-range surf eco-resort with excellent design. Natural materials, surf-focused community, and good sustainability practices.",
+      "location": "Siargao",
+      "price_range": "$50-120/night",
+      "why_visit": "Ideal mid-range eco-resort model. Surf culture meets sustainable hospitality. Great price-to-design ratio.",
+      "scooter_distance": "5 km from Cloud 9",
+      "contact": "haranaresort.com",
+      "booking_url": "https://www.haranasurf.com/en/reservation",
+      "email": "harana.reservations@gmail.com",
+      "phone": "+63 998 849 5461",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Surfing_Capital_of_the_Northern_Philippines.jpg",
+      "verification_notes": "OPEN. Correct website is haranasurf.com (not haranaresort.com). Located at Tuason Point, Brgy. Catangnan, General Luna. Booking.com rating 9.5/10. STOKE certified for sustainability. Price range appears accurate.",
+      "verified_date": "2026-03-26",
+      "nearby_services": {
+        "global_architects": [
+          "global_architects_001",
+          "global_architects_002",
+          "global_architects_003",
+          "global_architects_006",
+          "global_architects_007",
+          "global_architects_008",
+          "global_architects_009",
+          "global_architects_010",
+          "global_architects_011",
+          "global_architects_013",
+          "global_architects_014",
+          "global_architects_016",
+          "global_architects_017",
+          "global_architects_018",
+          "global_architects_020"
+        ]
+      },
+      "images": []
+    },
+    {
+      "name": "Mandala Tribe Treehouses",
+      "category": "eco-resort",
+      "description": "Treehouse resort in the jungle of Siquijor near Paliton Beach. Bamboo and native material construction. Wellness/healing island positioning. Siquijor has the cheapest land in the Philippines at $11/sqm median.",
+      "location": "Siquijor",
+      "price_range": "$40-80/night",
+      "why_visit": "Direct competitor profile for your build. Treehouse + bamboo + native materials on the cheapest island in the Philippines. The ADR gap between current $40-80 resorts and potential $300+ is massive — best value play in the country.",
+      "scooter_distance": "Motorcycle the whole island in 2 hours. Ferry from Dumaguete (1-1.5 hrs)",
+      "contact": "Search Mandala Tribe Siquijor on Booking.com / Agoda",
+      "booking_url": "https://www.booking.com/hotel/ph/mandala-tribe-treehouses.html",
+      "phone": "+63 975 931 6451",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Paliton_Beach%2C_Siquijor%2C_Philippines.JPG",
+      "verification_notes": "OPEN. Located in Tambisan, San Juan, Siquijor. 3-star hotel on Booking.com. Air-conditioned accommodations with private bathrooms and garden views. Active on Instagram @mandalatribe.siquijor. Also on Agoda, Hostelworld. Price range confirmed $40-80/night.",
+      "verified_date": "2026-03-26",
+      "scores": {
+        "difficulty": 5,
+        "roi_potential": 8,
+        "gentrification": 3,
+        "restaurant_viability": 5,
+        "tourism_activities": 7,
+        "english": 7
+      },
+      "nearby_services": {
+        "global_architects": [
+          "global_architects_001",
+          "global_architects_002",
+          "global_architects_003",
+          "global_architects_006",
+          "global_architects_007",
+          "global_architects_008",
+          "global_architects_009",
+          "global_architects_010",
+          "global_architects_011",
+          "global_architects_013",
+          "global_architects_014",
+          "global_architects_016",
+          "global_architects_017",
+          "global_architects_018",
+          "global_architects_020"
+        ]
+      },
+      "images": []
+    },
+    {
+      "name": "Moalboal Eco Lodge",
+      "category": "eco-resort",
+      "description": "Bamboo nipa hut construction in Moalboal, Cebu. Rainwater collection, greywater recycling, open-air bathrooms. No trees cut for the build. Home of the famous sardine run — one of Philippines' top wildlife experiences. World-class diving at doorstep.",
+      "location": "Moalboal, Cebu",
+      "price_range": "$25-45/night",
+      "why_visit": "EXACTLY the build philosophy to study — documented bamboo/nipa construction with full sustainability systems. Sardine run is a guaranteed occupancy driver. Cebu international airport (CEB) provides easy access.",
+      "scooter_distance": "3 hours by bus from Cebu City, or scooter along coast",
+      "contact": "moalboalecolodge.com",
+      "booking_url": "https://www.moalboalecolodge.com/",
+      "email": "enquiries@moalboalecolodge.com",
+      "phone": "+63 927 271 6073",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Caramoan_Island.jpg",
+      "verification_notes": "OPEN. Address: Coco Land, Basdiot, Moalboal. Listed on Ecobnb as a green B&B. Also on Booking.com, Agoda, TripAdvisor. Price range confirmed $25-45/night.",
+      "verified_date": "2026-03-26",
+      "scores": {
+        "difficulty": 3,
+        "roi_potential": 7,
+        "gentrification": 6,
+        "restaurant_viability": 8,
+        "tourism_activities": 9,
+        "english": 9
+      },
+      "nearby_services": {
+        "global_architects": [
+          "global_architects_001",
+          "global_architects_002",
+          "global_architects_003",
+          "global_architects_006",
+          "global_architects_007",
+          "global_architects_008",
+          "global_architects_009",
+          "global_architects_010",
+          "global_architects_011",
+          "global_architects_013",
+          "global_architects_014",
+          "global_architects_016",
+          "global_architects_017",
+          "global_architects_018",
+          "global_architects_020"
+        ]
+      },
+      "images": []
+    },
+    {
+      "name": "Nay Palad Hideaway",
+      "category": "eco-resort",
+      "description": "Ultra-luxury eco-resort on Siargao. Indigenous-inspired architecture with world-class design. One of the most exclusive eco-resorts in Asia.",
+      "location": "Siargao",
+      "price_range": "$1,500-3,000+/night (all-inclusive)",
+      "why_visit": "Ultimate luxury eco-resort reference. Study their indigenous design language and exclusivity model. Day visit if possible.",
+      "scooter_distance": "20 km from Siargao airport",
+      "contact": "naypalad.com",
+      "booking_url": "https://naypaladhideaway.com/booking",
+      "email": "reservations@naypaladhideaway.com",
+      "phone": "Contact through website",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Siargao_Cloud_9.jpg",
+      "verification_notes": "OPEN and thriving. Rates significantly higher than originally listed — all-inclusive from $1,693/night per Kayak. Conde Nast Traveler Gold List 2026. Only 9 villas. Michelin Guide listed. Previously known as Dedon Island Resort. Price updated from $500+ to reflect actual all-inclusive rates.",
+      "verified_date": "2026-03-26",
+      "nearby_services": {
+        "global_architects": [
+          "global_architects_001",
+          "global_architects_002",
+          "global_architects_003",
+          "global_architects_006",
+          "global_architects_007",
+          "global_architects_008",
+          "global_architects_009",
+          "global_architects_010",
+          "global_architects_011",
+          "global_architects_013",
+          "global_architects_014",
+          "global_architects_016",
+          "global_architects_017",
+          "global_architects_018",
+          "global_architects_020"
+        ]
+      },
+      "images": []
+    },
+    {
+      "name": "Two Seasons Coron Island Resort",
+      "category": "eco-resort",
+      "description": "Premium private island resort in Coron/Busuanga. World-class lagoon access, overwater cottages, and island seclusion. Demonstrates high-ADR positioning in Northern Palawan with $200-400/night proven.",
+      "location": "Coron, Busuanga (Northern Palawan)",
+      "price_range": "$200-400/night",
+      "why_visit": "Study high-ADR island resort model. Private island exclusivity meets lagoon proximity. ADR $200-400 proven — $300-600 achievable with viral treehouse concept on lagoon.",
+      "scooter_distance": "Boat from Coron town (30 min)",
+      "contact": "twoseasonsresorts.com",
+      "booking_url": "https://twoseasonsresorts.com/coron/",
+      "email": "bliss@twoseasonsresorts.com",
+      "phone": "+63 917 566 5811",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Paliton_Beach%2C_Siquijor%2C_Philippines.JPG",
+      "verification_notes": "OPEN. Located on Malaroyroy Peninsula, Bulalacao Island. Ranked #1 hotel on Bulalacao Island (TripAdvisor). Main office in Quezon City. Also operates Two Seasons Coron Bayside Hotel in town. Price range confirmed $200-400/night.",
+      "verified_date": "2026-03-26",
+      "scores": {
+        "difficulty": 5,
+        "roi_potential": 8,
+        "gentrification": 5,
+        "restaurant_viability": 7,
+        "tourism_activities": 9,
+        "english": 8
+      },
+      "nearby_services": {
+        "global_architects": [
+          "global_architects_001",
+          "global_architects_002",
+          "global_architects_003",
+          "global_architects_006",
+          "global_architects_007",
+          "global_architects_008",
+          "global_architects_009",
+          "global_architects_010",
+          "global_architects_011",
+          "global_architects_013",
+          "global_architects_014",
+          "global_architects_016",
+          "global_architects_017",
+          "global_architects_018",
+          "global_architects_020"
+        ]
+      },
+      "images": []
+    },
+    {
+      "name": "Unna Eco-Resort",
+      "category": "eco-resort",
+      "description": "Featured in Vogue Philippines. Built with reclaimed marble and native materials on Puro Island, Romblon — the 'Marble Capital of the Philippines.' Mangrove forest setting. Designer/photographer owner (Vianca Soleil). Triple-island province with almost zero tourist infrastructure.",
+      "location": "Puro Island, Romblon",
+      "price_range": "$80-150/night",
+      "why_visit": "THE blueprint for what you want to build — Vogue-validated, native materials, remote island, designer-owner. Land at $12/sqm average. Marble design angle is unique. Viral potential very high. Extreme remoteness = extreme opportunity.",
+      "scooter_distance": "No airport. Ferry from Batangas (8-12 hrs) or Romblon Air (seasonal). Boat to Puro Island.",
+      "contact": "Search Unna Eco Resort Romblon on Instagram / Booking.com",
+      "booking_url": "https://unna.ph/book",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Moalboal_Cebu_4.JPG",
+      "verification_notes": "OPEN. Private island experience — one group at a time, max 4-6 guests. Minimum 2-night stay, discounts for 4+ nights. All meals and drinks included (except alcohol). Activities included. Founded by interior designer Vianca Soleil. Featured in Vogue Philippines, The Lane, Hotel Weekend. Website: unna.ph. Contact through booking page.",
+      "verified_date": "2026-03-26",
+      "scores": {
+        "difficulty": 8,
+        "roi_potential": 7,
+        "gentrification": 1,
+        "restaurant_viability": 2,
+        "tourism_activities": 6,
+        "english": 6
+      },
+      "nearby_services": {
+        "global_architects": [
+          "global_architects_001",
+          "global_architects_002",
+          "global_architects_003",
+          "global_architects_006",
+          "global_architects_007",
+          "global_architects_008",
+          "global_architects_009",
+          "global_architects_010",
+          "global_architects_011",
+          "global_architects_013",
+          "global_architects_014",
+          "global_architects_016",
+          "global_architects_017",
+          "global_architects_018",
+          "global_architects_020"
+        ]
+      },
+      "images": []
+    },
+    {
+      "name": "Baclayon Church",
+      "category": "historical",
+      "description": "One of the oldest stone churches in the Philippines, built by the Jesuits in 1595. The adjacent museum contains rare religious artifacts, vestments, and antique manuscripts.",
+      "location": "Baclayon, Bohol",
+      "price_range": null,
+      "why_visit": "One of the oldest stone churches in the Philippines, built by the Jesuits in 1595. The adjacent museum contains rare religious artifacts, vestments, and antique manuscripts.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Baclayon_Church_Bohol_1.jpg/960px-Baclayon_Church_Bohol_1.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Baclayon_Church_Bohol_2.jpg/960px-Baclayon_Church_Bohol_2.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Baclayon_Church_Bohol_3.jpg/960px-Baclayon_Church_Bohol_3.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/The_blue_sunset_in_guyam_island_siargao_philippines.jpg"
+    },
+    {
+      "name": "Cagsawa Ruins",
+      "category": "historical",
+      "description": "Bell tower ruins of a 16th-century Franciscan church buried during the 1814 eruption of Mayon Volcano, with the perfect volcanic cone rising dramatically in the background.",
+      "location": "Daraga, Albay",
+      "price_range": null,
+      "why_visit": "Bell tower ruins of a 16th-century Franciscan church buried during the 1814 eruption of Mayon Volcano, with the perfect volcanic cone rising dramatically in the background.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Mayon_Volcano_%26_Cagsawa_Church%2C_Daraga%2C_Albay%2C_Dec_2025_%281%29.jpg/960px-Mayon_Volcano_%26_Cagsawa_Church%2C_Daraga%2C_Albay%2C_Dec_2025_%281%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Mayon_Volcano_%26_Cagsawa_Church%2C_Daraga%2C_Albay%2C_Dec_2025_%282%29.jpg/960px-Mayon_Volcano_%26_Cagsawa_Church%2C_Daraga%2C_Albay%2C_Dec_2025_%282%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Mayon_from_Cagsawa%2C_Daraga%2C_Albay%2C_Dec_2025_%281%29.jpg/960px-Mayon_from_Cagsawa%2C_Daraga%2C_Albay%2C_Dec_2025_%281%29.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/A_Beach_in_Limestone._Coron%2C_Palawan%2C_Philippines.jpg"
+    },
+    {
+      "name": "Cebu City",
+      "category": "historical",
+      "description": "The Philippines' second city and oldest, founded by Magellan in 1565. Home to the Basilica Minore del Santo Nino, Magellan's Cross, Carbon Market, and Fort San Pedro.",
+      "location": "Cebu",
+      "price_range": null,
+      "why_visit": "The Philippines' second city and oldest, founded by Magellan in 1565. Home to the Basilica Minore del Santo Nino, Magellan's Cross, Carbon Market, and Fort San Pedro.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Barangay-Bulacao_Cebu-City_Philippines_Cockfighting-event-03.jpg/960px-Barangay-Bulacao_Cebu-City_Philippines_Cockfighting-event-03.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Barangay-Bulacao_Cebu-City_Philippines_Cockfighting-event-10.jpg/960px-Barangay-Bulacao_Cebu-City_Philippines_Cockfighting-event-10.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Exploring_Cebu_Plaza_Independencia_and_National_Museum_of_the_Philippines_in_Cebu_City%2C_Cebu%2C_Philippines_3.jpg/960px-Exploring_Cebu_Plaza_Independencia_and_National_Museum_of_the_Philippines_in_Cebu_City%2C_Cebu%2C_Philippines_3.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Banton_Island%2C_Romblon_043.JPG"
+    },
+    {
+      "name": "Dapitan",
+      "category": "historical",
+      "description": "Historic town where national hero Jose Rizal was exiled from 1892 to 1896. The Rizal Shrine preserves his house, clinic, and the surrounding landscape he cultivated during his exile.",
+      "location": "Dapitan, Zamboanga del Norte",
+      "price_range": null,
+      "why_visit": "Historic town where national hero Jose Rizal was exiled from 1892 to 1896. The Rizal Shrine preserves his house, clinic, and the surrounding landscape he cultivated during his exile.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Dapitan_Church_facade.jpg/960px-Dapitan_Church_facade.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Dapitan_Sunset_Boulevard_beach_sunset_%28Dapitan%2C_Zamboanga_Del_Norte%3B_10-16-2023%29.jpg/960px-Dapitan_Sunset_Boulevard_beach_sunset_%28Dapitan%2C_Zamboanga_Del_Norte%3B_10-16-2023%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Saint_James_the_Greater_Parish_Dapitan_%28F._Sanchez%2C_Dapitan%2C_Zamboanga_Del_Norte%3B_10-16-2023%29.jpg/960px-Saint_James_the_Greater_Parish_Dapitan_%28F._Sanchez%2C_Dapitan%2C_Zamboanga_Del_Norte%3B_10-16-2023%29.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Dapitan_Church_facade.jpg/960px-Dapitan_Church_facade.jpg"
+    },
+    {
+      "name": "Fort San Pedro",
+      "category": "historical",
+      "description": "Triangular Spanish fort built in the 16th century as the first military fort in the Philippines, now converted to a heritage park with gardens and a small museum.",
+      "location": "Cebu City",
+      "price_range": null,
+      "why_visit": "Triangular Spanish fort built in the 16th century as the first military fort in the Philippines, now converted to a heritage park with gardens and a small museum.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/AA_fort_san_pedro_cebu_city_bs.jpg/960px-AA_fort_san_pedro_cebu_city_bs.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Fort_San_Pedro%2C_Cebu_Port_Pier_1_drone_view_%28Cebu_City%3B_01-21-2025%29.jpg/960px-Fort_San_Pedro%2C_Cebu_Port_Pier_1_drone_view_%28Cebu_City%3B_01-21-2025%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/San_Pedro_Fort_Cebu_01.jpg/960px-San_Pedro_Fort_Cebu_01.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/AA_fort_san_pedro_cebu_city_bs.jpg/960px-AA_fort_san_pedro_cebu_city_bs.jpg"
+    },
+    {
+      "name": "Fort Santiago",
+      "category": "historical",
+      "description": "16th-century citadel and prison at the mouth of the Pasig River, where national hero Jose Rizal was imprisoned before his execution. Now a park and museum.",
+      "location": "Intramuros, Manila",
+      "price_range": null,
+      "why_visit": "16th-century citadel and prison at the mouth of the Pasig River, where national hero Jose Rizal was imprisoned before his execution. Now a park and museum.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Fort_Santiago%2C_Plaza_Moriones_%28Intramuros%2C_Manila%3B_11-10-2019%29.jpg/960px-Fort_Santiago%2C_Plaza_Moriones_%28Intramuros%2C_Manila%3B_11-10-2019%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Intramuros%2C_Manila%2C_Philippines_%28181766632%29.jpg/960px-Intramuros%2C_Manila%2C_Philippines_%28181766632%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Manila%2C_Fort_Santiago%2C_Walled_city_of_Intramuros%2C_Philippines.jpg/960px-Manila%2C_Fort_Santiago%2C_Walled_city_of_Intramuros%2C_Philippines.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Fort_Santiago%2C_Plaza_Moriones_%28Intramuros%2C_Manila%3B_11-10-2019%29.jpg/960px-Fort_Santiago%2C_Plaza_Moriones_%28Intramuros%2C_Manila%3B_11-10-2019%29.jpg"
+    },
+    {
+      "name": "Ifugao Rice Terraces (Banaue)",
+      "category": "historical",
+      "description": "UNESCO World Heritage Site known as the 'Eighth Wonder of the World' — 2,000-year-old hand-carved rice terraces covering 10,360 square kilometers, maintained by the indigenous Ifugao people using traditional farming techniques.",
+      "location": "Ifugao Province",
+      "price_range": null,
+      "why_visit": "UNESCO World Heritage Site known as the 'Eighth Wonder of the World' — 2,000-year-old hand-carved rice terraces covering 10,360 square kilometers, maintained by the indigenous Ifugao people using traditional farming techniques.",
+      "source_books": [
+        "1000-places-to-see"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Banaue_Philippines_Banaue-Rice-Terraces-01.jpg/960px-Banaue_Philippines_Banaue-Rice-Terraces-01.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Banaue_Philippines_Ifugao-Tribesman-01.jpg/960px-Banaue_Philippines_Ifugao-Tribesman-01.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Banaue_Rice_Terraces%2C_Ifugao%2C_Mountain_Province.jpg/960px-Banaue_Rice_Terraces%2C_Ifugao%2C_Mountain_Province.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Banaue_Philippines_Banaue-Rice-Terraces-01.jpg/960px-Banaue_Philippines_Banaue-Rice-Terraces-01.jpg"
+    },
+    {
+      "name": "Iloilo / Panay",
+      "category": "historical",
+      "description": "Historic Iloilo City on Panay Island is known for its Spanish Baroque heritage churches (including the UNESCO-listed Miagao Church), exceptional cuisine, and the spectacular Dinagyang Festival each January.",
+      "location": "Iloilo, Western Visayas",
+      "price_range": null,
+      "why_visit": "Historic Iloilo City on Panay Island is known for its Spanish Baroque heritage churches (including the UNESCO-listed Miagao Church), exceptional cuisine, and the spectacular Dinagyang Festival each January.",
+      "source_books": [
+        "1000-places-to-see"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Museo_Iloilo_Iloilo_Panay_Philippines.jpg/960px-Museo_Iloilo_Iloilo_Panay_Philippines.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Panay_Railway_tracks_La_Paz%2C_Iloilo_City.jpg/960px-Panay_Railway_tracks_La_Paz%2C_Iloilo_City.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Panay_Railway_tracks_in_Santa_Barbara_Iloilo.jpg/960px-Panay_Railway_tracks_in_Santa_Barbara_Iloilo.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Museo_Iloilo_Iloilo_Panay_Philippines.jpg/960px-Museo_Iloilo_Iloilo_Panay_Philippines.jpg"
+    },
+    {
+      "name": "Iloilo City",
+      "category": "historical",
+      "description": "Historic port city known for Spanish heritage churches, fine cuisine including La Paz batchoy noodle soup, and the Dinagyang Festival — one of the country's most spectacular tribal-style celebrations.",
+      "location": "Iloilo, Western Visayas",
+      "price_range": null,
+      "why_visit": "Historic port city known for Spanish heritage churches, fine cuisine including La Paz batchoy noodle soup, and the Dinagyang Festival — one of the country's most spectacular tribal-style celebrations.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/National_Museum_of_the_Philippines_-_Western_Visayas.jpg/960px-National_Museum_of_the_Philippines_-_Western_Visayas.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/National_Museum_of_the_Philippines_Western_Visayas.jpg/960px-National_Museum_of_the_Philippines_Western_Visayas.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/National_Museum_of_the_Philippines_in_Western_Visayas.jpg/960px-National_Museum_of_the_Philippines_in_Western_Visayas.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/National_Museum_of_the_Philippines_-_Western_Visayas.jpg/960px-National_Museum_of_the_Philippines_-_Western_Visayas.jpg"
+    },
+    {
+      "name": "Intramuros",
+      "category": "historical",
+      "description": "16th-century walled city within Manila, the historic heart of Spanish colonial power. Contains Fort Santiago, Manila Cathedral, and cobblestone streets lined with heritage architecture.",
+      "location": "Manila",
+      "price_range": null,
+      "why_visit": "16th-century walled city within Manila, the historic heart of Spanish colonial power. Contains Fort Santiago, Manila Cathedral, and cobblestone streets lined with heritage architecture.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Catedral_de_la_Inmaculada_Concepci%C3%B3n%2C_Manila%2C_Filipinas%2C_2023-08-26%2C_DD_25-26_HDR.jpg/960px-Catedral_de_la_Inmaculada_Concepci%C3%B3n%2C_Manila%2C_Filipinas%2C_2023-08-26%2C_DD_25-26_HDR.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Manila%2C_Intramuros%2C_Philippines.jpg/960px-Manila%2C_Intramuros%2C_Philippines.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Manila_Philippines_Intramuros_A-prefered-picnic-ground-01.jpg/960px-Manila_Philippines_Intramuros_A-prefered-picnic-ground-01.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Catedral_de_la_Inmaculada_Concepci%C3%B3n%2C_Manila%2C_Filipinas%2C_2023-08-26%2C_DD_25-26_HDR.jpg/960px-Catedral_de_la_Inmaculada_Concepci%C3%B3n%2C_Manila%2C_Filipinas%2C_2023-08-26%2C_DD_25-26_HDR.jpg"
+    },
+    {
+      "name": "Magellan's Cross",
+      "category": "historical",
+      "description": "Historic cross planted by Ferdinand Magellan upon arriving in Cebu in 1521, marking the arrival of Christianity in the Philippines. Located in a small chapel beside the Basilica.",
+      "location": "Cebu City",
+      "price_range": null,
+      "why_visit": "Historic cross planted by Ferdinand Magellan upon arriving in Cebu in 1521, marking the arrival of Christianity in the Philippines. Located in a small chapel beside the Basilica.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Cebu_City_Hall%2C_Magellan%27s_Cross%2C_Plaza_Sugbu%2C_Magallanes_drone_view_%28Cebu_City%3B_01-21-2025%29.jpg/960px-Cebu_City_Hall%2C_Magellan%27s_Cross%2C_Plaza_Sugbu%2C_Magallanes_drone_view_%28Cebu_City%3B_01-21-2025%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Cebu_City_Hall%2C_Magellan%27s_Cross%2C_Plaza_Sugbu%2C_P._Burgos_drone_view_%28Cebu_City%3B_01-21-2025%29.jpg/960px-Cebu_City_Hall%2C_Magellan%27s_Cross%2C_Plaza_Sugbu%2C_P._Burgos_drone_view_%28Cebu_City%3B_01-21-2025%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Cebu_City_Hall%2C_Magellan%27s_Cross%2C_Plaza_Sugbu_drone_view_%28Cebu_City%3B_01-21-2025%29.jpg/960px-Cebu_City_Hall%2C_Magellan%27s_Cross%2C_Plaza_Sugbu_drone_view_%28Cebu_City%3B_01-21-2025%29.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Cebu_City_Hall%2C_Magellan%27s_Cross%2C_Plaza_Sugbu%2C_Magallanes_drone_view_%28Cebu_City%3B_01-21-2025%29.jpg/960px-Cebu_City_Hall%2C_Magellan%27s_Cross%2C_Plaza_Sugbu%2C_Magallanes_drone_view_%28Cebu_City%3B_01-21-2025%29.jpg"
+    },
+    {
+      "name": "Miagao Church",
+      "category": "historical",
+      "description": "UNESCO World Heritage Baroque church built in 1731, known for its stunning fortified facade carved with local plants, coconut trees, and papaya — a fusion of European and Philippine iconography.",
+      "location": "Miagao, Iloilo",
+      "price_range": null,
+      "why_visit": "UNESCO World Heritage Baroque church built in 1731, known for its stunning fortified facade carved with local plants, coconut trees, and papaya — a fusion of European and Philippine iconography.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Miagao_Church.jpg/960px-Miagao_Church.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Miagao_Church_%28Iloilo-Antique_Road%2C_Miagao%2C_Iloilo%3B_04-05-2024%29.jpg/960px-Miagao_Church_%28Iloilo-Antique_Road%2C_Miagao%2C_Iloilo%3B_04-05-2024%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Miagao_Church_%28Santo_Tom%C3%A1s_de_Villanueva_Parish_Church%29.jpg/960px-Miagao_Church_%28Santo_Tom%C3%A1s_de_Villanueva_Parish_Church%29.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Miagao_Church.jpg/960px-Miagao_Church.jpg"
+    },
+    {
+      "name": "Taytay",
+      "category": "historical",
+      "description": "Former Spanish colonial capital of Palawan with a 17th-century fort and access to the stunning Malampaya Sound and nearby island resorts of the Honda Bay area.",
+      "location": "Taytay, Palawan",
+      "price_range": null,
+      "why_visit": "Former Spanish colonial capital of Palawan with a 17th-century fort and access to the stunning Malampaya Sound and nearby island resorts of the Honda Bay area.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Taytay%2C_Boat%2C_Palawan%2C_Philippines.jpg/960px-Taytay%2C_Boat%2C_Palawan%2C_Philippines.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Taytay%2C_Palawan%2C_Philippines.jpg/960px-Taytay%2C_Palawan%2C_Philippines.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Taytay_Fort%2C_Fort_of_Santa_Isabel%2C_Gate%2C_Palawan%2C_Philippines.jpg/960px-Taytay_Fort%2C_Fort_of_Santa_Isabel%2C_Gate%2C_Palawan%2C_Philippines.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Taytay%2C_Boat%2C_Palawan%2C_Philippines.jpg/960px-Taytay%2C_Boat%2C_Palawan%2C_Philippines.jpg"
+    },
+    {
+      "name": "Vigan",
+      "category": "historical",
+      "description": "UNESCO World Heritage city with the best-preserved Spanish colonial town in Asia. Cobblestone Crisologo Street is lined with 16th-century mansions and horse-drawn kalesas still carry passengers today.",
+      "location": "Ilocos Sur",
+      "price_range": null,
+      "why_visit": "UNESCO World Heritage city with the best-preserved Spanish colonial town in Asia. Cobblestone Crisologo Street is lined with 16th-century mansions and horse-drawn kalesas still carry passengers today.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Sta._Catalina%2C_Ilocos_Sur_church_-_Flickr.jpg/960px-Sta._Catalina%2C_Ilocos_Sur_church_-_Flickr.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Vigan_Ilocos_Sur_Philippines.jpg/960px-Vigan_Ilocos_Sur_Philippines.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Vigan_Ilocos_Sur_Philippines_4.jpg/960px-Vigan_Ilocos_Sur_Philippines_4.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Sta._Catalina%2C_Ilocos_Sur_church_-_Flickr.jpg/960px-Sta._Catalina%2C_Ilocos_Sur_church_-_Flickr.jpg"
+    },
+    {
+      "name": "Amanpulo Resort",
+      "category": "hotel",
+      "description": "The most exclusive private island resort in the Philippines, located on Pamalican Island in the Cuyo Archipelago. Accessible only by private plane, with 42 casitas on a pristine island surrounded by pristine coral reefs.",
+      "location": "Pamalican Island, Palawan",
+      "price_range": "from $1,200",
+      "why_visit": "The most exclusive private island resort in the Philippines, located on Pamalican Island in the Cuyo Archipelago. Accessible only by private plane, with 42 casitas on a pristine island surrounded by pristine coral reefs.",
+      "source_books": [
+        "1000-places-to-see"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/PamalicanNorthShore.jpg/960px-PamalicanNorthShore.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/PamalicanNorthShore.jpg/960px-PamalicanNorthShore.jpg",
+      "booking_url": "https://www.aman.com/resorts/amanpulo",
+      "website": "https://www.aman.com/resorts/amanpulo"
+    },
+    {
+      "name": "Batanes Islands",
+      "category": "island",
+      "description": "Northernmost islands of the Philippines, home to the Ivatan people and their distinctive stone houses. Dramatic landscapes with rolling hills, rugged coastlines, and a culture unlike anywhere else in the archipelago.",
+      "location": "Batanes Province",
+      "price_range": null,
+      "why_visit": "Northernmost islands of the Philippines, home to the Ivatan people and their distinctive stone houses. Dramatic landscapes with rolling hills, rugged coastlines, and a culture unlike anywhere else in the archipelago.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Batanes_Island.jpg/960px-Batanes_Island.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Mount_Iraya.jpg/960px-Mount_Iraya.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Batanes_Island.jpg/960px-Batanes_Island.jpg"
+    },
+    {
+      "name": "Boracay",
+      "category": "island",
+      "description": "World-famous island with White Beach, consistently ranked among Asia's finest — four kilometers of powder-white sand and crystal-clear turquoise water. Also features the quieter Yapak Beach for snorkeling.",
+      "location": "Malay, Aklan",
+      "price_range": null,
+      "why_visit": "World-famous island with White Beach, consistently ranked among Asia's finest — four kilometers of powder-white sand and crystal-clear turquoise water. Also features the quieter Yapak Beach for snorkeling.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Balabag%2C_Malay%2C_Aklan%2C_Philippines_-_panoramio_%288%29.jpg/960px-Balabag%2C_Malay%2C_Aklan%2C_Philippines_-_panoramio_%288%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Manoc_-_Manoc%2C_Malay%2C_Aklan%2C_Philippines_-_panoramio_%2810%29.jpg/960px-Manoc_-_Manoc%2C_Malay%2C_Aklan%2C_Philippines_-_panoramio_%2810%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Manoc_-_Manoc%2C_Malay%2C_Aklan%2C_Philippines_-_panoramio_%286%29.jpg/960px-Manoc_-_Manoc%2C_Malay%2C_Aklan%2C_Philippines_-_panoramio_%286%29.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Balabag%2C_Malay%2C_Aklan%2C_Philippines_-_panoramio_%288%29.jpg/960px-Balabag%2C_Malay%2C_Aklan%2C_Philippines_-_panoramio_%288%29.jpg"
+    },
+    {
+      "name": "Camiguin Island",
+      "category": "island",
+      "description": "Tiny volcanic island off the northern coast of Mindanao with more volcanoes per square kilometer than any island on earth. Famous for its white sand beaches, hot and cold springs, waterfalls, and fresh lanzones fruit.",
+      "location": "Camiguin Province",
+      "price_range": null,
+      "why_visit": "Tiny volcanic island off the northern coast of Mindanao with more volcanoes per square kilometer than any island on earth. Famous for its white sand beaches, hot and cold springs, waterfalls, and fresh lanzones fruit.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/a/a3/Camiguin_Island_street_view.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/a/aa/Camiguin_Sports_Complex.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Camiguin_across_Bohol_Sea.jpg/960px-Camiguin_across_Bohol_Sea.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Camiguin_Island_street_view.jpg"
+    },
+    {
+      "name": "Lagen Island",
+      "category": "island",
+      "description": "Forested karst island in Bacuit Bay home to the Lagen Island Resort, with pristine rainforest, dramatic limestone cliffs, and excellent dive sites in the surrounding waters.",
+      "location": "El Nido, Palawan",
+      "price_range": null,
+      "why_visit": "Forested karst island in Bacuit Bay home to the Lagen Island Resort, with pristine rainforest, dramatic limestone cliffs, and excellent dive sites in the surrounding waters.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Corong_Corong%2C_El_Nido%2C_Palawan_Island%2C_Philippines.jpg/960px-Corong_Corong%2C_El_Nido%2C_Palawan_Island%2C_Philippines.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/El_Nido%2C_Filipino_sunset%2C_Palawan%2C_Philippines.jpg/960px-El_Nido%2C_Filipino_sunset%2C_Palawan%2C_Philippines.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/El_Nido%2C_Twilight%2C_Palawan%2C_Philippines.jpg/960px-El_Nido%2C_Twilight%2C_Palawan%2C_Philippines.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Corong_Corong%2C_El_Nido%2C_Palawan_Island%2C_Philippines.jpg/960px-Corong_Corong%2C_El_Nido%2C_Palawan_Island%2C_Philippines.jpg"
+    },
+    {
+      "name": "Mactan Island",
+      "category": "island",
+      "description": "Island connected to Cebu City by bridge, site of the Battle of Mactan where local chieftain Lapu-Lapu killed Magellan in 1521. Home to Cebu's international airport and major beach resorts.",
+      "location": "Lapu-Lapu City, Cebu",
+      "price_range": null,
+      "why_visit": "Island connected to Cebu City by bridge, site of the Battle of Mactan where local chieftain Lapu-Lapu killed Magellan in 1521. Home to Cebu's international airport and major beach resorts.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Mactan-from-above.jpg/960px-Mactan-from-above.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Mactan_Island_east_coast_%28Lapu-Lapu_City%2C_Cebu%3B_09-04-2022%29.jpg/960px-Mactan_Island_east_coast_%28Lapu-Lapu_City%2C_Cebu%3B_09-04-2022%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Mactan_Shrine_Magellan_marker_north_side_%28Punta_Enga%C3%B1o_Road%2C_Lapu-Lapu_City%2C_Cebu%3B_01-19-2024%29.jpg/960px-Mactan_Shrine_Magellan_marker_north_side_%28Punta_Enga%C3%B1o_Road%2C_Lapu-Lapu_City%2C_Cebu%3B_01-19-2024%29.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Mactan-from-above.jpg/960px-Mactan-from-above.jpg"
+    },
+    {
+      "name": "Miniloc Island",
+      "category": "island",
+      "description": "Beautiful island in Bacuit Bay with the Miniloc Island Resort, hidden saltwater lagoons accessible through low cave entrances, and exceptional snorkeling and diving.",
+      "location": "El Nido, Palawan",
+      "price_range": null,
+      "why_visit": "Beautiful island in Bacuit Bay with the Miniloc Island Resort, hidden saltwater lagoons accessible through low cave entrances, and exceptional snorkeling and diving.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Corong_Corong%2C_El_Nido%2C_Palawan_Island%2C_Philippines.jpg/960px-Corong_Corong%2C_El_Nido%2C_Palawan_Island%2C_Philippines.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/El_Nido%2C_Filipino_sunset%2C_Palawan%2C_Philippines.jpg/960px-El_Nido%2C_Filipino_sunset%2C_Palawan%2C_Philippines.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/El_Nido%2C_Twilight%2C_Palawan%2C_Philippines.jpg/960px-El_Nido%2C_Twilight%2C_Palawan%2C_Philippines.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Corong_Corong%2C_El_Nido%2C_Palawan_Island%2C_Philippines.jpg/960px-Corong_Corong%2C_El_Nido%2C_Palawan_Island%2C_Philippines.jpg"
+    },
+    {
+      "name": "Panglao Island",
+      "category": "island",
+      "description": "Island off the southwest coast of Bohol connected by bridges, home to Alona Beach — one of the Philippines' most popular backpacker and dive destinations — and excellent macro dive sites.",
+      "location": "Bohol",
+      "price_range": null,
+      "why_visit": "Island off the southwest coast of Bohol connected by bridges, home to Alona Beach — one of the Philippines' most popular backpacker and dive destinations — and excellent macro dive sites.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Bohol_beach_club.jpg/960px-Bohol_beach_club.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Nypa_fruticans_with_fruits_%28Bohol%2C_Philippines%29.jpg/960px-Nypa_fruticans_with_fruits_%28Bohol%2C_Philippines%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Tagbilaran%2C_Sunset_in_Cebu_Strait%2C_Bohol_Island%2C_Philippines.jpg/960px-Tagbilaran%2C_Sunset_in_Cebu_Strait%2C_Bohol_Island%2C_Philippines.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Bohol_beach_club.jpg/960px-Bohol_beach_club.jpg"
+    },
+    {
+      "name": "Sabtang Island",
+      "category": "island",
+      "description": "Small island accessible by falowa boat from Batan, known for the well-preserved Ivatan village of Nakanmuan and its traditional stone architecture.",
+      "location": "Batanes Province",
+      "price_range": null,
+      "why_visit": "Small island accessible by falowa boat from Batan, known for the well-preserved Ivatan village of Nakanmuan and its traditional stone architecture.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Chavayan%2C_Sabtang_Island_in_Batanes%2C_Philippines.jpg/960px-Chavayan%2C_Sabtang_Island_in_Batanes%2C_Philippines.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Chawa_Viiew_Deck%2C_Batanes.jpg/960px-Chawa_Viiew_Deck%2C_Batanes.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Morong_Beach%2C_Sabtan_Island%2C_Batanes.jpg/960px-Morong_Beach%2C_Sabtan_Island%2C_Batanes.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Chavayan%2C_Sabtang_Island_in_Batanes%2C_Philippines.jpg/960px-Chavayan%2C_Sabtang_Island_in_Batanes%2C_Philippines.jpg"
+    },
+    {
+      "name": "Siargao Island",
+      "category": "island",
+      "description": "The Philippines' premier surf destination, home to Cloud 9 — one of the most famous surf breaks in Asia. Also offers stunning island-hopping, mangrove lagoons, and an increasingly hip beach town scene in General Luna.",
+      "location": "Surigao del Norte",
+      "price_range": null,
+      "why_visit": "The Philippines' premier surf destination, home to Cloud 9 — one of the most famous surf breaks in Asia. Also offers stunning island-hopping, mangrove lagoons, and an increasingly hip beach town scene in General Luna.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Dapa_motorcycle.jpg/960px-Dapa_motorcycle.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/NHCP_Historical_Marker_of_Nuestra_Sra._del_Carmen_Parish_Church%2C_Del_Carmen%2C_Siargao_Island%2C_Surigao_del_Norte%2C_Philippines.jpg/960px-NHCP_Historical_Marker_of_Nuestra_Sra._del_Carmen_Parish_Church%2C_Del_Carmen%2C_Siargao_Island%2C_Surigao_del_Norte%2C_Philippines.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Nuestra_Sra._del_Carmen_Parish_Church%2C_Del_Carmen%2C_Siargao_Island%2C_Surigao_del_Norte%2C_Philippines.jpg/960px-Nuestra_Sra._del_Carmen_Parish_Church%2C_Del_Carmen%2C_Siargao_Island%2C_Surigao_del_Norte%2C_Philippines.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Dapa_motorcycle.jpg/960px-Dapa_motorcycle.jpg"
+    },
+    {
+      "name": "Bohol Mainland Land",
+      "category": "land",
+      "description": "Mainland Bohol (Loboc, Anda, Jagna) at $9-36/sqm — far cheaper than Panglao beachfront ($89-318/sqm). Anda beachfront (east coast, less developed) at $27-71/sqm. Chocolate Hills tourism growing fast. Panglao International Airport opened 2018 with direct international flights.",
+      "location": "Bohol (Loboc, Anda, Jagna — mainland, not Panglao)",
+      "price_range": "$9-71/sqm mainland, $89-318/sqm Panglao",
+      "why_visit": "New international airport is a 3-5 year growth play. Interior Bohol 20-30% cheaper to build. Chocolate Hills iconic tourism draw. Bohol Bee Farm proved restaurants can be destinations. Strong year-round tourist flow.",
+      "scooter_distance": "Various — 30-90 min from Panglao International Airport",
+      "contact": "Bohol property agents — Lamudi, local agents in Tagbilaran",
+      "verification_notes": "Land category — Bohol Bee Farm verified at $40-120/night with 28 rooms since 2004. Panglao International Airport confirmed operational since 2018. Chocolate Hills tourism active.",
+      "verified_date": "2026-03-26",
+      "scores": {
+        "difficulty": 4,
+        "roi_potential": 7,
+        "gentrification": 7,
+        "restaurant_viability": 8,
+        "tourism_activities": 9,
+        "english": 9
+      },
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Bohol_Chocolate_Hills.jpg/960px-Bohol_Chocolate_Hills.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Chocolate_Hills_%28mendhak%29_001.jpg/960px-Chocolate_Hills_%28mendhak%29_001.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Bohol_Chocolate_Hills.jpg/960px-Bohol_Chocolate_Hills.jpg"
+    },
+    {
+      "name": "Cebu Rural Coastal Land",
+      "category": "land",
+      "description": "Coastal plots in rural Cebu. Better infrastructure than more remote islands. Growing tourism sector with established air connections.",
+      "location": "Cebu",
+      "price_range": "$30-100/sqm",
+      "why_visit": "Best infrastructure of Philippines options. International airport access. Growing coastal tourism.",
+      "scooter_distance": "Various Cebu coastal areas",
+      "contact": "Cebu property agents",
+      "verification_notes": "Land category — Cebu has best infrastructure in Visayas. Mactan-Cebu International Airport (CEB) is a major hub. Moalboal and south Cebu coast are primary tourism corridors.",
+      "verified_date": "2026-03-26",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Empty_land_in_Cebu_City_%282025-03-09%29.jpg/960px-Empty_land_in_Cebu_City_%282025-03-09%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Empty_vacant_land_in_Cebu_City_%282024-07-19%29.jpg/960px-Empty_vacant_land_in_Cebu_City_%282024-07-19%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Interior_of_Landers_Superstore_in_Cebu_City_%2804%29_%282025-03-23%29.jpg/960px-Interior_of_Landers_Superstore_in_Cebu_City_%2804%29_%282025-03-23%29.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Empty_land_in_Cebu_City_%282025-03-09%29.jpg/960px-Empty_land_in_Cebu_City_%282025-03-09%29.jpg"
+    },
+    {
+      "name": "Coron/Busuanga Outer Land",
+      "category": "land",
+      "description": "Beachfront small lots in Decabobo area at $23-45/sqm for 4,000-6,000 sqm parcels. Interior lots $9-27/sqm. Large beachfront parcels in San Jose available. Foreign lease up to 50 years renewable, or 60/40 Filipino-majority corporation structure.",
+      "location": "Busuanga Island (outer coast, Decabobo, San Jose)",
+      "price_range": "$23-45/sqm beachfront, $9-27/sqm interior",
+      "why_visit": "World-class lagoon access (Kayangan Lake, Twin Lagoons) as permanent tourist draw. Airport exists (USU) with direct Manila flights. Construction costs lower than El Nido. Rapidly growing but outer Busuanga still raw.",
+      "scooter_distance": "30-60 min from Busuanga Airport (USU)",
+      "contact": "Coron property agents — FazWaz, Lamudi, local agents in Coron town",
+      "verification_notes": "Land category — Two Seasons Coron verified at $200-400/night ADR, confirming market. Busuanga Airport (USU) operational with Manila flights. Check FazWaz.com.ph for current listings.",
+      "verified_date": "2026-03-26",
+      "scores": {
+        "difficulty": 5,
+        "roi_potential": 8,
+        "gentrification": 5,
+        "restaurant_viability": 7,
+        "tourism_activities": 9,
+        "english": 8
+      },
+      "images": [],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Black_Island%2C_Busuanga.jpg"
+    },
+    {
+      "name": "Dumaguete/Dauin Land",
+      "category": "land",
+      "description": "Lowest-risk land buy in the Philippines. Dauin beachfront $89-179/sqm, inland $9-27/sqm. Dumaguete outskirts $32-89/sqm. Zamboanguita/Siaton further south still raw at $9-36/sqm. Airport (DGT), university workforce (Silliman), large expat community.",
+      "location": "Dauin / Dumaguete / Zamboanguita (Negros Oriental)",
+      "price_range": "$9-179/sqm depending on proximity to coast",
+      "why_visit": "Easiest build environment in the entire Philippines. International airport, paved roads, English-fluent university town workforce, established expat community. Dive tourism guarantees occupancy. Atmosphere Resorts proves $200-400/night ADR.",
+      "scooter_distance": "30 min from Dumaguete-Sibulan Airport (DGT)",
+      "contact": "Dumaguete property agents — Lamudi, local expat Facebook groups, FazWaz",
+      "verification_notes": "Land category — Atmosphere Resorts verified at $150-350/night with 36 rooms. Kawayan Collective also based in Dauin. Dumaguete-Sibulan Airport (DGT) operational. Strong expat and dive community confirmed.",
+      "verified_date": "2026-03-26",
+      "scores": {
+        "difficulty": 3,
+        "roi_potential": 7,
+        "gentrification": 6,
+        "restaurant_viability": 8,
+        "tourism_activities": 9,
+        "english": 9
+      },
+      "images": [],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Dumaguete_May_2020_1.jpg"
+    },
+    {
+      "name": "La Union Surf Town Land",
+      "category": "land",
+      "description": "San Juan beachfront $125-268/sqm and rising fast. Urbiztondo prime $268-357/sqm. Inland San Juan $54-125/sqm. Bauang/Bacnotan (north) still $36-89/sqm. Digital nomad growth driving prices up — similar trajectory to Canggu 2018.",
+      "location": "San Juan / Bauang / Bacnotan, La Union",
+      "price_range": "$36-357/sqm depending on zone",
+      "why_visit": "Surf capital of the Philippines with established digital nomad community. Year-round surf, excellent cafe/restaurant scene. Land prices already high on beachfront but inland and north coast still accessible. Lifestyle brand positioning is obvious.",
+      "scooter_distance": "5-6 hours from Manila by car",
+      "contact": "La Union property agents — Lamudi, local surf community Facebook groups",
+      "verification_notes": "Land category — Flotsam & Jetsam verified operating at $40-80/night in San Juan. Active surf/nomad community confirmed. Rising land prices in line with digital nomad growth.",
+      "verified_date": "2026-03-26",
+      "scores": {
+        "difficulty": 3,
+        "roi_potential": 6,
+        "gentrification": 7,
+        "restaurant_viability": 9,
+        "tourism_activities": 7,
+        "english": 9
+      },
+      "images": [],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Surfing_Capital_of_the_Northern_Philippines.jpg"
+    },
+    {
+      "name": "Outer Siargao Land",
+      "category": "land",
+      "description": "Land in Pilar and Del Carmen — quieter parts of Siargao away from the surf tourism hub. Mangrove coastline and rural island life.",
+      "location": "Siargao (Pilar, Del Carmen)",
+      "price_range": "$35-140/sqm",
+      "why_visit": "Early-stage opportunity on a trending island. Lower prices than General Luna but building access.",
+      "scooter_distance": "30-50 km from airport",
+      "contact": "Local Siargao agents",
+      "verification_notes": "Land category — prices are estimates based on 2024-2025 market data. Siargao land prices have been rising due to tourism boom. Foreign ownership restrictions apply (60/40 corp or long-term lease).",
+      "verified_date": "2026-03-26",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/The_Del_Carmen_Mangrove_Reserve%2C_a_recently_designated_Ramsar_Site_%28Copernicus_2024-11-28%29.png/960px-The_Del_Carmen_Mangrove_Reserve%2C_a_recently_designated_Ramsar_Site_%28Copernicus_2024-11-28%29.png"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Black_Island%2C_Busuanga.jpg"
+    },
+    {
+      "name": "Remote Palawan Land",
+      "category": "land",
+      "description": "Coastal and island plots in remote Palawan locations. Stunning natural beauty but challenging logistics and infrastructure.",
+      "location": "Palawan",
+      "price_range": "$50-200/sqm",
+      "why_visit": "World-class natural beauty. Higher risk due to remoteness but incredible upside.",
+      "scooter_distance": "Various, often boat access",
+      "contact": "Palawan property agents",
+      "verification_notes": "Land category — general market estimate. Palawan land increasingly restricted in some areas due to environmental protection. Check NIPAS and CLUP designations before purchasing.",
+      "verified_date": "2026-03-26",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/USAID_Measuring_Impact_Conservation_Enterprise_Retrospective_%28Philippines%3B_Nagkakaisang_Tribu_ng_Palawan%29_%2825422045687%29.jpg/960px-USAID_Measuring_Impact_Conservation_Enterprise_Retrospective_%28Philippines%3B_Nagkakaisang_Tribu_ng_Palawan%29_%2825422045687%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/USAID_Measuring_Impact_Conservation_Enterprise_Retrospective_%28Philippines%3B_Nagkakaisang_Tribu_ng_Palawan%29_%2839581651894%29.jpg/960px-USAID_Measuring_Impact_Conservation_Enterprise_Retrospective_%28Philippines%3B_Nagkakaisang_Tribu_ng_Palawan%29_%2839581651894%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/USAID_Measuring_Impact_Conservation_Enterprise_Retrospective_%28Philippines%3B_Nagkakaisang_Tribu_ng_Palawan%29_%2840248017142%29.jpg/960px-USAID_Measuring_Impact_Conservation_Enterprise_Retrospective_%28Philippines%3B_Nagkakaisang_Tribu_ng_Palawan%29_%2840248017142%29.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Dumaguete_May_2020_1.jpg"
+    },
+    {
+      "name": "Siquijor Land",
+      "category": "land",
+      "description": "Cheapest land in the Philippines. Median $11/sqm. Beachfront $27-54/sqm. Interior/agricultural as low as $5-11/sqm. Tiny island (344 sqkm), very low development, strong eco-tourism positioning. Mystic healing culture, wellness traveler niche.",
+      "location": "Siquijor (Lazi, Maria, San Juan)",
+      "price_range": "$5-54/sqm (median $11/sqm)",
+      "why_visit": "Best value land play in the Philippines. If you build something Instagram-worthy, the ADR gap between current $40-80 resorts and potential $300+ is the widest anywhere. Construction costs also cheapest ($6,000-10,000/unit).",
+      "scooter_distance": "Ferry from Dumaguete (1-1.5 hrs)",
+      "contact": "Siquijor property agents — Lamudi.com.ph, local Facebook groups",
+      "verification_notes": "Land category — Siquijor remains one of cheapest land markets in PH. Mandala Tribe Treehouses verified operating at $40-80/night confirms current ADR range. Ferry access from Dumaguete is reliable. Check Lamudi.com.ph for current listings.",
+      "verified_date": "2026-03-26",
+      "scores": {
+        "difficulty": 5,
+        "roi_potential": 8,
+        "gentrification": 3,
+        "restaurant_viability": 5,
+        "tourism_activities": 7,
+        "english": 7
+      },
+      "images": [],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Surfing_Capital_of_the_Northern_Philippines.jpg"
+    },
+    {
+      "name": "Carbon Market",
+      "category": "market",
+      "description": "Largest public market in Cebu and one of the oldest in the country, a bustling hub for fresh produce, fish, meat, local delicacies, and everyday goods.",
+      "location": "Cebu City",
+      "price_range": null,
+      "why_visit": "Largest public market in Cebu and one of the oldest in the country, a bustling hub for fresh produce, fish, meat, local delicacies, and everyday goods.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/CCLEX_Bridge%2C_CSCR-Carbon_drone_view_%28Cebu_City%3B_01-21-2025%29.jpg/960px-CCLEX_Bridge%2C_CSCR-Carbon_drone_view_%28Cebu_City%3B_01-21-2025%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Carbon_Market%2C_Cebu_City_-_panoramio.jpg/960px-Carbon_Market%2C_Cebu_City_-_panoramio.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Carbon_Market_Cebu_City.jpg/960px-Carbon_Market_Cebu_City.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/CCLEX_Bridge%2C_CSCR-Carbon_drone_view_%28Cebu_City%3B_01-21-2025%29.jpg/960px-CCLEX_Bridge%2C_CSCR-Carbon_drone_view_%28Cebu_City%3B_01-21-2025%29.jpg"
+    },
+    {
+      "name": "Bulusan Volcano National Park",
+      "category": "national-park",
+      "description": "National park surrounding the active Bulusan Volcano in the southern Bicol Peninsula, with crater lakes, hot springs, waterfalls, and rainforest trails.",
+      "location": "Bulusan, Sorsogon",
+      "price_range": null,
+      "why_visit": "National park surrounding the active Bulusan Volcano in the southern Bicol Peninsula, with crater lakes, hot springs, waterfalls, and rainforest trails.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Bulusan_LK.jpg/960px-Bulusan_LK.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Bulusan_Park_%3D_Allan_Jay_Quesada.jpg/960px-Bulusan_Park_%3D_Allan_Jay_Quesada.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Bulusan_lake.jpg/960px-Bulusan_lake.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Bulusan_LK.jpg/960px-Bulusan_LK.jpg"
+    },
+    {
+      "name": "Calauit Island Wildlife Sanctuary",
+      "category": "national-park",
+      "description": "African wildlife preserve transplanted to a Philippine island in the 1970s, where giraffes, zebras, and Calamian deer roam together in natural habitat — a surreal juxtaposition unique in Asia.",
+      "location": "Calauit, Busuanga, Palawan",
+      "price_range": null,
+      "why_visit": "African wildlife preserve transplanted to a Philippine island in the 1970s, where giraffes, zebras, and Calamian deer roam together in natural habitat — a surreal juxtaposition unique in Asia.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Calauit_safari.jpg/960px-Calauit_safari.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Siquijor_Island_Philippines.jpg"
+    },
+    {
+      "name": "Hundred Islands National Park",
+      "category": "national-park",
+      "description": "Archipelago of 124 islands and islets in Lingayen Gulf, perfect for island hopping, snorkeling, kayaking, and camping on deserted beaches.",
+      "location": "Alaminos, Pangasinan",
+      "price_range": null,
+      "why_visit": "Archipelago of 124 islands and islets in Lingayen Gulf, perfect for island hopping, snorkeling, kayaking, and camping on deserted beaches.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Black_naped_Terns_catching_fish_in_Alaminos_Pangasinan%2C_Philippines.jpg/960px-Black_naped_Terns_catching_fish_in_Alaminos_Pangasinan%2C_Philippines.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Hundred_Bats_at_Hundred_Island_Alaminos_Pangasinan.jpg/960px-Hundred_Bats_at_Hundred_Island_Alaminos_Pangasinan.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Hundred_Islands_National_Park_Alaminos_Pangasinan.jpg/960px-Hundred_Islands_National_Park_Alaminos_Pangasinan.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Black_naped_Terns_catching_fish_in_Alaminos_Pangasinan%2C_Philippines.jpg/960px-Black_naped_Terns_catching_fish_in_Alaminos_Pangasinan%2C_Philippines.jpg"
+    },
+    {
+      "name": "Mount Apo National Park",
+      "category": "national-park",
+      "description": "National park surrounding Mount Apo, the Philippines' highest peak at 2,954 meters. Habitat of the critically endangered Philippine Eagle and home to diverse ecosystems from forest to alpine grassland.",
+      "location": "Davao/Cotabato",
+      "price_range": null,
+      "why_visit": "National park surrounding Mount Apo, the Philippines' highest peak at 2,954 meters. Habitat of the critically endangered Philippine Eagle and home to diverse ecosystems from forest to alpine grassland.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Mount_Apo.JPG"
+    },
+    {
+      "name": "Mount Kanlaon National Park",
+      "category": "national-park",
+      "description": "National park surrounding the active Kanlaon Volcano, the highest peak in the Visayas. Features old-growth forest, endemic wildlife, and challenging trekking routes to the crater.",
+      "location": "Negros Occidental/Oriental",
+      "price_range": null,
+      "why_visit": "National park surrounding the active Kanlaon Volcano, the highest peak in the Visayas. Features old-growth forest, endemic wildlife, and challenging trekking routes to the crater.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/1/1a/Eruption_of_Kanlaon_Volcano%2C_February_2026.png",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Kanlaon_Volcano_Negros_Occidental%2C_Philippines.jpg/960px-Kanlaon_Volcano_Negros_Occidental%2C_Philippines.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Mambukal_resort_Kanla-on_Volcano%2C_Murcia%2C_Negros_Occ._Philippines.jpg/960px-Mambukal_resort_Kanla-on_Volcano%2C_Murcia%2C_Negros_Occ._Philippines.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Eruption_of_Kanlaon_Volcano%2C_February_2026.png"
+    },
+    {
+      "name": "Mount Makiling",
+      "category": "national-park",
+      "description": "Dormant volcano covered with one of the most biologically diverse rainforests in the Philippines. Named after the mythical guardian spirit Mariang Makiling and managed as a nature reserve.",
+      "location": "Los Banos/Santa Cruz, Laguna",
+      "price_range": null,
+      "why_visit": "Dormant volcano covered with one of the most biologically diverse rainforests in the Philippines. Named after the mythical guardian spirit Mariang Makiling and managed as a nature reserve.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Bay-Calauan%2CLagunajf4318_03.JPG/960px-Bay-Calauan%2CLagunajf4318_03.JPG"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Bay-Calauan%2CLagunajf4318_03.JPG/960px-Bay-Calauan%2CLagunajf4318_03.JPG"
+    },
+    {
+      "name": "Puerto Princesa Underground River",
+      "category": "national-park",
+      "description": "UNESCO World Heritage Site and one of the New Seven Wonders of Nature — an 8.2 km navigable underground river inside St. Paul's Mountain, featuring huge chambers and dramatic formations.",
+      "location": "Sabang, Puerto Princesa",
+      "price_range": null,
+      "why_visit": "UNESCO World Heritage Site and one of the New Seven Wonders of Nature — an 8.2 km navigable underground river inside St. Paul's Mountain, featuring huge chambers and dramatic formations.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Puerto_Princesa%2C_Palawan%2C_Philippines_-_panoramio.jpg/960px-Puerto_Princesa%2C_Palawan%2C_Philippines_-_panoramio.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/River%2C_the_beach_of_Sabang%2C_Palawan%2C_Philippines.jpg/960px-River%2C_the_beach_of_Sabang%2C_Palawan%2C_Philippines.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/The_beach_of_Sabang%2C_west_coast_of_Palawan%2C_Philippines.jpg/960px-The_beach_of_Sabang%2C_west_coast_of_Palawan%2C_Philippines.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Mount_Apo.JPG"
+    },
+    {
+      "name": "Halsema Road",
+      "category": "scenic-route",
+      "description": "The highest road in the Philippines, winding through the Cordillera mountains at elevations up to 7,400 feet, with spectacular views of terraced mountains and vegetable farms.",
+      "location": "Benguet to Mountain Province",
+      "price_range": null,
+      "why_visit": "The highest road in the Philippines, winding through the Cordillera mountains at elevations up to 7,400 feet, with spectacular views of terraced mountains and vegetable farms.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Halsema_Highway%2C_Buguias_Poblacion_%28Buguias%2C_Benguet%3B_12-03-2022%29.jpg/960px-Halsema_Highway%2C_Buguias_Poblacion_%28Buguias%2C_Benguet%3B_12-03-2022%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Halsema_Highway%2C_La_Trinidad_Pico_%28La_Trinidad%2C_Benguet%3B_12-03-2022%29.jpg/960px-Halsema_Highway%2C_La_Trinidad_Pico_%28La_Trinidad%2C_Benguet%3B_12-03-2022%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Halsema_Highway%2C_Sayangan%2C_Atok%2C_Benguet.jpg/960px-Halsema_Highway%2C_Sayangan%2C_Atok%2C_Benguet.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Halsema_Highway%2C_Buguias_Poblacion_%28Buguias%2C_Benguet%3B_12-03-2022%29.jpg/960px-Halsema_Highway%2C_Buguias_Poblacion_%28Buguias%2C_Benguet%3B_12-03-2022%29.jpg"
+    },
+    {
+      "name": "Cloud 9 Surf Break",
+      "category": "surf-spot",
+      "description": "World-famous hollow right-hand reef break and host of the Siargao Cloud 9 Surfing Cup. Best from August to November, the wave breaks over a shallow reef and produces powerful, hollow barrels.",
+      "location": "General Luna, Siargao",
+      "price_range": null,
+      "why_visit": "World-famous hollow right-hand reef break and host of the Siargao Cloud 9 Surfing Cup. Best from August to November, the wave breaks over a shallow reef and produces powerful, hollow barrels.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Siargao_Cloud_9.jpg"
+    },
+    {
+      "name": "San Juan Surf Beach",
+      "category": "surf-spot",
+      "description": "The most popular surf beach in northern Luzon, with consistent year-round waves suitable for beginner to intermediate surfers and a lively beach town scene.",
+      "location": "San Juan, La Union",
+      "price_range": null,
+      "why_visit": "The most popular surf beach in northern Luzon, with consistent year-round waves suitable for beginner to intermediate surfers and a lively beach town scene.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/5/55/2019_SEA_Games_Surfing_competitors.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/c/c5/SEA_Games_2019_police_at_surfing_venue.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/San_Narciso%2CZambalesjf0609_09.JPG/960px-San_Narciso%2CZambalesjf0609_09.JPG"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/2019_SEA_Games_Surfing_competitors.jpg"
+    },
+    {
+      "name": "Basilica Minore del Santo Nino",
+      "category": "temple",
+      "description": "Oldest Roman Catholic church in the Philippines, housing the country's most revered religious image — the Santo Nino (Holy Child) brought by Magellan in 1521. The centerpiece of the Sinulog Festival.",
+      "location": "Cebu City",
+      "price_range": null,
+      "why_visit": "Oldest Roman Catholic church in the Philippines, housing the country's most revered religious image — the Santo Nino (Holy Child) brought by Magellan in 1521. The centerpiece of the Sinulog Festival.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Basilica_Minore_del_Santo_Ni%C3%B1o_de_Cebu_%28Osme%C3%B1a_Boulevard%2C_Cebu_City%3B_01-10-2024%29.jpg/960px-Basilica_Minore_del_Santo_Ni%C3%B1o_de_Cebu_%28Osme%C3%B1a_Boulevard%2C_Cebu_City%3B_01-10-2024%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Basilica_Minore_del_Santo_Ni%C3%B1o_de_Cebu_%28Osme%C3%B1a_Boulevard%2C_Cebu_City%3B_09-05-2022%29.jpg/960px-Basilica_Minore_del_Santo_Ni%C3%B1o_de_Cebu_%28Osme%C3%B1a_Boulevard%2C_Cebu_City%3B_09-05-2022%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Basilica_Minore_del_Santo_Ni%C3%B1o_de_Cebu_facade_%28Osme%C3%B1a_Boulevard%2C_Cebu_City%3B_01-14-2023%29.jpg/960px-Basilica_Minore_del_Santo_Ni%C3%B1o_de_Cebu_facade_%28Osme%C3%B1a_Boulevard%2C_Cebu_City%3B_01-14-2023%29.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Basilica_Minore_del_Santo_Ni%C3%B1o_de_Cebu_%28Osme%C3%B1a_Boulevard%2C_Cebu_City%3B_01-10-2024%29.jpg/960px-Basilica_Minore_del_Santo_Ni%C3%B1o_de_Cebu_%28Osme%C3%B1a_Boulevard%2C_Cebu_City%3B_01-10-2024%29.jpg"
+    },
+    {
+      "name": "Quiapo Church",
+      "category": "temple",
+      "description": "Baroque Catholic church housing the Black Nazarene, a dark-skinned image of Jesus that draws millions of devotees for its annual January procession, one of the largest religious gatherings in Asia.",
+      "location": "Quiapo, Manila",
+      "price_range": null,
+      "why_visit": "Baroque Catholic church housing the Black Nazarene, a dark-skinned image of Jesus that draws millions of devotees for its annual January procession, one of the largest religious gatherings in Asia.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Feast_of_the_Black_Nazarene%2C_Quiapo%2C_Manila_%282020%29.jpg/960px-Feast_of_the_Black_Nazarene%2C_Quiapo%2C_Manila_%282020%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/LIFE_Theater%2C_Quezon_Blvd%2C_Manila%2C_Philippines%2C_%281949%29.jpg/960px-LIFE_Theater%2C_Quezon_Blvd%2C_Manila%2C_Philippines%2C_%281949%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Nazareno_Traslacion_2020_-_Quiapo_Church%2C_post_%28Quiapo%2C_Manila%3B_01-09-2020%29.JPG/960px-Nazareno_Traslacion_2020_-_Quiapo_Church%2C_post_%28Quiapo%2C_Manila%3B_01-09-2020%29.JPG"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Siargao_Cloud_9.jpg"
+    },
+    {
+      "name": "Batanes Stone Houses & Landscapes",
+      "category": "attraction",
+      "description": "Ivatan stone houses are UNESCO-worthy architecture. Rolling green hills, lighthouses, dramatic sea cliffs. Closer to Taiwan than Manila. Feels like Ireland meets the Philippines. Very small tourism cap — extreme exclusivity. Weather window March-June only.",
+      "location": "Basco and Sabtang Island, Batanes",
+      "price_range": "$10-30 for guided tours, $50-80 Sabtang day trip",
+      "why_visit": "Content that looks like nowhere else in Southeast Asia. Stone house heritage, rolling hills, lighthouse trails, cliff views. Cycling the island is a top experience. Dramatic, unique, Instagram gold.",
+      "scooter_distance": "Basco is small — scooter/bicycle covers main island. Sabtang by boat.",
+      "contact": "Batanes tourism office, local guides in Basco",
+      "verification_notes": "Tourist attraction — operational. Weather window March-June confirmed. Fundacion Pacita verified as accommodation option. PAL operates limited flights from Manila.",
+      "verified_date": "2026-03-26",
+      "scores": {
+        "difficulty": 9,
+        "roi_potential": 5,
+        "gentrification": 2,
+        "restaurant_viability": 3,
+        "tourism_activities": 6,
+        "english": 7
+      },
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Batanes_Island_of_Winds.jpg/960px-Batanes_Island_of_Winds.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Batanes_Island_of_Winds.jpg/960px-Batanes_Island_of_Winds.jpg"
+    },
+    {
+      "name": "Chocolate Hills & Bohol Attractions",
+      "category": "attraction",
+      "description": "Iconic Chocolate Hills geological formation — 1,268 perfectly cone-shaped hills. Tarsier sanctuaries (world's smallest primate). Loboc River cruise. Panglao diving. Whale sharks at nearby Oslob. One of the most photogenic destinations in the Philippines.",
+      "location": "Bohol",
+      "price_range": "$5-15 entrance fees, $20-50 day tours",
+      "why_visit": "The Chocolate Hills are bucket-list content. Tarsier footage is social media gold. Loboc River adds atmosphere. Full day of diverse content opportunities in a single island.",
+      "scooter_distance": "Chocolate Hills ~1.5 hrs from Panglao by scooter",
+      "contact": "Bohol tour operators — book through Tagbilaran or Panglao resorts",
+      "verification_notes": "Tourist attraction — operational. Chocolate Hills, tarsier sanctuaries, and Loboc River all active tourism sites. Panglao International Airport provides direct access.",
+      "verified_date": "2026-03-26",
+      "scores": {
+        "difficulty": 4,
+        "roi_potential": 7,
+        "gentrification": 7,
+        "restaurant_viability": 8,
+        "tourism_activities": 9,
+        "english": 9
+      },
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Bohol%27s_Chocolate_Hills.jpg/960px-Bohol%27s_Chocolate_Hills.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Bohol-Chocolate_Hills.jpg/960px-Bohol-Chocolate_Hills.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Bohol_Province_Chocolate_Hills.jpg/960px-Bohol_Province_Chocolate_Hills.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Bohol%27s_Chocolate_Hills.jpg/960px-Bohol%27s_Chocolate_Hills.jpg"
+    },
+    {
+      "name": "Cloud 9 Surfing",
+      "category": "attraction",
+      "description": "World-famous surf break with iconic boardwalk tower. Consistent waves, vibrant surf culture, and beautiful reef break.",
+      "location": "Siargao",
+      "price_range": "$5-15 board rental",
+      "why_visit": "Iconic surf content. The reason Siargao is on the map. Morning sessions are best.",
+      "scooter_distance": "7 km from General Luna",
+      "contact": "Multiple surf shops",
+      "verification_notes": "Tourist attraction — always operational. Cloud 9 remains Siargao's signature surf break. Boardwalk tower is iconic photo spot. Best surf season Aug-Nov.",
+      "verified_date": "2026-03-26",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Aspen_Highlands_cloud_9.jpg/960px-Aspen_Highlands_cloud_9.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/6/6c/Cloud-9_RELHIC.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Siargao_Cloud_9.jpg/960px-Siargao_Cloud_9.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Aspen_Highlands_cloud_9.jpg/960px-Aspen_Highlands_cloud_9.jpg"
+    },
+    {
+      "name": "Coron Lagoons",
+      "category": "attraction",
+      "description": "Kayangan Lake and Twin Lagoons — world-class limestone lagoon experiences in Northern Palawan. Japanese WWII wreck diving (world-class), island hopping, snorkeling, firefly tours. Busuanga Airport (USU) has direct Manila flights.",
+      "location": "Coron, Busuanga (Northern Palawan)",
+      "price_range": "$30-80 per island hopping tour",
+      "why_visit": "World-class lagoon content — limestone karst, crystal water, dramatic scenery. Wreck diving is among the best on Earth. Incredible drone and underwater content opportunities. Less developed than El Nido but rapidly growing.",
+      "scooter_distance": "Boat tours depart Coron town",
+      "contact": "Coron tour operators — book through resorts or Coron town agencies",
+      "verification_notes": "Tourist attraction — operational. Kayangan Lake and Twin Lagoons remain top Palawan attractions. Busuanga Airport active with Manila flights.",
+      "verified_date": "2026-03-26",
+      "scores": {
+        "difficulty": 5,
+        "roi_potential": 8,
+        "gentrification": 5,
+        "restaurant_viability": 7,
+        "tourism_activities": 9,
+        "english": 8
+      },
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Lagoon_from_Coron_Palawan.jpg/960px-Lagoon_from_Coron_Palawan.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Twin_Lagoon%2C_Coron%2C_Palawan%2C_Philippines_-_panoramio.jpg/960px-Twin_Lagoon%2C_Coron%2C_Palawan%2C_Philippines_-_panoramio.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Twin_Lagoon%2C_Coron%2C_Palawan.jpg/960px-Twin_Lagoon%2C_Coron%2C_Palawan.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Lagoon_from_Coron_Palawan.jpg/960px-Lagoon_from_Coron_Palawan.jpg"
+    },
+    {
+      "name": "El Nido Island Hopping",
+      "category": "attraction",
+      "description": "Multiple island hopping tours through Palawan's Bacuit Archipelago. Hidden lagoons, pristine beaches, and crystal-clear water.",
+      "location": "Palawan",
+      "price_range": "$25-50 per tour",
+      "why_visit": "Best island hopping in SE Asia. Multiple tour routes (A, B, C, D) covering different islands.",
+      "scooter_distance": "El Nido town departure",
+      "contact": "El Nido tour operators",
+      "verification_notes": "Tourist attraction — operational year-round. Tour A (Big/Small Lagoon) most popular. Environmental fees apply. Tours depart from El Nido town wharf.",
+      "verified_date": "2026-03-26",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/04_Palawan_tourism_-_island_hopping_tour_B_visiting_Snake_Island_sandbar.jpg/960px-04_Palawan_tourism_-_island_hopping_tour_B_visiting_Snake_Island_sandbar.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Boodle.jpg/960px-Boodle.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/El_Nido_Islands.jpg/960px-El_Nido_Islands.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/04_Palawan_tourism_-_island_hopping_tour_B_visiting_Snake_Island_sandbar.jpg/960px-04_Palawan_tourism_-_island_hopping_tour_B_visiting_Snake_Island_sandbar.jpg"
+    },
+    {
+      "name": "Sugba Lagoon",
+      "category": "attraction",
+      "description": "Crystal-clear turquoise lagoon surrounded by limestone cliffs and mangroves. Paddle boarding, kayaking, and cliff jumping.",
+      "location": "Siargao",
+      "price_range": "$15-25 entry + boat",
+      "why_visit": "Stunning lagoon content. Best in morning light. Combine with island hopping tour.",
+      "scooter_distance": "Boat from Del Carmen",
+      "contact": "Tour operators in General Luna",
+      "verification_notes": "Tourist attraction — operational. Book through General Luna tour operators. Boat from Del Carmen port. Best visited early morning for calm water and fewer crowds.",
+      "verified_date": "2026-03-26",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/SUGBA_LAGOON_%28MAY_2019%29.jpg/960px-SUGBA_LAGOON_%28MAY_2019%29.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/SUGBA_LAGOON_%28MAY_2019%29.jpg/960px-SUGBA_LAGOON_%28MAY_2019%29.jpg"
+    },
+    {
+      "name": "Chocolate Hills",
+      "category": "viewpoint",
+      "description": "Geological formation of more than 1,200 symmetrical conical hills covering 50 square kilometers. They turn chocolate brown in the dry season, earning the name. Best viewed from the observation deck in Carmen.",
+      "location": "Carmen, Bohol",
+      "price_range": null,
+      "why_visit": "Geological formation of more than 1,200 symmetrical conical hills covering 50 square kilometers. They turn chocolate brown in the dry season, earning the name.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Bohol_Hills%2C_Carmen%2C_Philippines.jpg/960px-Bohol_Hills%2C_Carmen%2C_Philippines.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Bohol_Hills_2%2C_Carmen%2C_Philippines.jpg/960px-Bohol_Hills_2%2C_Carmen%2C_Philippines.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Bohol_Hills_3%2C_Carmen%2C_Philippines.jpg/960px-Bohol_Hills_3%2C_Carmen%2C_Philippines.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Bohol_Hills%2C_Carmen%2C_Philippines.jpg/960px-Bohol_Hills%2C_Carmen%2C_Philippines.jpg"
+    },
+    {
+      "name": "Echo Valley",
+      "category": "viewpoint",
+      "description": "Scenic valley near Sagada where ancient hanging coffins of the Kankanaey people are attached to limestone cliffs, a unique centuries-old burial tradition.",
+      "location": "Sagada, Mountain Province",
+      "price_range": null,
+      "why_visit": "Scenic valley near Sagada where ancient hanging coffins of the Kankanaey people are attached to limestone cliffs, a unique centuries-old burial tradition.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Close_up_of_Hanging_Coffins_in_Sagada.jpg/960px-Close_up_of_Hanging_Coffins_in_Sagada.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Close_up_shot_Sagada_Hanging_Coffins.jpg/960px-Close_up_shot_Sagada_Hanging_Coffins.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Hanging_Coffins_in_Sagada.jpg/960px-Hanging_Coffins_in_Sagada.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Close_up_of_Hanging_Coffins_in_Sagada.jpg/960px-Close_up_of_Hanging_Coffins_in_Sagada.jpg"
+    },
+    {
+      "name": "Busay Falls",
+      "category": "waterfall",
+      "description": "Scenic waterfall in the Bicol region accessible by trekking, with a refreshing natural pool below and lush forest surroundings.",
+      "location": "Albay/Camarines Sur",
+      "price_range": null,
+      "why_visit": "Scenic waterfall in the Bicol region accessible by trekking, with a refreshing natural pool below and lush forest surroundings.",
+      "source_books": [
+        "dk-eyewitness-philippines"
+      ],
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Kambal_Busay_Falls_%28top_view%29.jpg/960px-Kambal_Busay_Falls_%28top_view%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Kambal_Busay_Falls_1.jpg/960px-Kambal_Busay_Falls_1.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Kambal_Busay_Falls_4.jpg/960px-Kambal_Busay_Falls_4.jpg"
+      ],
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Kambal_Busay_Falls_%28top_view%29.jpg/960px-Kambal_Busay_Falls_%28top_view%29.jpg"
+    }
+  ]
+}

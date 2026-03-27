@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vietnam — Resort Scout</title>
+  <meta name="description" content="32 eco-resorts, bamboo architects, cave country, beaches, and land opportunities in Vietnam. Halong Bay, Da Lat, Hoi An, Phong Nha, and beyond.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=JetBrains+Mono:wght@600&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <meta name="color-scheme" content="light dark">
+  <style>body { font-family: "General Sans", -apple-system, sans-serif; }</style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><div class="scroll-progress__bar"></div></div>
+
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="../index.html" class="nav__logo">Resort Scout</a>
+      <div class="nav__links">
+        <a href="cambodia.html">Cambodia</a>
+        <a href="thailand.html">Thailand</a>
+        <a href="philippines.html">Philippines</a>
+        <a href="vietnam.html" style="color: var(--accent);">Vietnam</a>
+        <a href="indonesia.html">Indonesia</a>
+        <a href="../map.html">Map</a>
+      </div>
+      <button class="nav__hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__mobile">
+      <a href="cambodia.html">Cambodia</a>
+      <a href="thailand.html">Thailand</a>
+      <a href="philippines.html">Philippines</a>
+      <a href="vietnam.html" style="color: var(--accent);">Vietnam</a>
+      <a href="indonesia.html">Indonesia</a>
+      <a href="../map.html">Map</a>
+    </div>
+  </nav>
+
+  <section class="country-hero" style="background: linear-gradient(135deg, oklch(0.38 0.05 30), oklch(0.30 0.04 45), oklch(0.22 0.03 60));">
+    <div class="country-hero__overlay" style="background: linear-gradient(180deg, transparent 0%, oklch(0.15 0.02 30 / 0.5) 100%);"></div>
+    <div class="country-hero__content">
+      <span class="overline fade-up" style="--delay: 0s;">RESORT SCOUT</span>
+      <h1 class="fade-up" style="--delay: 0.1s;">Vietnam</h1>
+      <p class="fade-up" style="--delay: 0.2s;">Loading...</p>
+      <div class="country-hero__stats fade-up" style="--delay: 0.3s;"></div>
+    </div>
+  </section>
+
+  <main id="main-content">
+  <section class="tabs-section">
+    <div class="container">
+      <div class="breadcrumb fade-up" style="--delay: 0s;">
+        <a href="../index.html">Home</a> <span>/</span> Vietnam
+      </div>
+      <div class="services-bar fade-up" style="--delay: 0.05s;"></div>
+      <div class="tab-bar fade-up" style="--delay: 0.1s;"></div>
+      <div class="spots-grid" data-country="vietnam" data-path="../data/vietnam.json" data-providers-path="../data/providers.json"></div>
+    </div>
+  </section>
+
+  <section class="providers-section">
+    <div class="container">
+      <button class="providers-section__toggle" aria-expanded="false">Service Providers</button>
+      <input type="text" class="provider-search" placeholder="Search providers..." aria-label="Search providers">
+      <div class="providers-section__content"><div></div></div>
+    </div>
+  </section>
+  </main>
+
+    <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <strong>Resort Scout</strong>
+          <p>SE Asia Eco-Resort &amp; Builder Reconnaissance</p>
+        </div>
+        <div class="footer__links">
+          <a href="../countries/cambodia.html">Cambodia</a>
+          <a href="../countries/thailand.html">Thailand</a>
+          <a href="../countries/philippines.html">Philippines</a>
+          <a href="../countries/vietnam.html">Vietnam</a>
+          <a href="../countries/indonesia.html">Indonesia</a>
+          <a href="../map.html">Map</a>
+          <a href="../about.html">About</a>
+          <a href="../partner.html">Partner</a>
+        </div>
+        <div class="footer__email">
+          <form action="https://formspree.io/f/placeholder" method="POST">
+            <input type="email" name="email" placeholder="Your email for scouting updates" required>
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer__copy">&copy; 2026 Resort Scout. All rights reserved.</div>
+    </div>
+  </footer>
+  <button class="theme-toggle" aria-label="Toggle dark mode">☾</button>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

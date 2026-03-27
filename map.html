@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scout Map — Resort Scout SE Asia</title>
+  <meta name="description" content="Interactive map of 903 eco-resorts, bamboo builders, islands, beaches, mountains, and land opportunities across SE Asia.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=JetBrains+Mono:wght@600&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <style>
+    body { font-family: "General Sans", -apple-system, sans-serif; }
+    .map-page { display: flex; flex-direction: column; height: 100vh; }
+    .map-container { flex: 1; position: relative; }
+    #scout-map { width: 100%; height: 100%; }
+
+    .map-countries {
+      display: flex; gap: 0.35rem; margin-bottom: 0.5rem;
+      padding-bottom: 0.5rem; border-bottom: 1px solid var(--border-light);
+    }
+    .map-country-btn {
+      font-size: 0.65rem; font-weight: 600; padding: 3px 8px;
+      border-radius: var(--radius-pill); background: var(--surface);
+      color: var(--text-secondary); border: 1px solid var(--border);
+      transition: all 0.15s; cursor: pointer;
+    }
+    .map-country-btn.active {
+      background: var(--primary); color: oklch(0.99 0 0); border-color: var(--primary);
+    }
+
+    .map-search {
+      width: 100%; padding: 6px 10px; font-size: 0.8rem;
+      border: 1px solid var(--border); border-radius: var(--radius-sm);
+      background: var(--surface); margin-bottom: 0.75rem; font-family: var(--font-body);
+      color: var(--text);
+    }
+    .map-search:focus { outline: none; border-color: var(--accent); }
+
+    .map-stats {
+      font-family: var(--font-mono); font-size: 0.7rem;
+      color: var(--text-tertiary); margin-top: 0.5rem;
+      padding-top: 0.5rem; border-top: 1px solid var(--border-light);
+    }
+
+    /* Google Maps InfoWindow overrides */
+    .gm-style-iw { max-width: 320px !important; }
+    .gm-style-iw-d { overflow: auto !important; max-height: 350px !important; }
+    .map-popup__category {
+      display: inline-block; padding: 2px 8px; border-radius: 4px;
+      font-size: 0.65rem; font-weight: 600; text-transform: uppercase;
+      letter-spacing: 0.04em; margin-bottom: 6px;
+    }
+    .map-popup__name {
+      font-family: "Fraunces", serif; font-size: 1rem; font-weight: 600;
+      margin-bottom: 4px; color: var(--text, #1a1a1a);
+    }
+    .map-popup__desc {
+      font-size: 0.75rem; line-height: 1.5; color: var(--text-secondary, #555);
+      margin-bottom: 6px; max-height: 80px; overflow: hidden;
+    }
+    .map-popup__price {
+      font-family: "JetBrains Mono", monospace; font-size: 0.72rem;
+      font-weight: 600; color: var(--accent, #2d8a5e); margin-bottom: 6px;
+    }
+    .map-popup__links { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 6px; }
+    .map-popup__links a {
+      font-size: 0.65rem; padding: 2px 8px; border-radius: 4px;
+      background: var(--surface, #f0ebe3); color: var(--accent, #2d8a5e);
+      text-decoration: none; font-weight: 600; border: 1px solid var(--border, #ddd);
+    }
+    .map-popup__links a:hover { background: var(--accent, #2d8a5e); color: #fff; }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><div class="scroll-progress__bar"></div></div>
+
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">Resort Scout</a>
+      <div class="nav__links">
+        <a href="index.html#countries">Countries</a>
+        <a href="countries/cambodia.html">Cambodia</a>
+        <a href="countries/thailand.html">Thailand</a>
+        <a href="countries/philippines.html">Philippines</a>
+        <a href="countries/vietnam.html">Vietnam</a>
+        <a href="countries/indonesia.html">Indonesia</a>
+        <a href="map.html" style="color: var(--accent);">Map</a>
+      </div>
+      <button class="nav__hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__mobile">
+      <a href="index.html#countries">Countries</a>
+      <a href="countries/cambodia.html">Cambodia</a>
+      <a href="countries/thailand.html">Thailand</a>
+      <a href="countries/philippines.html">Philippines</a>
+      <a href="countries/vietnam.html">Vietnam</a>
+      <a href="countries/indonesia.html">Indonesia</a>
+      <a href="map.html" style="color: var(--accent);">Map</a>
+    </div>
+  </nav>
+
+  <main id="main-content">
+  <div class="map-page">
+    <div class="map-container">
+      <div class="map-sidebar">
+        <h3>Scout Map</h3>
+        <input type="text" class="map-search" placeholder="Search spots..." id="mapSearch" aria-label="Search spots on map">
+
+        <!-- Country filters -->
+        <div class="map-countries" id="countryFilters">
+          <button class="map-country-btn active" data-country="all">All</button>
+          <button class="map-country-btn" data-country="cambodia">KH</button>
+          <button class="map-country-btn" data-country="thailand">TH</button>
+          <button class="map-country-btn" data-country="philippines">PH</button>
+          <button class="map-country-btn" data-country="vietnam">VN</button>
+          <button class="map-country-btn" data-country="indonesia">ID</button>
+        </div>
+
+        <!-- Category filters -->
+        <div class="map-filter" id="categoryFilters">
+          <button class="map-filter__btn active" data-cat="eco-resort">Eco-Resorts</button>
+          <button class="map-filter__btn active" data-cat="builder">Builders</button>
+          <button class="map-filter__btn active" data-cat="land">Land</button>
+          <button class="map-filter__btn active" data-cat="attraction">Attractions</button>
+          <button class="map-filter__btn active" data-cat="island">Islands</button>
+          <button class="map-filter__btn active" data-cat="beach">Beaches</button>
+          <button class="map-filter__btn active" data-cat="mountain">Mountains</button>
+          <button class="map-filter__btn active" data-cat="temple">Temples</button>
+          <button class="map-filter__btn active" data-cat="dive-site">Dive Sites</button>
+          <button class="map-filter__btn active" data-cat="national-park">National Parks</button>
+          <button class="map-filter__btn active" data-cat="hotel">Hotels</button>
+          <button class="map-filter__btn active" data-cat="restaurant">Restaurants</button>
+          <button class="map-filter__btn active" data-cat="historical">Historical</button>
+          <button class="map-filter__btn active" data-cat="museum">Museums</button>
+          <button class="map-filter__btn active" data-cat="waterfall">Waterfalls</button>
+          <button class="map-filter__btn active" data-cat="viewpoint">Viewpoints</button>
+          <button class="map-filter__btn active" data-cat="scenic-route">Scenic Routes</button>
+          <button class="map-filter__btn active" data-cat="market">Markets</button>
+          <button class="map-filter__btn active" data-cat="neighborhood">Neighborhoods</button>
+          <button class="map-filter__btn active" data-cat="surf-spot">Surfing</button>
+          <button class="map-filter__btn active" data-cat="cave">Caves</button>
+        </div>
+
+        <!-- Legend -->
+        <div class="map-legend">
+          <div class="map-legend__item"><span class="map-legend__dot" style="background: #2d8a5e;"></span> Eco-Resort</div>
+          <div class="map-legend__item"><span class="map-legend__dot" style="background: #b8883a;"></span> Builder</div>
+          <div class="map-legend__item"><span class="map-legend__dot" style="background: #7a6535;"></span> Land</div>
+          <div class="map-legend__item"><span class="map-legend__dot" style="background: #4466aa;"></span> Attraction</div>
+          <div class="map-legend__item"><span class="map-legend__dot" style="background: #2d7a8a;"></span> Island</div>
+          <div class="map-legend__item"><span class="map-legend__dot" style="background: #9a8032;"></span> Beach</div>
+          <div class="map-legend__item"><span class="map-legend__dot" style="background: #6a4a2a;"></span> Mountain</div>
+          <div class="map-legend__item"><span class="map-legend__dot" style="background: #aa4444;"></span> Temple</div>
+        </div>
+
+        <div class="map-stats" id="mapStats">Loading spots...</div>
+      </div>
+
+      <div id="scout-map"></div>
+    </div>
+  </div>
+  </main>
+
+  <!-- Dark mode toggle -->
+  <button class="theme-toggle" aria-label="Toggle dark mode" style="z-index:1001;">☾</button>
+
+  <!-- Google Maps JS + Marker Clusterer -->
+  <script>
+  (function () {
+    'use strict';
+
+    /* ----- Dark mode toggle ----- */
+    const themeToggle = document.querySelector('.theme-toggle');
+    if (themeToggle) {
+      const saved = localStorage.getItem('rs-theme');
+      if (saved === 'dark') { document.documentElement.setAttribute('data-theme', 'dark'); themeToggle.textContent = '☀'; }
+      else if (saved === 'light') { document.documentElement.setAttribute('data-theme', 'light'); themeToggle.textContent = '☾'; }
+      else { themeToggle.textContent = window.matchMedia('(prefers-color-scheme: dark)').matches ? '☀' : '☾'; }
+      themeToggle.addEventListener('click', () => {
+        const current = document.documentElement.getAttribute('data-theme');
+        const isDark = current === 'dark' || (!current && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        if (isDark) { document.documentElement.setAttribute('data-theme', 'light'); localStorage.setItem('rs-theme', 'light'); themeToggle.textContent = '☾'; }
+        else { document.documentElement.setAttribute('data-theme', 'dark'); localStorage.setItem('rs-theme', 'dark'); themeToggle.textContent = '☀'; }
+      });
+    }
+
+    /* ----- Color map ----- */
+    const COLORS = {
+      'eco-resort': '#2d8a5e',
+      'builder': '#b8883a',
+      'land': '#7a6535',
+      'tourist': '#4466aa',
+      'island': '#2d7a8a',
+      'beach': '#9a8032',
+      'mountain': '#6a4a2a',
+      'cultural': '#7a3a8a',
+      'restaurant': '#b06a22',
+      'contact': '#6a3a8a'
+    };
+
+    let map, infoWindow, allFeatures = [], googleMarkers = [];
+    let activeCountry = 'all';
+    let activeCategories = new Set(['eco-resort', 'builder', 'land', 'attraction', 'island', 'beach', 'mountain', 'restaurant', 'dive-site', 'national-park', 'scenic-route', 'historical', 'hotel', 'market', 'museum', 'neighborhood', 'temple', 'viewpoint', 'waterfall', 'cave', 'surf-spot']);
+    let searchQuery = '';
+
+    /* ----- Custom map style (subtle, premium feel) ----- */
+    const mapStyles = [
+      { featureType: 'water', elementType: 'geometry.fill', stylers: [{ color: '#c9dfd8' }] },
+      { featureType: 'landscape.natural', elementType: 'geometry.fill', stylers: [{ color: '#f0ebe3' }] },
+      { featureType: 'road', elementType: 'geometry', stylers: [{ visibility: 'simplified' }, { color: '#e0d8cc' }] },
+      { featureType: 'road', elementType: 'labels', stylers: [{ visibility: 'off' }] },
+      { featureType: 'poi', elementType: 'labels', stylers: [{ visibility: 'off' }] },
+      { featureType: 'poi.park', elementType: 'geometry.fill', stylers: [{ color: '#d4e6d0' }] },
+      { featureType: 'transit', stylers: [{ visibility: 'off' }] },
+      { featureType: 'administrative.country', elementType: 'geometry.stroke', stylers: [{ color: '#bbb5a8' }, { weight: 1 }] },
+      { featureType: 'administrative.country', elementType: 'labels.text.fill', stylers: [{ color: '#8a7e6e' }] },
+      { featureType: 'administrative.province', elementType: 'geometry.stroke', stylers: [{ color: '#d0c9bc' }, { weight: 0.5 }] },
+    ];
+
+    /* ----- Init Google Map ----- */
+    window.initMap = function () {
+      map = new google.maps.Map(document.getElementById('scout-map'), {
+        center: { lat: 8.5, lng: 110 },
+        zoom: 5,
+        styles: mapStyles,
+        mapTypeControl: false,
+        streetViewControl: false,
+        fullscreenControl: true,
+        zoomControlOptions: { position: google.maps.ControlPosition.RIGHT_TOP },
+        gestureHandling: 'greedy'
+      });
+
+      infoWindow = new google.maps.InfoWindow({ maxWidth: 340 });
+
+      // Close info window on map click
+      map.addListener('click', () => infoWindow.close());
+
+      loadData();
+    };
+
+    function createMarkerIcon(category) {
+      const color = COLORS[category] || '#6a7a8a';
+      return {
+        path: google.maps.SymbolPath.CIRCLE,
+        fillColor: color,
+        fillOpacity: 0.95,
+        strokeColor: '#ffffff',
+        strokeWeight: 2.5,
+        scale: 8
+      };
+    }
+
+    function buildPopup(props) {
+      const cat = props.category || 'unknown';
+      const color = COLORS[cat] || '#6a7a8a';
+      let html = '<div style="font-family: General Sans, -apple-system, sans-serif; max-width: 300px;">';
+      html += '<div class="map-popup__category" style="background:' + color + '20;color:' + color + ';">' + cat.replace(/-/g, ' ') + '</div>';
+      html += '<div class="map-popup__name">' + (props.name || 'Unknown') + '</div>';
+      html += '<div style="font-size:0.72rem;color:#2d8a5e;margin-bottom:4px;">' + (props.location || '') + ' &middot; ' + (props.country || '') + '</div>';
+      html += '<div class="map-popup__desc">' + (props.description || '') + '</div>';
+
+      if (props.price_range) {
+        html += '<div class="map-popup__price">' + props.price_range + '</div>';
+      }
+
+      // Contact links
+      if (props.contact) {
+        html += '<div class="map-popup__links">';
+        if (props.contact.booking_url) html += '<a href="' + props.contact.booking_url + '" target="_blank" rel="noopener">Book</a>';
+        if (props.contact.website) html += '<a href="' + props.contact.website + '" target="_blank" rel="noopener">Website</a>';
+        if (props.contact.email) html += '<a href="mailto:' + props.contact.email + '">Email</a>';
+        html += '</div>';
+      }
+
+      // View on country page link
+      var countryKey = (props.country_key || '').toLowerCase();
+      var countrySlug = {kh:'cambodia',th:'thailand',ph:'philippines',vn:'vietnam',id:'indonesia',cambodia:'cambodia',thailand:'thailand',philippines:'philippines',vietnam:'vietnam',indonesia:'indonesia'}[countryKey] || countryKey;
+      if (countrySlug) {
+        html += '<a href="countries/' + countrySlug + '.html#' + encodeURIComponent(props.name || '') + '" style="display:block;margin-top:8px;font-size:0.72rem;font-weight:600;color:#2d8a5e;text-decoration:none;">View full details →</a>';
+      }
+
+      html += '</div>';
+      return html;
+    }
+
+    function clearMarkers() {
+      googleMarkers.forEach(m => m.setMap(null));
+      googleMarkers = [];
+    }
+
+    function renderMarkers() {
+      clearMarkers();
+      infoWindow.close();
+      let count = 0;
+
+      allFeatures.forEach(function(feature) {
+        const props = feature.properties;
+        const cat = props.category || 'unknown';
+        const country = (props.country_key || '').toLowerCase();
+
+        if (activeCountry !== 'all' && country !== activeCountry) return;
+        if (!activeCategories.has(cat)) return;
+
+        if (searchQuery) {
+          const q = searchQuery.toLowerCase();
+          const searchable = [props.name, props.location, props.description, props.country].join(' ').toLowerCase();
+          if (!searchable.includes(q)) return;
+        }
+
+        const coords = feature.geometry.coordinates;
+        const marker = new google.maps.Marker({
+          position: { lat: coords[1], lng: coords[0] },
+          map: map,
+          icon: createMarkerIcon(cat),
+          title: props.name || ''
+        });
+
+        marker.addListener('click', () => {
+          infoWindow.setContent(buildPopup(props));
+          infoWindow.open(map, marker);
+        });
+
+        googleMarkers.push(marker);
+        count++;
+      });
+
+      document.getElementById('mapStats').textContent = count + ' of ' + allFeatures.length + ' spots visible';
+
+      // Set up MarkerClusterer if available
+      if (window.markerClusterer && googleMarkers.length > 0) {
+        if (window._clusterer) window._clusterer.clearMarkers();
+        window._clusterer = new markerClusterer.MarkerClusterer({
+          map: map,
+          markers: googleMarkers,
+          algorithmOptions: { maxZoom: 12 }
+        });
+      }
+    }
+
+    async function loadData() {
+      try {
+        const resp = await fetch('data/all-spots.geojson');
+        const data = await resp.json();
+        allFeatures = data.features || [];
+        renderMarkers();
+      } catch (e) {
+        document.getElementById('mapStats').textContent = 'GeoJSON loading failed. ' + allFeatures.length + ' spots.';
+        console.log('GeoJSON load error:', e);
+      }
+    }
+
+    /* ----- Country filter buttons ----- */
+    document.querySelectorAll('.map-country-btn').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        document.querySelectorAll('.map-country-btn').forEach(function(b) { b.classList.remove('active'); });
+        btn.classList.add('active');
+        activeCountry = btn.dataset.country;
+        renderMarkers();
+      });
+    });
+
+    /* ----- Category filter buttons ----- */
+    document.querySelectorAll('.map-filter__btn').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        btn.classList.toggle('active');
+        const cat = btn.dataset.cat;
+        if (activeCategories.has(cat)) { activeCategories.delete(cat); }
+        else { activeCategories.add(cat); }
+        renderMarkers();
+      });
+    });
+
+    /* ----- Search ----- */
+    document.getElementById('mapSearch').addEventListener('input', function(e) {
+      searchQuery = e.target.value;
+      renderMarkers();
+    });
+
+    /* ----- Mobile nav ----- */
+    const hamburger = document.querySelector('.nav__hamburger');
+    const mobileNav = document.querySelector('.nav__mobile');
+    if (hamburger && mobileNav) {
+      hamburger.addEventListener('click', function() {
+        const isOpen = mobileNav.classList.toggle('is-open');
+        hamburger.setAttribute('aria-expanded', isOpen);
+        const spans = hamburger.querySelectorAll('span');
+        if (isOpen) {
+          spans[0].style.transform = 'rotate(45deg) translate(5px, 5px)';
+          spans[1].style.opacity = '0';
+          spans[2].style.transform = 'rotate(-45deg) translate(5px, -5px)';
+        } else {
+          spans[0].style.transform = '';
+          spans[1].style.opacity = '';
+          spans[2].style.transform = '';
+        }
+      });
+    }
+  })();
+  </script>
+
+  <!-- Google Maps API (loads last, calls initMap) -->
+  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAbOeYghSc4MjljCILPuEbVamcNhJPXEMY&callback=initMap&v=weekly" async defer></script>
+  <!-- Marker Clusterer (optional enhancement) -->
+  <script src="https://unpkg.com/@googlemaps/markerclusterer/dist/index.min.js" async></script>
+</body>
+</html>

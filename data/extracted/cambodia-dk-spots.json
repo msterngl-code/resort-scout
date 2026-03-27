@@ -1,0 +1,891 @@
+[
+  {
+    "name": "Angkor Wat",
+    "category": "temple",
+    "location": "Siem Reap Province",
+    "description": "The largest religious monument in the world, built in the 12th century by King Suryavarman II. Features soaring towers, reflective pools, and 1,970-ft bas-relief panels depicting Hindu epics. Opens for sunrise views over its moat.",
+    "price_range": null
+  },
+  {
+    "name": "Ta Prohm",
+    "category": "temple",
+    "location": "Siem Reap Province (Angkor)",
+    "description": "Jungle-strangled temple where strangler figs and silk-cotton trees cascade over crumbling blocks. One of the most atmospheric ancient monuments on earth, originally a monastery for 12,000 people. Featured in the film Tomb Raider.",
+    "price_range": null
+  },
+  {
+    "name": "Angkor Thom",
+    "category": "historical",
+    "location": "Siem Reap Province",
+    "description": "The ancient city founded by King Jayavarman VII in the late 12th century, protected by a 26-ft wall and surrounded by a wide moat. Contains the Bayon temple, Terrace of Elephants, Baphuon, and other major ruins across a vast area.",
+    "price_range": null
+  },
+  {
+    "name": "The Bayon",
+    "category": "temple",
+    "location": "Siem Reap Province (Angkor Thom)",
+    "description": "Pyramid-shaped temple at the heart of Angkor Thom featuring 54 towers bearing more than 200 huge enigmatic stone faces of Avalokitesvara. Its outer galleries are covered with bas-reliefs of Angkorian daily life.",
+    "price_range": null
+  },
+  {
+    "name": "Preah Khan",
+    "category": "temple",
+    "location": "Siem Reap Province (Angkor)",
+    "description": "Built by Jayavarman VII as his temporary capital while Angkor Thom was restored. Extends over 2 sq miles with a 2-mile laterite wall. Features the Hall of Dancers and is home to great trees whose roots cover the stone structures.",
+    "price_range": null
+  },
+  {
+    "name": "Banteay Srei",
+    "category": "temple",
+    "location": "Siem Reap Province (20 miles north of Siem Reap)",
+    "description": "Miniature-scale jewel of Khmer art built in the 10th century, ornamented with exquisitely elaborate carvings in pink sandstone. Located at the foot of Kulen Mountain in an isolated rural setting.",
+    "price_range": null
+  },
+  {
+    "name": "Phnom Bakheng",
+    "category": "viewpoint",
+    "location": "Siem Reap Province (Angkor)",
+    "description": "Ancient Hindu temple on a 220-ft hill, famous for its sunset views of Angkor Wat, Tonlé Sap, and the Bayon. One of the region's first examples of Mount Meru-style temple architecture.",
+    "price_range": null
+  },
+  {
+    "name": "Tonlé Sap",
+    "category": "attraction",
+    "location": "Northwest Cambodia",
+    "description": "Vast lake at the heart of Cambodia that swells and contracts with the seasons. Home to distinctive floating villages, vast wetlands teeming with waterfowl, and the Prek Toal Bird Sanctuary. Best explored by boat from Siem Reap.",
+    "price_range": null
+  },
+  {
+    "name": "Prek Toal Bird Sanctuary",
+    "category": "national-park",
+    "location": "Tonlé Sap (19 miles south of Siem Reap)",
+    "description": "Major breeding ground for large water birds covering 120 sq miles on the northwest tip of Tonlé Sap. Home to lesser and greater adjutants, milky and painted storks, black-headed ibis, and many other species. Best visited in dry season (February–April).",
+    "price_range": null
+  },
+  {
+    "name": "Kompong Phhluk",
+    "category": "attraction",
+    "location": "Tonlé Sap (10 miles southeast of Siem Reap)",
+    "description": "Stilt village built amid a half-drowned forest on Tonlé Sap. Particularly photogenic during rainy season; in dry season the supporting stilt structures are revealed. Boat journey through wetlands from Chong Kneas is a memorable experience.",
+    "price_range": null
+  },
+  {
+    "name": "Kompong Khleang",
+    "category": "attraction",
+    "location": "Tonlé Sap (22 miles east of Siem Reap)",
+    "description": "Largest settlement on Tonlé Sap, built on stilts and pontoons with floating pharmacy and petrol station. An island in the village center has a brightly painted pagoda with a depiction of heaven and hell.",
+    "price_range": null
+  },
+  {
+    "name": "Preah Neak Pean",
+    "category": "temple",
+    "location": "Siem Reap Province (Angkor)",
+    "description": "Shrine dedicated to Avalokitesvara set within a cruciform arrangement of sacred ponds. The central sanctuary is surrounded by four smaller ponds representing the mythical Lake Anvatapta. Known as the Entwined Serpents.",
+    "price_range": null
+  },
+  {
+    "name": "Srah Srang",
+    "category": "attraction",
+    "location": "Siem Reap Province (Angkor)",
+    "description": "Great ceremonial reservoir measuring 1,312 x 2,625 ft, built in the 7th century and used exclusively by King Jayavarman V. Best visited at sunrise when water buffalo graze in the shallows. Features a landing platform with sandstone lions.",
+    "price_range": null
+  },
+  {
+    "name": "Banteay Kdei",
+    "category": "temple",
+    "location": "Siem Reap Province (Angkor)",
+    "description": "Buddhist temple built in the late 12th century with four entrances guarded by Garudas. Features a Hall of Dancers in the central corridor. Located just west of the Srah Srang reservoir.",
+    "price_range": null
+  },
+  {
+    "name": "Pre Rup",
+    "category": "temple",
+    "location": "Siem Reap Province (Angkor)",
+    "description": "10th-century temple dedicated to Shiva featuring five lotus-shaped towers. Thought to have been a crematorium, its name means Turning of the Body. Offers elevated views across the Angkor plain.",
+    "price_range": null
+  },
+  {
+    "name": "Prasat Kravan",
+    "category": "temple",
+    "location": "Siem Reap Province (Angkor)",
+    "description": "10th-century temple dedicated to Vishnu, built by high-ranking officials. Remarkable for its brickwork bas-reliefs—the only known examples of Khmer art in brick. No mortar was used, only vegetable compound.",
+    "price_range": null
+  },
+  {
+    "name": "Roluos Group",
+    "category": "historical",
+    "location": "Siem Reap Province (7 miles southeast of Siem Reap)",
+    "description": "Earliest temple monuments built in the Angkor region, marking the site of Hariharalaya, the first Khmer capital. Includes Lolei, Preah Ko, and the massive Bakong pyramid. Dating from the 9th century.",
+    "price_range": null
+  },
+  {
+    "name": "East Baray",
+    "category": "historical",
+    "location": "Siem Reap Province (Angkor)",
+    "description": "Second largest of Angkor's barays, measuring 4x1 miles, built by King Yasovarman I in the 9th century. Contains the Oriental Mebon temple on an island in the middle. Held nearly 13 billion gallons of water.",
+    "price_range": null
+  },
+  {
+    "name": "Cambodian Landmine Museum",
+    "category": "museum",
+    "location": "Siem Reap Province (17 miles north of Siem Reap)",
+    "description": "Founded by former child soldier and self-taught de-miner Aki Ra. Charts the history of landmines in Cambodia and their ongoing impact on local lives. Features thousands of deactivated mines and a mock minefield.",
+    "price_range": null
+  },
+  {
+    "name": "Banteay Srei Butterfly Center",
+    "category": "attraction",
+    "location": "Siem Reap Province (16 miles north of Siem Reap)",
+    "description": "Charming nature center near Banteay Srei with hundreds of colorful butterflies in a large netted enclosure. Butterflies are farmed for export, providing sustainable income for local villagers. Great for children.",
+    "price_range": null
+  },
+  {
+    "name": "Phnom Kulen",
+    "category": "attraction",
+    "location": "Siem Reap Province (30 miles north of Siem Reap)",
+    "description": "Site of the original Angkor capital Mahendrapura, featuring a beautiful waterfall, a reclining Buddha carved into rock, and many small forest shrines. A pilgrimage destination for both locals and visitors.",
+    "price_range": null
+  },
+  {
+    "name": "Kbal Spean",
+    "category": "attraction",
+    "location": "Siem Reap Province",
+    "description": "Riverbed carved with images of Hindu deities, accessible by mountain bike or hiking trail. Also known as the River of a Thousand Lingas, and particularly scenic in the rainy season.",
+    "price_range": null
+  },
+  {
+    "name": "Angkor Night Market",
+    "category": "market",
+    "location": "Siem Reap",
+    "description": "Brightly lit extravaganza of handicrafts featuring every take-home trinket imaginable. In among the stalls are quirky bars, tasty street food, and unexpected entertainment. A major evening attraction in Siem Reap.",
+    "price_range": null
+  },
+  {
+    "name": "Psar Chaa (Old Market)",
+    "category": "market",
+    "location": "Siem Reap",
+    "description": "Once the mainstay of town vendors, still a popular stop for locals and foreign visitors. Products include wood-carvings, lacquerware, silverware, and groceries at reasonable prices.",
+    "price_range": null
+  },
+  {
+    "name": "Angkor National Museum",
+    "category": "museum",
+    "location": "Siem Reap",
+    "description": "Opened in 2007, housed in a sprawling building with well-manicured lawns. Comprises eight galleries containing a wealth of ancient Angkorian artifacts, with an introductory documentary on the marvels of Angkor.",
+    "price_range": null
+  },
+  {
+    "name": "Cambodia War Museum",
+    "category": "museum",
+    "location": "Siem Reap",
+    "description": "Offers an insightful view of the perils Cambodia faced during the last three decades of the 20th century. Features a unique collection of war apparatus including tanks, armored vehicles, and artillery, plus rare photographs.",
+    "price_range": null
+  },
+  {
+    "name": "Les Chantiers Ecoles (Artisans d'Angkor)",
+    "category": "attraction",
+    "location": "Siem Reap",
+    "description": "School teaching stone carving, lacquer-making, silk painting, and wood sculpting to underprivileged children. Visitors can walk through workshops with a guide. Also runs a silk farm 10 miles northwest of Siem Reap.",
+    "price_range": null
+  },
+  {
+    "name": "Cambodian Cultural Village",
+    "category": "attraction",
+    "location": "Siem Reap (Airport Road)",
+    "description": "Showcases Cambodia's diverse demography, religion, and architecture through replica buildings of Cham, Khmer, and animist communities. Features apsara dances, fishing ceremonies, and miniature replicas of famous Cambodian buildings.",
+    "price_range": null
+  },
+  {
+    "name": "Phnom Penh Royal Palace and Silver Pagoda",
+    "category": "historical",
+    "location": "Phnom Penh",
+    "description": "Official residence of Cambodia's reigning monarch with gilded pitched roofs and naga-framed architecture. The Silver Pagoda is inlaid with over 5,000 solid silver tiles and houses a Baccarat crystal Buddha.",
+    "price_range": null
+  },
+  {
+    "name": "National Museum of Cambodia",
+    "category": "museum",
+    "location": "Phnom Penh",
+    "description": "Housed in four majestic terracotta pavilions enclosing a landscaped courtyard. Houses the country's greatest display of Khmer statuary including a cross-legged sandstone Jayavarman VII and Indian sculptures.",
+    "price_range": null
+  },
+  {
+    "name": "Tuol Sleng Genocide Museum",
+    "category": "museum",
+    "location": "Phnom Penh",
+    "description": "Former school turned Khmer Rouge torture headquarters (S-21) where 17,000 people were held. Now a deeply moving museum with cells, haunting photographs, and an exhibition on the Khmer Rouge. Audio guide available.",
+    "price_range": null
+  },
+  {
+    "name": "Killing Fields of Choeung Ek",
+    "category": "historical",
+    "location": "Phnom Penh (5 miles south of city)",
+    "description": "Site where 17,000 Tuol Sleng prisoners were executed between 1975-1979. Features a dignified memorial pavilion with 8,000 skulls, 129 communal graves (49 left intact), and a detailed museum.",
+    "price_range": null
+  },
+  {
+    "name": "Wat Phnom",
+    "category": "temple",
+    "location": "Phnom Penh",
+    "description": "Built in 1373, this is the highest point and namesake of the capital city. Features Jataka murals, a shrine to the legendary Daun Penh, and Taoist goddess shrines popular with locals. Carnivalesque atmosphere with flashing altar lights.",
+    "price_range": null
+  },
+  {
+    "name": "Wat Ounalom",
+    "category": "temple",
+    "location": "Phnom Penh",
+    "description": "Built in 1943, headquarters and home of the Buddhist sangha in Cambodia. Features a beautiful stupa said to contain a hair from the Buddha's eyebrow, and a restored library of over 30,000 Buddhist texts.",
+    "price_range": null
+  },
+  {
+    "name": "Psar Thmei (Central Market)",
+    "category": "market",
+    "location": "Phnom Penh",
+    "description": "Iconic 1937 Art Deco building with an immense ocher-hued central dome comparable to the Pantheon. Sells fresh produce, gold and silver jewelry, watches, electronics, Buddha statues, and street food.",
+    "price_range": null
+  },
+  {
+    "name": "Psar Tuol Tom Pong (Russian Market)",
+    "category": "market",
+    "location": "Phnom Penh",
+    "description": "Popular bargain-hunting market known for handicrafts, fake antiques, silk scarves, and musical instruments. Also sells genuine factory-made clothing at a fraction of international prices.",
+    "price_range": null
+  },
+  {
+    "name": "Sisowath Quay Riverfront",
+    "category": "scenic-route",
+    "location": "Phnom Penh",
+    "description": "Scenic riverside promenade with Gallic architecture, ocher-colored villas, and shuttered townhouses. Hub of the city's nightlife with restaurants, bars, and boutiques. Perfect for sunset Mekong cruises.",
+    "price_range": null
+  },
+  {
+    "name": "Phnom Tamao Wildlife Rescue Center",
+    "category": "attraction",
+    "location": "Phnom Penh (25 miles south)",
+    "description": "Largest zoo in Cambodia, set within 10 sq miles of protected forest. Rehabilitates animals rescued from illegal wildlife trade. Houses the world's largest collection of pileated gibbons, Siamese crocodile, and Asiatic tigers.",
+    "price_range": null
+  },
+  {
+    "name": "Phnom Chisor",
+    "category": "temple",
+    "location": "Phnom Penh (31 miles south)",
+    "description": "11th-century sanctuary on a solitary hill affording wonderful views of the plains below. Reached by climbing nearly 400 steps. Below the summit lie the sanctuary of Sen Ravang and the Prasat Neang Khmau temple.",
+    "price_range": null
+  },
+  {
+    "name": "Tonlé Bati",
+    "category": "attraction",
+    "location": "Phnom Penh (19 miles south)",
+    "description": "Peaceful lake with stilted huts, popular for picnics and fishing. Nearby ruins of Ta Prohm and Yeay Peau are beautifully preserved 12th-century temples built under Jayavarman VII.",
+    "price_range": null
+  },
+  {
+    "name": "Koki Beach",
+    "category": "beach",
+    "location": "Phnom Penh (9 miles east)",
+    "description": "Romantic picnic spot on a tributary of the Mekong, popular with young Khmers on weekends. Features clean sands, stilted thatched huts, and calm setting. Inexpensive boat trips available along the river.",
+    "price_range": "$"
+  },
+  {
+    "name": "Koh Dach (Silk Island)",
+    "category": "island",
+    "location": "Phnom Penh (4 miles north)",
+    "description": "Mekong island with a network of quiet lanes through peanut fields and friendly villages. Traditional silk-making thrives here with opportunities to see all stages of the process. Sandy beach with rustic shacks.",
+    "price_range": null
+  },
+  {
+    "name": "FCC (Foreign Correspondents' Club)",
+    "category": "restaurant",
+    "location": "Phnom Penh (363 Sisowath Quay)",
+    "description": "Legendary terrace bar on the Phnom Penh riverfront offering cool breezes and an ambience redolent of a Graham Greene novel. One of the city's most iconic drinking spots.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Elephant Bar",
+    "category": "restaurant",
+    "location": "Phnom Penh (Raffles Hotel Le Royal)",
+    "description": "Sophisticated hotel bar oozing vintage Indochina style at Raffles Le Royal. Serves some of the best cocktails in the city in a beautifully restored Colonial setting.",
+    "price_range": "$$$"
+  },
+  {
+    "name": "Prasat Preah Vihear",
+    "category": "temple",
+    "location": "Preah Vihear Province (Dangkrek Mountains)",
+    "description": "UNESCO World Heritage Site set high on a cliff with breathtaking views across the lush green plains of Cambodia and Thailand. Built during the 10th-12th centuries, dedicated to Shiva. The most spectacularly located temple in the region.",
+    "price_range": null
+  },
+  {
+    "name": "Battambang",
+    "category": "neighborhood",
+    "location": "Battambang Province",
+    "description": "Cambodia's second largest city with the feel of a laid-back country town. Riverfront lined with French Colonial shophouses and villas, lively gallery scene, and fascinating outlying temples. Gateway to bamboo train rides and Phnom Sampeau.",
+    "price_range": null
+  },
+  {
+    "name": "Battambang Provincial Museum",
+    "category": "museum",
+    "location": "Battambang",
+    "description": "Set in a pretty temple-style building housing an eclectic collection of Angkorian and pre-Angkorian statuary. Features seated Buddhas, many-headed naga serpents, pottery, and traditional musical instruments.",
+    "price_range": null
+  },
+  {
+    "name": "Psar Nat Market",
+    "category": "market",
+    "location": "Battambang",
+    "description": "Striking Art Deco building designed in 1936 by Jean Desbois. Filled with diverse stalls from jewelry to barbershops to fruit sellers, with bold white clocktowers as landmarks.",
+    "price_range": null
+  },
+  {
+    "name": "Phnom Sampeau",
+    "category": "viewpoint",
+    "location": "Battambang (7 miles southwest)",
+    "description": "Craggy hill offering superb views over surrounding countryside with dark Khmer Rouge history at its Killing Caves. Home to a golden Reclining Buddha and temple-crowned summit. Famous for thousands of bats emerging at dusk.",
+    "price_range": null
+  },
+  {
+    "name": "Wat Ek Phnom",
+    "category": "temple",
+    "location": "Battambang (5 miles north)",
+    "description": "11th-century Angkorian temple with finely carved prasats in a partially collapsed but atmospheric state. Surrounded by dense forest, lush rice fields, and villages where rice paper is made.",
+    "price_range": null
+  },
+  {
+    "name": "Wat Banan",
+    "category": "temple",
+    "location": "Battambang Province (17 miles south of Battambang)",
+    "description": "Mountaintop temple on Phnom Banan reached by 358 steps flanked by naga balustrades. Reminiscent of Angkor Wat in layout with five 11th-century prasats. Views are some of the best in the province; three caves accessible below.",
+    "price_range": null
+  },
+  {
+    "name": "Bamboo Train (Norry)",
+    "category": "attraction",
+    "location": "Battambang (near Wat Banan)",
+    "description": "Short stretch of Colonial-era track near Wat Banan where tourists ride bamboo platform trains powered by motorcycle engines. The original local transport solution has been recreated for visitors.",
+    "price_range": "$"
+  },
+  {
+    "name": "Kamping Poy (Killing Dam)",
+    "category": "attraction",
+    "location": "Battambang (17 miles west)",
+    "description": "Khmer Rouge-era dam now covered with lotus flowers and used as a picnic spot. Boat hire available to the middle of the lake. Historical site with sobering context and scenic lotus-covered reservoir.",
+    "price_range": null
+  },
+  {
+    "name": "Banteay Chhmer",
+    "category": "temple",
+    "location": "Northern Cambodia (80 miles north of Battambang)",
+    "description": "One of the largest and most mysterious temple complexes of the Angkor period, built under Jayavarman VII. Features enigmatic Avalokitesvara faces and intricately carved bas-reliefs. Rarely overrun with visitors — a true off-the-beaten-track experience.",
+    "price_range": null
+  },
+  {
+    "name": "Ang Trapeng Thmor Reserve",
+    "category": "national-park",
+    "location": "Northwestern Cambodia (62 miles northwest of Siem Reap)",
+    "description": "Wetland bird sanctuary spanning 19 sq miles, declared a Sarus Crane Reserve by royal decree in 2000. Home to some 300 sarus cranes and 200+ other bird species including 18 globally threatened. Also has large fruit bats and Eld's deer.",
+    "price_range": null
+  },
+  {
+    "name": "Koh Ker",
+    "category": "temple",
+    "location": "Preah Vihear Province (81 miles northeast of Siem Reap)",
+    "description": "Hidden temple complex with 100+ temples including the massive 131-ft seven-tiered Prasat Thom pyramid. Built during King Jayavarman IV's reign when the capital briefly moved here. Offers dramatic views of the Kulen and Dangkrek mountains.",
+    "price_range": null
+  },
+  {
+    "name": "Sambor Prei Kuk",
+    "category": "temple",
+    "location": "Kompong Thom Province (19 miles northeast of Kompong Thom)",
+    "description": "7th-century pre-Angkorian temple complex, capital of ancient Isanapura. Three main groups spread across semi-cleared jungle featuring unique octagon-shaped prasats with intricate carvings. Pioneered new art forms 150 years before Angkor.",
+    "price_range": null
+  },
+  {
+    "name": "Phnom Santuk",
+    "category": "temple",
+    "location": "Kompong Thom Province (11 miles east of Kompong Thom)",
+    "description": "Most sacred mountain in Kompong Thom, rising 679 ft above paddy fields. Approached via 809 steps with brightly colored statues. Features reclining Buddhas carved into rock face, small caves, and an active monastery.",
+    "price_range": null
+  },
+  {
+    "name": "Santuk Silk Farm",
+    "category": "attraction",
+    "location": "Kompong Thom Province",
+    "description": "Working silk farm where visitors can see silkworms from egg to cocoon to finished scarves (kramas). Local girls spin and weave the silk. Lunches can be arranged ahead of time.",
+    "price_range": "$"
+  },
+  {
+    "name": "Kompong Cham",
+    "category": "neighborhood",
+    "location": "Kompong Cham Province",
+    "description": "Cambodia's third largest city with small-town appeal on the Mekong. Features run-down French Colonial buildings, wide boulevards, statue-dotted squares, and a riverside promenade. Historic Cham community roots.",
+    "price_range": null
+  },
+  {
+    "name": "Kratie",
+    "category": "neighborhood",
+    "location": "Kratie Province",
+    "description": "Sleepy Mekong town renowned for beautiful sunsets and Irrawaddy dolphin sightings at Kampie, 9 miles north. Features dilapidated Indochinese villas, thriving local market, and easy riverside atmosphere.",
+    "price_range": null
+  },
+  {
+    "name": "Koh Trong Island",
+    "category": "island",
+    "location": "Kratie Province",
+    "description": "Sandbar island in the middle of the Mekong just across from Kratie. Features a floating village, old stupa, the rare Mekong mud turtle, and a network of quiet lanes through rural Cambodia. Reached by local ferry.",
+    "price_range": null
+  },
+  {
+    "name": "Kampie Dolphin Watching",
+    "category": "attraction",
+    "location": "Kratie Province (9 miles north of Kratie)",
+    "description": "Village on the Mekong where boat tours depart to view the endangered Irrawaddy dolphins. Can also be reached by kayak. Route follows a beautiful riverside stretch past stilted houses of rural families.",
+    "price_range": "$"
+  },
+  {
+    "name": "Stung Treng",
+    "category": "neighborhood",
+    "location": "Stung Treng Province",
+    "description": "Town at the confluence of the Mekong and San rivers, formerly a Lao-French outpost. Gateway to the Mekong Discovery Trail, Chenla period ruins of Prasat Preah Ko, and river dolphin watching at Anlong Cheuteal.",
+    "price_range": null
+  },
+  {
+    "name": "Mekong Discovery Trail",
+    "category": "scenic-route",
+    "location": "Stung Treng to Kratie",
+    "description": "Network of hiking and biking routes through rural countryside between Stung Treng and Kratie. Includes homestays in villages and guided mountain bike tours organized from Kratie and Stung Treng.",
+    "price_range": "$"
+  },
+  {
+    "name": "Ban Lung",
+    "category": "neighborhood",
+    "location": "Ratanakiri Province",
+    "description": "Provincial capital of the Wild East, known for red-dust streets and gateway access to waterfalls, crater lakes, animist cemeteries, and ethnic villages. Best visited November to February. Base for Virachey National Park treks.",
+    "price_range": null
+  },
+  {
+    "name": "Yaek Lom Lake",
+    "category": "attraction",
+    "location": "Ratanakiri Province (3 miles east of Ban Lung)",
+    "description": "Volcanic bottle-green crater lake formed 700,000 years ago, forming a near-perfect circle ringed by thick jungle. Sacred to local Tompuon tribe. Peaceful with morning swims and wooden jetties. An easy hour's walk around.",
+    "price_range": "$"
+  },
+  {
+    "name": "Virachey National Park",
+    "category": "national-park",
+    "location": "Ratanakiri Province (31 miles north of Ban Lung)",
+    "description": "Wild park in Cambodia's farthest northeast corner offering two-day treks through dense jungle. Home to rare wildlife and accessible from Ban Lung with guides organized through local guesthouses.",
+    "price_range": null
+  },
+  {
+    "name": "Sen Monorom",
+    "category": "neighborhood",
+    "location": "Mondulkiri Province",
+    "description": "Capital of Mondulkiri, called the Switzerland of Cambodia for its grassy hills and two large lakes. Gateway for elephant encounters at the Elephant Valley Project, jungle treks, and Bonsraa Waterfall. Home to Phnong villages.",
+    "price_range": null
+  },
+  {
+    "name": "Elephant Valley Project",
+    "category": "attraction",
+    "location": "Mondulkiri Province (Sen Monorom)",
+    "description": "Excellent ethical elephant sanctuary where former working elephants are free to roam. Provides one- and two-day experiences allowing visitors to learn about elephants in a natural setting.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Bonsraa Waterfall",
+    "category": "waterfall",
+    "location": "Mondulkiri Province (22 miles east of Sen Monorom)",
+    "description": "Cambodia's most famous and dramatic double-tiered cascade plunging 115 ft into dense jungle over basalt lava. Upper tier is 33 ft wide; lower tier has an 82-ft drop. Near the Vietnamese border.",
+    "price_range": "$"
+  },
+  {
+    "name": "Sihanoukville",
+    "category": "neighborhood",
+    "location": "Preah Sihanouk Province",
+    "description": "Cambodia's main beach resort with stunning white-sand beaches and azure waters. Spread across three districts with a large port, international investment, excellent restaurants, bars, and upscale hotels.",
+    "price_range": null
+  },
+  {
+    "name": "Victory Beach",
+    "category": "beach",
+    "location": "Sihanoukville",
+    "description": "Pretty white-sand bay below Victory Hill, 984 ft long with western orientation perfect for sunsets. Southern end also known as Lamherkay Beach. Nearby late-night venues include casinos.",
+    "price_range": null
+  },
+  {
+    "name": "Independence Beach",
+    "category": "beach",
+    "location": "Sihanoukville",
+    "description": "Lovely tropical bay named after the 1960s-era Independence Hotel. Mostly privately owned with fine pale sand and clear water. Small southern section is open to all.",
+    "price_range": null
+  },
+  {
+    "name": "Sokha Beach",
+    "category": "beach",
+    "location": "Sihanoukville",
+    "description": "Crescent-shaped 1-mile stretch of shimmering white sand with surreal turquoise sea. Officially owned by the Sokha Beach Resort. Entrance fee includes use of resort's pool.",
+    "price_range": "$"
+  },
+  {
+    "name": "Occheuteal Beach",
+    "category": "beach",
+    "location": "Sihanoukville",
+    "description": "Main tourist hotspot in Sihanoukville, closest to the hotel strip. Northern end has a strip of bar-restaurants and watersports companies. The small Serendipity Beach cove at the north is the most pleasant part.",
+    "price_range": null
+  },
+  {
+    "name": "Otres Beach",
+    "category": "beach",
+    "location": "Sihanoukville (3.5 miles southeast of town)",
+    "description": "Wonderful 2-mile golden stretch of sand lined with graceful casuarina trees, still largely pristine despite developer interest. Sun loungers available in exchange for a drink. Small resorts offer reasonably priced lodgings.",
+    "price_range": "$"
+  },
+  {
+    "name": "Prek Treng Beach",
+    "category": "beach",
+    "location": "Sihanoukville (6 miles northwest of town)",
+    "description": "Fairly deserted, long thin crescent of sand with shallow blue water north of the port. No facilities — visitors should bring their own drinks and snacks. Narrow at high tide with some rocky shoreline.",
+    "price_range": null
+  },
+  {
+    "name": "Koh Rong",
+    "category": "island",
+    "location": "Preah Sihanouk Province (19 miles from Sihanoukville)",
+    "description": "Largest island in the group, with a beach party scene at Koh Tuch village and expansive Long Beach with sugary white sand on the western coast. Forested interior teems with birdlife. Plenty of quiet corners away from crowds.",
+    "price_range": null
+  },
+  {
+    "name": "Koh Rong Samloem",
+    "category": "island",
+    "location": "Preah Sihanouk Province (15 miles from Sihanoukville)",
+    "description": "Vision of tropical paradise with white-sand beaches, clear turquoise waters, and excellent snorkeling. Much more sedate than Koh Rong. Main accommodation center at Saracen Bay. Western coast has pristine Sunset Beach and Lazy Beach.",
+    "price_range": null
+  },
+  {
+    "name": "Koh Russei (Bamboo Island)",
+    "category": "island",
+    "location": "Preah Sihanouk Province (10 miles from Sihanoukville)",
+    "description": "Tiny island also known as Bamboo Island, just a short speedboat hop from Sihanoukville. Pristine white beaches and good offshore snorkeling. Being developed with low-key resorts that aim to retain paradise atmosphere.",
+    "price_range": null
+  },
+  {
+    "name": "Koh Ta Kiev",
+    "category": "island",
+    "location": "Preah Sihanouk Province (12 miles from Sihanoukville)",
+    "description": "Off the coast of Ream National Park, attracting far fewer visitors than bigger islands. Clean beaches, well-preserved reefs for snorkeling, and hiking trails through forest inland. Still uncrowded.",
+    "price_range": null
+  },
+  {
+    "name": "Koh Thmei",
+    "category": "island",
+    "location": "Ream National Park (19 miles from Sihanoukville)",
+    "description": "Low-lying, thickly forested island within Ream National Park, separated from mainland by a narrow strait. No villages; inhabited mainly by birds. Basic accommodation available. Off-the-beaten-track experience.",
+    "price_range": "$"
+  },
+  {
+    "name": "Koh S'dach Archipelago",
+    "category": "island",
+    "location": "Koh Kong Province (off Botum Sakor National Park)",
+    "description": "12-island archipelago in blue seas off Botum Sakor. Main island Koh S'dach has a fishing community and small resort. Koh Totang nearby is popular for snorkeling with eco-resort Nomads Land.",
+    "price_range": "$"
+  },
+  {
+    "name": "Koh Tang",
+    "category": "dive-site",
+    "location": "Preah Sihanouk Province (offshore)",
+    "description": "Isolated island described as the ultimate diving destination. Excellent underwater visibility and rich marine life. Remote and rarely visited, requiring advance planning to access.",
+    "price_range": null
+  },
+  {
+    "name": "Ream National Park",
+    "category": "national-park",
+    "location": "Preah Sihanouk Province (12 miles southeast of Sihanoukville)",
+    "description": "82 sq miles of coastal land encompassing white-sand beaches, mangrove forests, and the Prek Toeuk Sap Estuary. Home to 150+ bird species and sun bears, deer, and other wildlife. Boat trips explore the river through lush mangroves.",
+    "price_range": null
+  },
+  {
+    "name": "Kbal Chhay Cascades",
+    "category": "waterfall",
+    "location": "Preah Sihanouk Province (11 miles north of Sihanoukville)",
+    "description": "Popular falls offering refreshing dips with rocky ledges and sandy coves for sunbathing. Featured in the Cambodian movie Chao Pos Keng Kong. Best water flow after rainy season; facilities include picnic platforms.",
+    "price_range": "$"
+  },
+  {
+    "name": "Kirirom National Park",
+    "category": "national-park",
+    "location": "Koh Kong/Kampong Speu Province (68 miles northeast of Sihanoukville)",
+    "description": "Remote plateau national park at 2,296 ft elevation with extensive pine forests and temperate climate. Ranger-guided walks to End of the World Mountain with spellbinding views of Elephant and Cardamom ranges. Ox-cart rides and waterfall hikes.",
+    "price_range": "$"
+  },
+  {
+    "name": "Cardamom Mountains",
+    "category": "national-park",
+    "location": "Koh Kong Province",
+    "description": "Largest wilderness in mainland Southeast Asia covering 3,900 sq miles. Home to elephants, tigers, Siamese crocodile, and 1,400 bird species. Ecotourism at Chi Phat village offers mountain biking, hiking, and birdwatching.",
+    "price_range": null
+  },
+  {
+    "name": "Koh Kong",
+    "category": "neighborhood",
+    "location": "Koh Kong Province",
+    "description": "Laidback border town and ecotourism base near Thailand. Trips up jungle-fringed rivers, mangrove forests, and Koh Por Waterfall accessible from here. Starting point for Cardamom Mountains explorations.",
+    "price_range": null
+  },
+  {
+    "name": "Tatai Waterfalls",
+    "category": "waterfall",
+    "location": "Koh Kong Province (12 miles east of Koh Kong)",
+    "description": "Picturesque falls on the Tatai River amid lush jungle. Powerful rapids in rainy season; rocky pools for swimming in dry season. Accessible by kayak, hiking trail, or boat. Two excellent ecolodges nearby.",
+    "price_range": "$"
+  },
+  {
+    "name": "Peam Krasaop Nature Reserve",
+    "category": "national-park",
+    "location": "Koh Kong Province (4 miles south of Koh Kong)",
+    "description": "One of the finest mangrove environments in Southeast Asia covering 93+ sq miles. Concrete walkways thread through mangrove thickets. 49-ft lookout tower at Boeng Kayak. Boat trips into Koh Kong Bay with possible Irrawaddy dolphin sightings.",
+    "price_range": "$"
+  },
+  {
+    "name": "Koh Kong Island",
+    "category": "island",
+    "location": "Koh Kong Province (16 miles south of Koh Kong)",
+    "description": "Tropical paradise with seven perfect beaches including Beach Three, backed by a lovely lagoon. Pristine waters with great snorkeling visibility. Sea turtles nest here. Blissfully peaceful with only wind, waves, and birdsong.",
+    "price_range": null
+  },
+  {
+    "name": "Botum Sakor National Park",
+    "category": "national-park",
+    "location": "Koh Kong Province (63 miles south of Koh Kong)",
+    "description": "Coastal national park with rainforests, grasslands, and mangroves. Home to elephants, fishing cats, sun bears, leopards, and pileated gibbons. Boat trips through mangroves teeming with mud crabs and kingfishers.",
+    "price_range": null
+  },
+  {
+    "name": "Kampot",
+    "category": "neighborhood",
+    "location": "Kampot Province",
+    "description": "Most atmospheric town in Cambodia with sultry, unhurried air and fine cafés. Riverside promenade is a delight at sunset. Old French buildings with louvered windows and fine balconies. Emerging kitesurfing and rock climbing hub.",
+    "price_range": null
+  },
+  {
+    "name": "Bokor National Park",
+    "category": "national-park",
+    "location": "Kampot Province (26 miles north of Kampot)",
+    "description": "610 sq miles of rainforest with the atmospheric Bokor Hill Station at 3,543 ft elevation. Features Colonial-era ruins including an old hotel, casino, Catholic church, and the Black Palace. Stunning Gulf of Thailand views on clear days.",
+    "price_range": null
+  },
+  {
+    "name": "Bokor Hill Station",
+    "category": "historical",
+    "location": "Kampot Province (Bokor National Park)",
+    "description": "Atmospheric abandoned-then-renovated 1920s Colonial resort on Phnom Bokor. Features ruins of a four-story hotel, casino, Catholic church, and Black Palace (former royal residence). Often wreathed in chilly mist.",
+    "price_range": null
+  },
+  {
+    "name": "Popokvil Waterfall",
+    "category": "waterfall",
+    "location": "Kampot Province (Bokor National Park)",
+    "description": "Pretty two-tiered waterfall 3 miles northeast of Bokor Hill Station, with tiers separated by a shallow pool. Swirling mist and cool air make this a pleasant spot. Included in most organized tours to the park.",
+    "price_range": null
+  },
+  {
+    "name": "Tek Chhouu Falls",
+    "category": "waterfall",
+    "location": "Kampot Province (5 miles northeast of Kampot)",
+    "description": "Series of rapids best visited after rainy season, popular with local picnickers. Natural pools for swimming and rocky shelves for sunbathing. Open-air cafés on site. Path to nearby Wat Ey Sey pagoda.",
+    "price_range": "$"
+  },
+  {
+    "name": "Kampot Traditional Music School",
+    "category": "attraction",
+    "location": "Kampot",
+    "description": "NGO caring for disabled and orphaned children while preserving traditional Cambodian arts. Performances Thursday and Friday afternoons. Working to revive music and art nearly annihilated under the Khmer Rouge.",
+    "price_range": null
+  },
+  {
+    "name": "Kampot Provincial Museum",
+    "category": "museum",
+    "location": "Kampot",
+    "description": "Well-designed museum in the restored former governor's Colonial-era mansion. Guides visitors through the cultural and historical background of the Kampot region with vintage photographs and pre-Angkorian artifacts.",
+    "price_range": null
+  },
+  {
+    "name": "Phnom Chhnork",
+    "category": "temple",
+    "location": "Kampot Province (5 miles northeast of Kampot)",
+    "description": "Renowned cave-temple on a small hill with a 7th-century Funan brick temple dedicated to Shiva inside. Reached by ascending stone steps through a cave. An atmospheric and unusual Funan-era site.",
+    "price_range": "$"
+  },
+  {
+    "name": "Phnom Sorsia",
+    "category": "temple",
+    "location": "Kampot Province (11 miles east of Kampot)",
+    "description": "Religious hill complex with a vividly painted Buddhist temple and karst caves. Features White Elephant Cave with an elephant's head stalagmite, a Bat Cave filled with thousands of bats, and a stupa summit with scenic views.",
+    "price_range": null
+  },
+  {
+    "name": "Kep",
+    "category": "neighborhood",
+    "location": "Kep Province",
+    "description": "Former French Indochina resort for the wealthy, now Cambodia's most successful micro-resort. Charred Modernist villas from the Colonial era are the best-known attraction. Famous for Kep pepper crab from the Crab Market.",
+    "price_range": null
+  },
+  {
+    "name": "Kep Beach",
+    "category": "beach",
+    "location": "Kep Province",
+    "description": "About 1 mile long with imported yellow sand, extremely shallow and safe for children. Nearby Coconut Beach is popular with locals. The Kep Thmey Beach is an emerging kitesurfing spot.",
+    "price_range": null
+  },
+  {
+    "name": "Crab Market",
+    "category": "restaurant",
+    "location": "Kep Province",
+    "description": "Strip of seafood restaurants north of Kep town serving the region's most renowned dish: spicy Kep pepper crab. The pepper itself is grown on nearby farms where visitors can also buy the famous pungent Kep peppercorn.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Kep National Park",
+    "category": "national-park",
+    "location": "Kep Province (1 mile northwest of Kep)",
+    "description": "One of Cambodia's smallest protected preserves on the hilltop behind Kep town. 5-mile loop trail through evergreen forest passing Sunset Rock with fine views over the sea to Koh Tonsay. Takes about 3 hours to hike.",
+    "price_range": "$"
+  },
+  {
+    "name": "Koh Tonsay (Rabbit Island)",
+    "category": "island",
+    "location": "Kep Province (4 miles south of Kep)",
+    "description": "Beautiful wooded island with a lovely sheltered beach of golden sand. Inhabited by 200 fisherfolk. Six bungalow operations offer simple wood-and-thatch huts. Can walk around the entire island in a couple of hours.",
+    "price_range": "$"
+  },
+  {
+    "name": "Takeo",
+    "category": "neighborhood",
+    "location": "Takeo Province",
+    "description": "Provincial capital on the fringe of a vast flood plain and wetland area. Gateway to the Phnom Da temple and Angkor Borei archaeological site. Known for bong khorng, giant prawns fried with garlic and lemon juice.",
+    "price_range": null
+  },
+  {
+    "name": "Angkor Borei",
+    "category": "historical",
+    "location": "Takeo Province (13 miles east of Takeo)",
+    "description": "One of the oldest pre-Angkorian sites in Cambodia, once the capital of the ancient Funan kingdom. The Takeo Archaeological Museum houses Funan ceramics dating back 2,000 years, lingas, and 6th-century Buddha statues.",
+    "price_range": null
+  },
+  {
+    "name": "Phnom Da",
+    "category": "temple",
+    "location": "Takeo Province (near Angkor Borei)",
+    "description": "Exquisite partially ruined temple on an isolated hill with exceptional views over paddy fields to Vietnam. Red-brick foundation dates from AD 514. Reached by 142 steps with intricate carvings and bas-reliefs of nagas.",
+    "price_range": null
+  },
+  {
+    "name": "Sisowath Quay Sunset Cruise",
+    "category": "attraction",
+    "location": "Phnom Penh",
+    "description": "Evening river cruises from the tourist boat dock on Sisowath Quay, lasting one to two hours with sunset views. Some include dinner and drinks. Private boats can be hired north of the main dock.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Bassac Lane",
+    "category": "neighborhood",
+    "location": "Phnom Penh",
+    "description": "Hipster bar strip in southern Phnom Penh with a lively after-dark scene. Popular with expats and younger travelers. One of the city's emerging nightlife neighborhoods.",
+    "price_range": null
+  },
+  {
+    "name": "Shinta Mani Hotel",
+    "category": "hotel",
+    "location": "Siem Reap",
+    "description": "Supremely stylish boutique hotel just a stone's throw from the heart of Siem Reap. Has excellent responsible tourism credentials. Junction of Oum Khum and 14th Street.",
+    "price_range": "$$$"
+  },
+  {
+    "name": "Viroth's Hotel",
+    "category": "hotel",
+    "location": "Siem Reap",
+    "description": "Greenery-bedecked boutique hotel with quality spa treatments and cool contemporary rooms overlooking a swimming pool. Good value mid-range option in central Siem Reap.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Sahaa Beach Resort",
+    "category": "hotel",
+    "location": "Sihanoukville (Otres Beach)",
+    "description": "Upscale resort close to Otres Beach with a great restaurant and trendy minimalist bungalows arranged around a handsome outdoor pool.",
+    "price_range": "$$$"
+  },
+  {
+    "name": "Knai Bang Chatt",
+    "category": "hotel",
+    "location": "Kep Province",
+    "description": "Striking modernist villas at an upscale resort standing in lush grounds right by the seaside. One of the most design-forward properties on the Cambodian coast.",
+    "price_range": "$$$"
+  },
+  {
+    "name": "Tara Lodge",
+    "category": "hotel",
+    "location": "Kep Province",
+    "description": "Tranquil resort with spacious two-story bungalows nestled in greenery around a pretty swimming pool. Serves excellent food. Mid-range option near Kep's beach.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Nomads Land",
+    "category": "hotel",
+    "location": "Koh Totang (Koh Kong Province)",
+    "description": "Lovely eco-resort on tiny Koh Totang where a handful of beach huts occupy a private bay. The wry name sets the tone for a true island castaway experience.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Lazy Beach Resort",
+    "category": "hotel",
+    "location": "Koh Rong Samloem",
+    "description": "Bungalows standing in isolation on one of the prettiest beaches on the island. Designed to fuel castaway fantasies on the west coast of Koh Rong Samloem.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Cardamom Tented Camp",
+    "category": "hotel",
+    "location": "Koh Kong Province (Trapeang Rung)",
+    "description": "Glamping resort combining wilderness experiences such as kayaking and trekking with comfortable surroundings. Multi-night packages only. Deep in the Cardamom Mountains.",
+    "price_range": "$$$"
+  },
+  {
+    "name": "Sambor Village Hotel",
+    "category": "hotel",
+    "location": "Kompong Thom",
+    "description": "Charming riverside boutique hotel with verdant grounds and airy bungalows offering a dash of boutique sophistication in Kompong Thom.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Nature Lodge",
+    "category": "hotel",
+    "location": "Sen Monorom (Mondulkiri)",
+    "description": "Rustic cabins, hammocks, and treehouses at a fantastic budget resort in peaceful rural surroundings. Great base for Mondulkiri nature activities.",
+    "price_range": "$"
+  },
+  {
+    "name": "Preah Rumkel Village Homestay",
+    "category": "attraction",
+    "location": "Stung Treng Province (near Lao border)",
+    "description": "Impressive homestay program run by a local NGO near the Lao border. Guests lodge with local families; activities include hiking, waterfall swimming, and dolphin-spotting at nearby Anlong Cheuteal.",
+    "price_range": "$"
+  },
+  {
+    "name": "Kep Pepper Farms",
+    "category": "attraction",
+    "location": "Kep Province",
+    "description": "Working pepper farms where visitors can see the vine-like pepper plants and buy the famous pungent Kep peppercorn. Red, green, and black varieties available. The region's peppercorn is internationally renowned.",
+    "price_range": null
+  },
+  {
+    "name": "Choob Sculptors Village",
+    "category": "attraction",
+    "location": "Siem Reap Province (55 miles west of Siem Reap, near Thai border)",
+    "description": "Village celebrated throughout Cambodia for roadside sculptors crafting intricate sandstone statues. Often commissioned by temples for elaborate works taking months to complete. Great place to buy miniature apsaras and Buddha statues.",
+    "price_range": null
+  },
+  {
+    "name": "Kep Thmey Beach",
+    "category": "beach",
+    "location": "Kep Province",
+    "description": "Emerging kitesurfing destination on the Gulf of Thailand with reliable sea breezes. Good for both experts and beginners, with several operators running courses.",
+    "price_range": null
+  }
+]

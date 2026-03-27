@@ -1,0 +1,1108 @@
+[
+  {
+    "name": "Pura Luhur Uluwatu",
+    "category": "temple",
+    "location": "Bukit Peninsula, South Bali",
+    "description": "An 11th-century sea temple perched dramatically on a cliff top at Bali's extreme southwesterly tip, one of a series of sea temples dedicated to the guardian spirits of the ocean. Famous for Kecak dance performances at sunset daily.",
+    "price_range": null
+  },
+  {
+    "name": "Kuta Beach",
+    "category": "beach",
+    "location": "Kuta, South Bali",
+    "description": "A flat, sandy beach stretching over 3 km, popular with surfers and swimmers. Surfboards can be rented and it's a good place for novice surfers, though rip tides are present.",
+    "price_range": null
+  },
+  {
+    "name": "Legian Beach",
+    "category": "beach",
+    "location": "Legian, South Bali",
+    "description": "A lovely stretch of white sand extending north from Kuta Beach with a slightly more relaxed ambience and family-friendly accommodation options close to the beach.",
+    "price_range": null
+  },
+  {
+    "name": "Seminyak Beach",
+    "category": "beach",
+    "location": "Seminyak, South Bali",
+    "description": "A popular beach north of Kuta and Legian known for stunning sunsets, beach clubs, and a vibrant bar culture. Near Pura Petitenget temple, a mystically charged sea temple.",
+    "price_range": null
+  },
+  {
+    "name": "Sanur Beach",
+    "category": "beach",
+    "location": "Sanur, South Bali",
+    "description": "Bali's longest-established resort beach with calm, protected waters good for swimming and snorkelling. Features a 5-km paved promenade and is a departure point for boats to Nusa Lembongan and Nusa Penida.",
+    "price_range": null
+  },
+  {
+    "name": "Jimbaran Beach",
+    "category": "beach",
+    "location": "Jimbaran, South Bali",
+    "description": "A beautiful arc of white sand in a protected bay offering spectacular sunset views and famous for its dozens of thatch-roofed seafood cafés where diners choose fresh seafood grilled over coconut husks.",
+    "price_range": "$"
+  },
+  {
+    "name": "Padang Padang Beach",
+    "category": "beach",
+    "location": "Bukit Peninsula, South Bali",
+    "description": "Locally known as Pantai Labuan Sait, this enchanting beach is nestled into lava rocks with a long stretch of golden sand. Accessed via stairs through a cave crevice and made famous by the movie Eat Pray Love.",
+    "price_range": null
+  },
+  {
+    "name": "Bingin Beach",
+    "category": "beach",
+    "location": "Bukit Peninsula, South Bali",
+    "description": "A stunning white-sand beach with pristine turquoise water reached via hundreds of steep steps down cliffs. Known for exceptional surf sets and rustic warungs with cliffside views.",
+    "price_range": null
+  },
+  {
+    "name": "Nyang Nyang Beach",
+    "category": "beach",
+    "location": "Bukit Peninsula, South Bali",
+    "description": "A gorgeous, pristine white-sand beach accessible via a descent of 535 steps offering great seclusion. One of the most secluded beaches on the Bukit Peninsula.",
+    "price_range": null
+  },
+  {
+    "name": "Green Bowl Beach",
+    "category": "beach",
+    "location": "Ungasan, South Bali",
+    "description": "A secluded beach reached via a 300-step descent. At low tide the calm, clear waters allow for great snorkelling, while the surf waves break just beyond a natural reef barrier.",
+    "price_range": null
+  },
+  {
+    "name": "Suluban Beach",
+    "category": "beach",
+    "location": "Uluwatu, South Bali",
+    "description": "A beautiful beach characterized by luminescent aquamarine water surrounded by limestone caves and cliffs. Accessed via a steep concrete staircase through a narrow crag; best visited at low tide for cave exploration.",
+    "price_range": null
+  },
+  {
+    "name": "Dream Beach",
+    "category": "beach",
+    "location": "Nusa Lembongan",
+    "description": "A gorgeous, secluded half-moon of powdery white sand backed by mangroves on the island of Nusa Lembongan. Restaurant, beach club and hut-style accommodation perch on the cliff above this pandanus-fringed bay.",
+    "price_range": null
+  },
+  {
+    "name": "Virgin Beach (Pasir Putih)",
+    "category": "beach",
+    "location": "Candidasa, East Bali",
+    "description": "A 500-metre stretch of idyllic white sand fringed with coconut palms near Candidasa, flanked by green headlands and a sheer cliff. Accessible by car or by traditional jukung fishing boat from the sea.",
+    "price_range": null
+  },
+  {
+    "name": "Kelingking Beach",
+    "category": "beach",
+    "location": "Nusa Penida",
+    "description": "Nusa Penida's most Instagrammed beach — a secluded golden-sand haven surrounded by turquoise waters at the bottom of a lofty cliff. Reaching the beach requires a 400-m hike down a perilously steep narrow cliff-side track.",
+    "price_range": null
+  },
+  {
+    "name": "Atuh Beach",
+    "category": "beach",
+    "location": "Nusa Penida",
+    "description": "A blissful, hidden crescent of white sand on the northeast coast of Nusa Penida, accessible via a steep stairway or narrow tracks along a rugged cliff face. Offers café shacks, sunbeds and umbrellas.",
+    "price_range": null
+  },
+  {
+    "name": "Pink Beach (Pantai Tangsi)",
+    "category": "beach",
+    "location": "Southeast Lombok",
+    "description": "An untouched spectacular beach in Southeast Lombok whose pinkish hue comes from fragments of red coral mixed with the sand. Spectacularly unspoiled by mass tourism.",
+    "price_range": null
+  },
+  {
+    "name": "Kuta Beach",
+    "category": "beach",
+    "location": "Kuta, Lombok",
+    "description": "A picture-postcard white-sand beach in south Lombok famous for world-class surf breaks and the glorious crescent-shaped bay. Very different from its Bali namesake with windswept golden-sand bays separated by headlands.",
+    "price_range": null
+  },
+  {
+    "name": "Tanjung Aan Beach",
+    "category": "beach",
+    "location": "South Lombok",
+    "description": "Almost impossibly beautiful white-powder-sand beach encompassing two bays (Aan and Pedau) famous for surf breaks. When tide is out the bay turns into shallow pools of turquoise water; good for swimming and snorkelling.",
+    "price_range": null
+  },
+  {
+    "name": "Mawun Beach",
+    "category": "beach",
+    "location": "South Lombok",
+    "description": "A horseshoe-shaped crescent of white sand in a perfect half-moon bay sheltered by two massive headlands. One of the most picturesque beaches in south Lombok with calm turquoise waters popular for swimming.",
+    "price_range": null
+  },
+  {
+    "name": "Selong Belanak Beach",
+    "category": "beach",
+    "location": "South Lombok",
+    "description": "A tranquil bay with a fishing settlement and tourist facilities. Gentle waves make it ideal for beginner surfers, while experienced surfers tackle the fast waves at nearby Maui beach.",
+    "price_range": null
+  },
+  {
+    "name": "Medewi Beach",
+    "category": "beach",
+    "location": "West Bali",
+    "description": "A beautiful rocky black-sand beach popular with surfers, featuring long rolling breakers up to 7m high. Tends to be quieter than other surf hotspots due to its remote location.",
+    "price_range": null
+  },
+  {
+    "name": "Pantai Gondol",
+    "category": "beach",
+    "location": "North Bali",
+    "description": "A beautiful, serene white-sand beach at the foot of a small promontory with stunning coral — a good uncrowded spot for snorkelling and diving.",
+    "price_range": null
+  },
+  {
+    "name": "Taman Nasional Bali Barat (West Bali National Park)",
+    "category": "national-park",
+    "location": "West Bali",
+    "description": "A spectacular wildlife reserve occupying the far west of Bali, established by the Dutch in 1941. Home to over 200 plant species and 300 animal and bird species including the rare Bali starling. Visitors can hike rainforests, explore savannas, mangrove swamps, and snorkel around Menjangan Island.",
+    "price_range": null
+  },
+  {
+    "name": "Taman Nasional Gunung Rinjani",
+    "category": "national-park",
+    "location": "Lombok",
+    "description": "The national park surrounding Gunung Rinjani, Indonesia's second-tallest volcano at 3,726m. Contains the stunning Segara Anak crater lake, Aik Kalak hot springs and the active cone of Gunung Baru. Sacred to both Hindus and Sasaks.",
+    "price_range": null
+  },
+  {
+    "name": "Besakih Temple Complex",
+    "category": "temple",
+    "location": "Mount Agung, East Bali",
+    "description": "Bali's most sacred and impressive place of worship known as the 'Mother Temple', resting at 900m on Mount Agung's southwestern slope for over 1,000 years. A sprawling complex of 22 temples united into a single sanctuary.",
+    "price_range": null
+  },
+  {
+    "name": "Pura Ulun Danu Batur",
+    "category": "temple",
+    "location": "Kintamani, East Bali",
+    "description": "The second-most-important temple complex in Bali after Besakih, featuring nine graceful temples and many shrines on the southwestern rim of the Mount Batur caldera. Dedicated to Dewi Danu, the goddess of the lake who supplies water to 37 rivers.",
+    "price_range": null
+  },
+  {
+    "name": "Pura Taman Ayun",
+    "category": "temple",
+    "location": "Mengwi, North/West Bali",
+    "description": "The 'Vast Garden' temple in a moated setting symbolizing the Hindu world in the cosmic sea. Originally established in 1634, it features beautiful traditional architecture, extensive gardens, lotus and fish ponds, and meru towers representing the mountains.",
+    "price_range": null
+  },
+  {
+    "name": "Pura Tanah Lot",
+    "category": "temple",
+    "location": "West Bali",
+    "description": "One of Bali's most heavily promoted landmarks — a temple set dramatically on a small island about 100m off the coast. Makes a magnificent silhouette against the glowing horizon at sunset; accessible on foot at low tide.",
+    "price_range": null
+  },
+  {
+    "name": "Tirta Empul",
+    "category": "temple",
+    "location": "Tampaksiring, Central Bali",
+    "description": "A 10th-century water temple where clear freshwater springs said to possess magical curative powers bubble up and gush through spouts into an elaborately carved bathing pool. Locals flock here for blessings and cleansing rituals.",
+    "price_range": null
+  },
+  {
+    "name": "Gunung Kawi Royal Monuments",
+    "category": "historical",
+    "location": "Tampaksiring, Central Bali",
+    "description": "Ten ancient royal shrines dedicated to 11th-century Balinese royalty, carved out of the rock face of the Pakerisan River Gorge. Bali's 'Valley of the Kings', approached via a steep descent flanked by rice fields.",
+    "price_range": null
+  },
+  {
+    "name": "Taman Gili",
+    "category": "historical",
+    "location": "Klungkung, East Bali",
+    "description": "The remains of Klungkung's 18th-century royal palace ('moated garden'), featuring two raised meeting halls with intricately painted ceilings in the wayang style. Set in tranquil gardens with pavilions, courtyards, stone statues and bridges.",
+    "price_range": null
+  },
+  {
+    "name": "Tirtagangga Palace",
+    "category": "historical",
+    "location": "East Bali",
+    "description": "The best surviving example of Bali's royal water palaces, built in 1947 by the last king of Karangasem. Features a sacred spring, cold spring-fed pool and lovely gardens; bathing is permitted in the pools.",
+    "price_range": null
+  },
+  {
+    "name": "Goa Gajah (Elephant Cave)",
+    "category": "temple",
+    "location": "Central Bali",
+    "description": "An 11th-century cave temple discovered by Westerners in 1923 with a large face exuberantly carved in the surrounding rock. Steps lead 15m below road level to a T-shaped chamber with Shivite and Buddhist statues and ancient bathing springs.",
+    "price_range": null
+  },
+  {
+    "name": "Pura Luhur Batukaru",
+    "category": "temple",
+    "location": "Gunung Batukaru, West Bali",
+    "description": "A mystical temple high on the slopes of Gunung Batukaru, the 'Lofty Stone Coconut Shell Temple' that venerates deities of mountains and lakes. Ancestral temple of the royal family of Tabanan amid lofty trees and mosses.",
+    "price_range": null
+  },
+  {
+    "name": "Pura Kehen",
+    "category": "temple",
+    "location": "Bangli, East Bali",
+    "description": "The state temple of the Bangli kingdom and second largest in Bali, set on a wooded hillside in terraces lined with religious statues. A place of worship since the 12th century featuring a huge banyan tree and spectacular multitiered meru shrines.",
+    "price_range": null
+  },
+  {
+    "name": "Pura Meduwe Karang",
+    "category": "temple",
+    "location": "Kubutambahan, North Bali",
+    "description": "A large 'temple of the landowner' built in the late 19th century and dedicated to agricultural spirits, notable for its elaborate statuary and carved panels including a famous relief of a man riding a bicycle.",
+    "price_range": null
+  },
+  {
+    "name": "Pura Dalem Jagaraga",
+    "category": "temple",
+    "location": "Jagaraga, North Bali",
+    "description": "A lavishly decorated temple famous for its flamboyant stone carvings depicting Dutch colonial times — including a Dutch steamer attacked by a sea monster, armed bandits holding up Europeans in a Ford car, and WWII bi-planes.",
+    "price_range": null
+  },
+  {
+    "name": "Goa Lawah Bat Cave Temple",
+    "category": "temple",
+    "location": "East Bali",
+    "description": "A temple over 1,000 years old featuring a cave inhabited by tens of thousands of fruit bats. Local legend says the cave stretches 30 km to Besakih and is home to a giant dragon-like snake called Basuki.",
+    "price_range": null
+  },
+  {
+    "name": "Pura Petitenget",
+    "category": "temple",
+    "location": "Seminyak, South Bali",
+    "description": "A 16th-century 'magic chest' sea temple raised 8m above road level, founded by priest Dang Hyang Nirartha. One of Bali's most mystically charged temples and part of a series of sea temples stretching from Uluwatu to Tanah Lot.",
+    "price_range": null
+  },
+  {
+    "name": "Pura Meru",
+    "category": "temple",
+    "location": "Mataram, Lombok",
+    "description": "Lombok's largest Hindu temple complex, built in the early 18th century, with three slender meru representing Vishnu, Shiva and Brahma. Features an inner courtyard with many small shrines and an 11-tiered central meru.",
+    "price_range": null
+  },
+  {
+    "name": "Pura Lingsar",
+    "category": "temple",
+    "location": "Lingsar, Lombok",
+    "description": "A multi-denominational temple complex built in 1714, nestled in beautiful rice fields. Has separate temples for Balinese Hindus and Lombok's Wetu Telu Muslims, plus a sacred lily-covered pond with holy eels.",
+    "price_range": null
+  },
+  {
+    "name": "Pura Batu Bolong",
+    "category": "temple",
+    "location": "Senggigi, Lombok",
+    "description": "A Hindu temple straddling an archway in a black rock outcrop that juts out to sea at Batu Bolong Beach near Senggigi. The crimson sunsets here are beautiful.",
+    "price_range": null
+  },
+  {
+    "name": "Bayan Beleq Mosque",
+    "category": "historical",
+    "location": "Bayan, Lombok",
+    "description": "The oldest mosque on Lombok, founded in 1634 with a black sugar-palm fibre roof and woven bamboo walls. The meru-shaped roof shows the Javanese/Hindu influence that preceded Islam; used only three times per year for ceremonies.",
+    "price_range": null
+  },
+  {
+    "name": "Tegallalang Rice Terraces",
+    "category": "attraction",
+    "location": "Tegallalang, Central Bali",
+    "description": "Captivating, much-photographed spectacular rice terraces sculpted into the side of a river gorge north of Tegallalang village. Uses traditional 9th-century irrigation techniques; surrounded by woodcarving workshops and cafes.",
+    "price_range": null
+  },
+  {
+    "name": "Jatiluwih Rice Terraces",
+    "category": "attraction",
+    "location": "Tabanan, West Bali",
+    "description": "A UNESCO World Heritage Site with spellbinding vistas of rolling rice terraces, recognized for its preservation of traditional Balinese farming techniques using ancient subak irrigation systems.",
+    "price_range": null
+  },
+  {
+    "name": "Sidemen Valley",
+    "category": "scenic-route",
+    "location": "East Bali",
+    "description": "Set in some of the most beautiful countryside in East Bali with views from the slopes of Gunung Agung stretching out like a green patchwork. A peaceful retreat with good homestays overlooking rice fields and workshops making songket textiles.",
+    "price_range": null
+  },
+  {
+    "name": "Gunung Batur",
+    "category": "attraction",
+    "location": "Kintamani, East Bali",
+    "description": "An active volcano rising to 1,717m, Bali's most climbed volcano, part of a spectacular caldera partially filled by Lake Batur. Trekking to the summit for sunrise is a hugely popular and spectacular experience.",
+    "price_range": null
+  },
+  {
+    "name": "Gunung Agung",
+    "category": "attraction",
+    "location": "East Bali",
+    "description": "The highest point on Bali at 3,014m, an active volcano of profound spiritual significance to the Balinese who believe it is an earthly replica of Mount Meru. Currently forbidden to climb due to ongoing volcanic activity.",
+    "price_range": null
+  },
+  {
+    "name": "Gunung Batukaru",
+    "category": "attraction",
+    "location": "Tabanan, West Bali",
+    "description": "Bali's second-highest peak in Tabanan Regency, home to the last remaining true rainforest on the island. An area of great biological diversity with rare black leaf-eating monkeys, orchids and the mystical Pura Luhur Batukaru temple.",
+    "price_range": null
+  },
+  {
+    "name": "Mount Rinjani (Gunung Rinjani)",
+    "category": "attraction",
+    "location": "Lombok",
+    "description": "Indonesia's second-tallest volcano at 3,726m, dominating the landscape of Lombok. The three-day trek is a bucket-list experience including swimming in the crater lake next to the active smoking cone of Gunung Baru.",
+    "price_range": null
+  },
+  {
+    "name": "Lake Batur",
+    "category": "attraction",
+    "location": "Kintamani, East Bali",
+    "description": "Bali's largest crater lake filling part of the caldera of Gunung Batur. The main source of irrigation for much of the agriculture of Central and East Bali, with superb views from the rim village of Penelokan.",
+    "price_range": null
+  },
+  {
+    "name": "Lake Bratan",
+    "category": "attraction",
+    "location": "Bedugul, North/West Bali",
+    "description": "A scenic lake offering water activities such as parasailing and water-skiing. The setting for the 17th-century Pura Ulun Danu Bratan temple built on a small island, dedicated to the goddess of the lake.",
+    "price_range": null
+  },
+  {
+    "name": "Lake Tamblingan",
+    "category": "attraction",
+    "location": "North/West Bali",
+    "description": "A scenic lake accessible via ancient rainforest from the rim road of the Catur Caldera. Traditional double canoes can be hired to row across the tranquil waters to hidden lakeside temples; motorboats are forbidden.",
+    "price_range": null
+  },
+  {
+    "name": "Lake Buyan",
+    "category": "attraction",
+    "location": "North/West Bali",
+    "description": "One of the twin crater lakes of the Catur Caldera, offering great views from the mountain road. Boats can be hired from local fishermen and treks organized to nearby caves and villages.",
+    "price_range": null
+  },
+  {
+    "name": "Sekumpul Waterfall",
+    "category": "waterfall",
+    "location": "Buleleng, North Bali",
+    "description": "The most spectacular waterfall in Bali — an 80m-high cluster of six to seven narrow cascades forming a centrepiece in a lush bamboo-forested valley. Requires a three-hour hike past durian, rambutan and coffee plantations.",
+    "price_range": null
+  },
+  {
+    "name": "Tegenungan Waterfall",
+    "category": "waterfall",
+    "location": "Kemenuh, Central Bali",
+    "description": "A 20m-high waterfall framed by dense foliage, accessed down a stairway of 172 steps. Features a deep emerald-green plunge pool for swimming and several nearby cafes.",
+    "price_range": null
+  },
+  {
+    "name": "Gitgit Waterfall",
+    "category": "waterfall",
+    "location": "Gitgit, North Bali",
+    "description": "An impressive 45m-high waterfall about 400m from the main road, surrounded by lush tropical rainforest vegetation. A second, slightly smaller waterfall can be found 1km further up the hill with fewer visitors.",
+    "price_range": null
+  },
+  {
+    "name": "Munduk Waterfall",
+    "category": "waterfall",
+    "location": "Munduk, North/West Bali",
+    "description": "One of several impressive waterfalls in the Munduk area reachable via a gentle trek through clove and coffee plantations. The most impressive falls are 30m high, located 1km east along the road towards Bedugul.",
+    "price_range": null
+  },
+  {
+    "name": "Yeh Mempeh Waterfall",
+    "category": "waterfall",
+    "location": "Les/Tejakula, East Bali",
+    "description": "A mighty 'Flying Water' waterfall reachable via a pleasant walk upriver about 8km east of Tejakula through plantations of papaya and pineapple.",
+    "price_range": null
+  },
+  {
+    "name": "Tiu Kelep Waterfall",
+    "category": "waterfall",
+    "location": "Senaru, Lombok",
+    "description": "A dazzling waterfall near Senaru with a pool below for swimming; according to local legend, swimming here will make you emerge one year younger. Located a 30-minute walk from Senaru village.",
+    "price_range": null
+  },
+  {
+    "name": "Sindang Gila Waterfall",
+    "category": "waterfall",
+    "location": "Senaru, Lombok",
+    "description": "A roaring 40-m tiered waterfall reached by descending steps through tropical forest from Senaru village. The path continues alongside an old irrigation canal to the nearby Tiu Kelep waterfall.",
+    "price_range": null
+  },
+  {
+    "name": "Sacred Monkey Forest Sanctuary",
+    "category": "attraction",
+    "location": "Ubud, Central Bali",
+    "description": "A jungle sanctuary protecting over 600 long-tailed Balinese macaques set around three 14th-century temples. Features paved pathways through dense forest including the Pura Dalem Agung, Holy Bathing Temple and Pura Prajapati.",
+    "price_range": null
+  },
+  {
+    "name": "Bali Bird Park",
+    "category": "attraction",
+    "location": "Batubulan, Central Bali",
+    "description": "Home to almost 1,000 birds from 250 species in large walk-in aviaries, including Bali's only endemic bird the endangered Bali Starling. Features birds from Indonesia, Latin America, Africa and Australia in recreated natural habitats.",
+    "price_range": "$"
+  },
+  {
+    "name": "Bali Reptile Park",
+    "category": "attraction",
+    "location": "Batubulan, Central Bali",
+    "description": "An educational conservation area set in lush botanical gardens next to Bali Bird Park with native Indonesian species including Komodo dragons, four species of crocodiles, and the possibly largest known python in captivity.",
+    "price_range": "$"
+  },
+  {
+    "name": "Garuda Wisnu Kencana Cultural Park",
+    "category": "attraction",
+    "location": "Ungasan, South Bali",
+    "description": "A hillside cultural park centered on a 121m-tall statue of Vishnu riding Garuda completed in 2018 — one of the world's largest monumental statues visible from 25km away. Daily traditional dance and music performances.",
+    "price_range": "$"
+  },
+  {
+    "name": "Waterbom Park",
+    "category": "attraction",
+    "location": "South Kuta, South Bali",
+    "description": "Voted the best waterpark in Asia, featuring thrilling rides including the Constrictor (250m in length), Python, Boomerang and Climax reaching speeds of 70kmph. Also features a children's area, lazy river and spa.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Bali Butterfly Park",
+    "category": "attraction",
+    "location": "Tabanan, West Bali",
+    "description": "Indonesia's largest butterfly enclosure in Tabanan Regency, an educational conservation area for preserving 15 butterfly species that thrive in Indonesia's tropics. Features displays from egg through metamorphosis to adult butterfly.",
+    "price_range": "$"
+  },
+  {
+    "name": "Neka Art Museum",
+    "category": "museum",
+    "location": "Ubud, Central Bali",
+    "description": "Founded in 1976 by art connoisseur Suteja Neka, featuring an overview of Balinese painting from classical Wayan style through Ubud and Batuan styles to contemporary works. Bali's largest collection of art by I Gusti Nyoman Lempad.",
+    "price_range": "$"
+  },
+  {
+    "name": "Museum Puri Lukisan",
+    "category": "museum",
+    "location": "Ubud, Central Bali",
+    "description": "The 'Palace of Painting' with superb examples of all schools of modern Balinese art, conceived in 1953 to preserve Bali's finest works from disappearing. Holdings include 20th-century Balinese painting and wood sculpture.",
+    "price_range": "$"
+  },
+  {
+    "name": "Agung Rai Museum of Art (ARMA)",
+    "category": "museum",
+    "location": "Peliatan, Central Bali",
+    "description": "An impressive museum established by collector Agung Rai featuring classical Kamasan paintings on tree bark, works by Batuan artists, Javanese and Balinese masters, and paintings by Walter Spies, Lempad, Bonnet and Le Mayeur.",
+    "price_range": "$"
+  },
+  {
+    "name": "Blanco Renaissance Museum",
+    "category": "museum",
+    "location": "Ubud, Central Bali",
+    "description": "The palatial home and studio of late Spanish artist Antonio Blanco (1912-99) built in the 1950s at Campuhan Bridge. Features about 300 romantic artworks in lavish frames, cascading gardens with a waterfall, and parrots.",
+    "price_range": "$"
+  },
+  {
+    "name": "Museum Le Mayeur",
+    "category": "museum",
+    "location": "Sanur, South Bali",
+    "description": "The 1930s former home-studio of Belgian painter Adrien-Jean Le Mayeur, displaying about 80 paintings depicting idealized Balinese life. His wife, the Balinese dancer Ni Polok, is the subject of several paintings.",
+    "price_range": "$"
+  },
+  {
+    "name": "Bali Museum",
+    "category": "museum",
+    "location": "Denpasar, South Bali",
+    "description": "The oldest museum on the island with over 10,000 exhibits including archaeological finds from the megalithic period, dance masks, textiles, crafts and ceremonial objects. Exterior walls and courtyards built in classic Denpasar palace style.",
+    "price_range": "$"
+  },
+  {
+    "name": "Pasifika Museum",
+    "category": "museum",
+    "location": "Nusa Dua, South Bali",
+    "description": "A large museum housing artworks including paintings, sculpture and textiles from Asian Pacific cultures spanning several centuries, plus 20th-century paintings by European artists who lived in Bali such as Arie Smit and Le Mayeur.",
+    "price_range": "$"
+  },
+  {
+    "name": "Museum Negeri",
+    "category": "museum",
+    "location": "Mataram, Lombok",
+    "description": "The provincial state museum displaying locally made textiles, ceramics, copperwork and woodcarvings, as well as artifacts relating to the islands of West Nusa Tenggara and paintings representing the variety of ethnic cultures.",
+    "price_range": "$"
+  },
+  {
+    "name": "Gedong Kertya",
+    "category": "museum",
+    "location": "Singaraja, North Bali",
+    "description": "Founded by the Dutch in 1928, this is the world's only lontar museum, displaying a vast collection of old Balinese lontar books and manuscripts covering history, literature, mythology and religion, plus ancient inscribed copper plates.",
+    "price_range": null
+  },
+  {
+    "name": "Ubud",
+    "category": "neighborhood",
+    "location": "Central Bali",
+    "description": "Bali's cultural and artistic heart packed with galleries, art studios, museums and shops. The royal town is Bali's cultural hub offering traditional Balinese dance performances daily, holistic healers, yoga, and exceptional restaurants.",
+    "price_range": null
+  },
+  {
+    "name": "Seminyak",
+    "category": "neighborhood",
+    "location": "South Bali",
+    "description": "Bali's foodie capital and upscale tourist hub north of Kuta, with the highest concentration of independent eateries on the island. Features designer boutiques, celebrity chefs, beach clubs and a vibrant sunset beach culture.",
+    "price_range": null
+  },
+  {
+    "name": "Canggu",
+    "category": "neighborhood",
+    "location": "South Bali",
+    "description": "Named the world's fastest-growing beach destination in 2018, Canggu is Bali's hippest beachside scene. Popular for juice bars, vegan cafes, yoga centres, surf schools, beach clubs and a thriving expat community.",
+    "price_range": null
+  },
+  {
+    "name": "Kuta",
+    "category": "neighborhood",
+    "location": "South Bali",
+    "description": "Bali's most developed tourist destination, the birthplace of Bali tourism in the 1930s. Features world-famous surf, a 3km beach, major shopping malls, nightlife hubs, surf stores and Waterbom Park.",
+    "price_range": null
+  },
+  {
+    "name": "Senggigi",
+    "category": "neighborhood",
+    "location": "Lombok",
+    "description": "Lombok's main beach resort with a 6km strip of road and beachfront offering a broad range of accommodation, restaurants and entertainment. Features the Pura Batu Bolong temple and good snorkelling on the reef.",
+    "price_range": null
+  },
+  {
+    "name": "Nusa Dua",
+    "category": "neighborhood",
+    "location": "South Bali",
+    "description": "A gated complex of luxury resorts and sandy beaches built in the 1970s, featuring major international hotel chains. Offers a calm, controlled atmosphere with the Bali National Golf Club, shopping malls and the Pasifika Museum.",
+    "price_range": "$$$"
+  },
+  {
+    "name": "Menjangan Island",
+    "category": "dive-site",
+    "location": "West Bali",
+    "description": "A pristine diving and snorkelling destination within the West Bali National Park, named for the Java deer that swim across from the mainland. Features eight main diving points including the Anchor Wreck with crystal-clear waters and no currents.",
+    "price_range": null
+  },
+  {
+    "name": "Tulamben (Liberty Wreck)",
+    "category": "dive-site",
+    "location": "Tulamben, East Bali",
+    "description": "The wreck of the American cargo ship Liberty, torpedoed in WWII, now covered in coral and inhabited by fish. Lies 40m offshore at depths down to 60m — one of the most popular and accessible wreck dives in Indonesia.",
+    "price_range": null
+  },
+  {
+    "name": "Candidasa Reef",
+    "category": "dive-site",
+    "location": "Candidasa, East Bali",
+    "description": "The Blue Lagoon bay at Candidasa offers clear, warm water with abundant marine life amid a coral reef, ideal for snorkelling and diving. Includes the beautiful Virgin Beach headland and surrounding reef ecosystems.",
+    "price_range": null
+  },
+  {
+    "name": "Nusa Penida Dive Sites",
+    "category": "dive-site",
+    "location": "Nusa Penida",
+    "description": "World-renowned diving attracting visitors globally to crystal-clear waters teeming with rare marine life including giant sunfish (July-October), sailfish, whale sharks, manta rays and silver-tip sharks. Fine coral formations especially off the south coast.",
+    "price_range": null
+  },
+  {
+    "name": "Gili Islands Dive Sites",
+    "category": "dive-site",
+    "location": "Gili Islands, Lombok",
+    "description": "Spectacular diving around all three Gili Islands featuring Shark Point off Gili Trawangan, the Gili Air Wall with soft corals, Gili Meno Wall with giant gorgonian fans. Hawksbill and green turtles in abundance throughout.",
+    "price_range": null
+  },
+  {
+    "name": "Amed Dive Sites",
+    "category": "dive-site",
+    "location": "Amed, East Bali",
+    "description": "Some of the best coral reefs and dive sites on the island along Amed's 10km of easternmost shore. Famous for snorkelling around a Japanese shipwreck at Lipah Bay. Start point for trekking up Gunung Seraya.",
+    "price_range": null
+  },
+  {
+    "name": "Uluwatu Surf Break",
+    "category": "surf-spot",
+    "location": "Uluwatu, South Bali",
+    "description": "Bali's most popular surf destination with world-famous surf breaks off the Bukit Peninsula. For advanced and expert surfers, with barrels off Suluban Beach accessed via a cliff crevice. Cliff-top warungs offer views of the surf.",
+    "price_range": null
+  },
+  {
+    "name": "Padang Padang Surf Break",
+    "category": "surf-spot",
+    "location": "Bukit Peninsula, South Bali",
+    "description": "A world-class surf break with steady barrels, venue for international surfing events including the Rip Curl Cup. Named Bali's best barrel by surfing publications; surrounded by surf camps, schools and homestays.",
+    "price_range": null
+  },
+  {
+    "name": "Kuta Reef",
+    "category": "surf-spot",
+    "location": "Jimbaran, South Bali",
+    "description": "One of Bali's best surfing points north of Jimbaran where the reef break creates excellent waves. Can be reached by chartering an outrigger from Jimbaran Beach.",
+    "price_range": null
+  },
+  {
+    "name": "Gerupuk Bay",
+    "category": "surf-spot",
+    "location": "Gerupuk, South Lombok",
+    "description": "One of South Lombok's most popular surf breaks where Indian Ocean swells build up and break on coral reefs creating fine waves. Surfers hire a skiff for the short trip to the break; waves break on coral deep enough for safety.",
+    "price_range": null
+  },
+  {
+    "name": "Bangko Bangko (Desert Point)",
+    "category": "surf-spot",
+    "location": "Southwest Lombok",
+    "description": "A legendary surf break at the southwest extremity of Lombok, accessible only via dirt road. Spectacular waves peel left off a coral shelf before slamming into cliff faces — for experienced surfers only. Also excellent for game fishing.",
+    "price_range": null
+  },
+  {
+    "name": "Gili Trawangan",
+    "category": "island",
+    "location": "Northwest Lombok",
+    "description": "The largest and most popular Gili Island known as 'the party island', small enough to walk around in 90 minutes. Features powdery white-sand beaches, world-class diving, glamorous boutique bungalows, spas and horse-riding stables.",
+    "price_range": null
+  },
+  {
+    "name": "Gili Meno",
+    "category": "island",
+    "location": "Northwest Lombok",
+    "description": "The smallest and least-developed of the three main Gili Islands with a small Balinese saltwater lake. Known for Blue Coral Point snorkelling and hawksbill/green turtles; features a turtle nursery with release programme.",
+    "price_range": null
+  },
+  {
+    "name": "Gili Air",
+    "category": "island",
+    "location": "Northwest Lombok",
+    "description": "The Gili Island closest to the Lombok mainland with the most development on the east coast. Features spectacular sunrises over Rinjani, great snorkelling directly from shore, and the rare Mandarinfish in the harbour at sunset.",
+    "price_range": null
+  },
+  {
+    "name": "Nusa Penida",
+    "category": "island",
+    "location": "South Bali",
+    "description": "A developing island 30 minutes by fastboat from Sanur, once a penal colony now ripe for adventure. Features dramatic limestone cliffs, Broken Beach, Angel's Billabong, Kelingking Beach and world-class diving for giant sunfish.",
+    "price_range": null
+  },
+  {
+    "name": "Nusa Lembongan",
+    "category": "island",
+    "location": "South Bali",
+    "description": "A small island with sandy beaches for sun-lovers and good coral reefs for divers and snorkellers. Car-free island with seaweed farming, Dream Beach and Devil's Tear rock formation; connected to Nusa Ceningan by a yellow suspension bridge.",
+    "price_range": null
+  },
+  {
+    "name": "Nusa Ceningan",
+    "category": "island",
+    "location": "South Bali",
+    "description": "A tiny island linked to Nusa Lembongan by an iconic yellow suspension bridge, home to seaweed farmers. Natural sights include the stunning Blue Lagoon and Secret Beach lapped by crystalline waters.",
+    "price_range": null
+  },
+  {
+    "name": "Southwestern Gili Islands",
+    "category": "island",
+    "location": "Southwest Lombok",
+    "description": "The 'Secret Gilis' — a cluster of tiny emerald islands off Lombok's southwestern tip including Gili Nanggu, Gili Genting, Gili Gede and Gili Asahan. Still relatively untouched with white-sand beaches, abundant corals and no motorized vehicles.",
+    "price_range": null
+  },
+  {
+    "name": "Tenganan Bali Aga Village",
+    "category": "historical",
+    "location": "Candidasa, East Bali",
+    "description": "One of Bali's most authentic cultural experiences — a 700-year-old walled village home to the ancient Bali Aga people who predate the Majapahit arrival. Famous for geringsing double-ikat textiles, ata vine baskets and the annual mekare-kare ritual fights.",
+    "price_range": null
+  },
+  {
+    "name": "Trunyan Bali Aga Village",
+    "category": "historical",
+    "location": "Lake Batur, East Bali",
+    "description": "A culturally isolated Bali Aga village on the eastern shore of Lake Batur practising unique neolithic funeral rites — placing the dead in pits covered by bamboo canopies rather than burying or cremating them.",
+    "price_range": null
+  },
+  {
+    "name": "Puri Saren (Ubud Royal Palace)",
+    "category": "historical",
+    "location": "Ubud, Central Bali",
+    "description": "The grandeur of Ubud's royal palace dating from the 1890s, featuring resplendent gates and stone carvings largely by master artist I Gusti Nyoman Lempad. Traditional dance performances take place in the courtyard nightly at 7:30pm.",
+    "price_range": null
+  },
+  {
+    "name": "Pemecutan Palace",
+    "category": "historical",
+    "location": "Denpasar, South Bali",
+    "description": "The first of Denpasar's royal houses to open to visitors, still inhabited by the current king of Denpasar. Features ornate classical Balinese architecture, royal family shrines dating to the 17th century, a bell-tower and gamelan pavilion.",
+    "price_range": null
+  },
+  {
+    "name": "Puri Agung Amlapura",
+    "category": "historical",
+    "location": "Amlapura, East Bali",
+    "description": "The royal palace of the kings of Karangasem built at the turn of the 20th century, featuring an eclectic mix of European and Balinese architectural styles. Contains the Maskerdam Building with Dutch royal family furniture.",
+    "price_range": null
+  },
+  {
+    "name": "Puri Taman Ujung (Water Palace)",
+    "category": "historical",
+    "location": "Ujung, East Bali",
+    "description": "A water palace built in 1919 by the last raja of Karangasem, destroyed in the 1976 earthquake and restored to former grandeur. Set at the remote eastern tip of Bali with spectacular views of the ocean and Gunung Seraya.",
+    "price_range": null
+  },
+  {
+    "name": "Mayura Water Palace",
+    "category": "historical",
+    "location": "Mataram, Lombok",
+    "description": "A complex built in 1844 under the Balinese Karangasem dynasty including the former king's family temple. Features a central lake surrounded by a park dotted with shrines and fountains.",
+    "price_range": null
+  },
+  {
+    "name": "Pasar Badung",
+    "category": "market",
+    "location": "Denpasar, South Bali",
+    "description": "The liveliest market in Bali where sellers from all over the island trade all day. Features an extensive flower section, tropical fruit and vegetable market, and stalls offering textiles, baskets and traditional dance costumes.",
+    "price_range": null
+  },
+  {
+    "name": "Kumbasari Art Market",
+    "category": "market",
+    "location": "Denpasar, South Bali",
+    "description": "A four-storey complex of small shops across the river from Pasar Badung specializing in handicrafts, souvenirs, artifacts, clothes, fabrics and gold work. Features Lombok handicrafts, Balinese woodcarvings and very reasonably priced paintings.",
+    "price_range": null
+  },
+  {
+    "name": "Ubud Market",
+    "category": "market",
+    "location": "Ubud, Central Bali",
+    "description": "Ubud's huge busy market where the Balinese shop early each morning. Features spices, fruits, vegetables and fresh produce in the morning, transitioning to tourist-oriented handicrafts — woodcarvings, paintings, textiles and souvenirs — later in the day.",
+    "price_range": null
+  },
+  {
+    "name": "Sukawati Art Market (Pasar Seni)",
+    "category": "market",
+    "location": "Sukawati, Central Bali",
+    "description": "A complex of two-storey buildings packed with craft stalls opposite the farmers' market. Behind it is a market selling woodcarvings open until 7pm daily — a major handicrafts centre for visitors to Bali.",
+    "price_range": null
+  },
+  {
+    "name": "Klungkung Market",
+    "category": "market",
+    "location": "Klungkung, East Bali",
+    "description": "A fabric market hidden in a concrete building east of Kerta Gosa — an Aladdin's cave for lovers of traditional textiles. Vendors sell songket brocade in wide varieties and authentic endek fabric at lower prices than elsewhere.",
+    "price_range": null
+  },
+  {
+    "name": "Jimbaran Seafood Cafes",
+    "category": "restaurant",
+    "location": "Jimbaran, South Bali",
+    "description": "More than 30 seafood cafes lining Jimbaran Bay beach offering grilled seafood feasts. Diners choose their fresh seafood which is grilled over coconut husks at thatch-roofed tables at the water's edge for sunset dining.",
+    "price_range": "$"
+  },
+  {
+    "name": "Murni's Warung",
+    "category": "restaurant",
+    "location": "Ubud, Central Bali",
+    "description": "Ubud's first real restaurant created in 1974 by Ibu Murni, who still owns and runs it. Famous not only for excellent local food dishes but also for its art displays — an Ubud institution on Jalan Raya Campuan.",
+    "price_range": "$"
+  },
+  {
+    "name": "Mama San",
+    "category": "restaurant",
+    "location": "Seminyak, South Bali",
+    "description": "Asian comfort food served in a stylish eatery with a Shanghai 1920s-era vibe on Jalan Raya Kerobokan. A Seminyak dining institution beloved for its atmospheric decor and Asian-influenced menu.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Kayu Manis",
+    "category": "restaurant",
+    "location": "Sanur, South Bali",
+    "description": "A gem offering an exceptional menu of Western and Asian fusion dishes with European-Asian flavour combinations served in the cooling ocean breeze. Reservations recommended.",
+    "price_range": "$$"
+  },
+  {
+    "name": "La Lucciola",
+    "category": "restaurant",
+    "location": "Seminyak, South Bali",
+    "description": "A gourmet breakfast spot on Jalan Kayu Aya overlooking the beach. Known for its stylish setting and quality cuisine, popular for a leisurely morning meal with ocean views.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Spa Alila Manggis",
+    "category": "hotel",
+    "location": "Manggis, East Bali",
+    "description": "A forest spa overlooking the sea with two bales for relaxing treatments including traditional Balinese Healer treatments. Part of the Alila Manggis boutique hotel near Candidasa.",
+    "price_range": "$$$"
+  },
+  {
+    "name": "Maya Ubud Spa",
+    "category": "hotel",
+    "location": "Ubud, Central Bali",
+    "description": "A large luxury retreat with rooms and villas that captures the spirit of a Balinese village. Features extensive spa and wellness facilities set in verdant surroundings near Ubud.",
+    "price_range": "$$$"
+  },
+  {
+    "name": "Prana Spa",
+    "category": "hotel",
+    "location": "Seminyak, South Bali",
+    "description": "An exotic spa in Seminyak where guests can indulge in the rituals of ancient kings and queens. One of Bali's most lavishly decorated spas featuring Moroccan-inspired interiors.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Ayana Resort & Spa",
+    "category": "hotel",
+    "location": "Jimbaran, South Bali",
+    "description": "A luxury clifftop resort featuring the famous Thermes Marins Bali Aquatonic Pool with therapeutic jetstreams. One of Bali's most celebrated five-star resorts with dramatic ocean views.",
+    "price_range": "$$$"
+  },
+  {
+    "name": "Mimpi Resort Menjangan",
+    "category": "hotel",
+    "location": "Menjangan, North/West Bali",
+    "description": "A charming resort on Banyuwedang Bay with a spa, swimming pool, hot-spring pools, patio rooms and villas. Perfectly located for access to Menjangan Island diving.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Komune Resort",
+    "category": "hotel",
+    "location": "Keramas, Central Bali",
+    "description": "A remote black-sand beach retreat with 66 rooms, beach club, organic restaurant, spa and pool. The surf, yoga and wellness-themed resort overlooks the sparkling black sands of Keramas Beach.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Jasri Bay Hideaway",
+    "category": "hotel",
+    "location": "Jasri, East Bali",
+    "description": "A seafront boutique retreat near Candidasa offering five rustic-chic wooden houses plus a pool and a restaurant serving home-grown organic produce. Intimate and secluded.",
+    "price_range": "$$"
+  },
+  {
+    "name": "Bali Botanic Garden (Kebun Raya)",
+    "category": "attraction",
+    "location": "Bedugul, North/West Bali",
+    "description": "A 1.5 sq km botanical garden with over 2,000 plant species including 320 species of orchids, a fern garden, herbarium and collection of traditional medicine plants. Also features the Bali Treetop Adventure Park.",
+    "price_range": "$"
+  },
+  {
+    "name": "Bali Treetop Adventure Park",
+    "category": "attraction",
+    "location": "Bedugul, North/West Bali",
+    "description": "An adventure park within the Bali Botanic Garden where visitors hop tree-to-tree through suspended bridges, nets, winches and flying-fox ziplines. Circuits tailored for all fitness levels and ages from 4 upwards.",
+    "price_range": "$"
+  },
+  {
+    "name": "Petulu Egret Village",
+    "category": "viewpoint",
+    "location": "Petulu, Central Bali",
+    "description": "Every late afternoon thousands of white egrets and pond herons (kokokan) fly in to roost in the tall palms and old fig trees. The V-formations of birds against the sunset create an unforgettable spectacle; arrive by 5:30pm.",
+    "price_range": null
+  },
+  {
+    "name": "Kintamani Caldera Viewpoint",
+    "category": "viewpoint",
+    "location": "Kintamani, East Bali",
+    "description": "One of the most popular viewpoints in Bali overlooking the caldera of Gunung Batur and Lake Batur — perhaps the most famous vista on the island. Arrive early to avoid clouds and tour buses.",
+    "price_range": null
+  },
+  {
+    "name": "Pura Lempuyang",
+    "category": "temple",
+    "location": "East Bali",
+    "description": "A complex of seven temples on a picturesque valley road from Tirtagangga. The most spectacular is Pura Agung Lempuyang Tara Penah where a towering split gate perfectly frames Gunung Agung, accessed via 1,700 steps through monkey-inhabited forest.",
+    "price_range": null
+  },
+  {
+    "name": "Ayung River Gorge",
+    "category": "attraction",
+    "location": "Ubud, Central Bali",
+    "description": "A spectacularly beautiful river gorge between Kedewatan and Sayan, home to luxury hotels and offering popular white-water rafting. The surrounding village of Penestanan is the centre of the colourful Young Artists painting movement.",
+    "price_range": null
+  },
+  {
+    "name": "Sangeh Monkey Forest",
+    "category": "attraction",
+    "location": "Sangeh, West Bali",
+    "description": "A sacred monkey forest near the village of Sangeh where a colony of around 700 grey long-tailed macaques live around the small Pura Bukit Sari temple deep in the woods. The monkeys are considered sacred per the Hindu Ramayana epic.",
+    "price_range": null
+  },
+  {
+    "name": "Lovina Beach",
+    "category": "beach",
+    "location": "Lovina, North Bali",
+    "description": "A long stretch of coast encompassing several villages with quiet black-sand coves lined with coconut trees. Famous for early-morning dolphin-watching excursions by traditional outrigger boat from the beach.",
+    "price_range": null
+  },
+  {
+    "name": "Brahma Vihara Arama",
+    "category": "temple",
+    "location": "Banjar, North Bali",
+    "description": "A Buddhist monastery built in 1970 in Theravada Buddhist style (prevalent in Thailand). Visitors are welcome to explore the beautifully designed complex of shrines, gardens and meditation spaces.",
+    "price_range": null
+  },
+  {
+    "name": "Air Panas Hot Springs",
+    "category": "attraction",
+    "location": "Banjar, North Bali",
+    "description": "Popular hot springs with three pools where eight carved dragon-head spouts emit greenish-yellow sulphurous water said to have therapeutic properties. Set in cool and shady surroundings with a temple built around the sacred spring.",
+    "price_range": null
+  },
+  {
+    "name": "Yeh Panas Hot Springs",
+    "category": "attraction",
+    "location": "Penatahan, West Bali",
+    "description": "Natural hot springs on the road to Gunung Batukaru from Tabanan, developed into a spa with hotel accommodation. Also features a spring temple.",
+    "price_range": "$"
+  },
+  {
+    "name": "Celuk",
+    "category": "neighborhood",
+    "location": "Gianyar, Central Bali",
+    "description": "A village devoted almost entirely to gold- and silversmithing, the source of much of the jewellery sold in Bali. Grand jewellery shops line the main road while smaller studios create traditional and modern designs to order.",
+    "price_range": null
+  },
+  {
+    "name": "Batubulan",
+    "category": "neighborhood",
+    "location": "Gianyar, Central Bali",
+    "description": "Bali's main centre of stone carving where craftsmen sculpt mythological and religious figures in countless workshops. Also home to celebrated Barong and keris dance performances at Pura Puseh daily.",
+    "price_range": null
+  },
+  {
+    "name": "Mas",
+    "category": "neighborhood",
+    "location": "Gianyar, Central Bali",
+    "description": "A village famous for fine wood sculpture and topeng masks used in theatre performances. Brahman master-carvers have produced sculpture for the art market since the 1930s; includes the Pura Taman Pule temple.",
+    "price_range": null
+  },
+  {
+    "name": "Bonyumulek Pottery Village",
+    "category": "neighborhood",
+    "location": "Lombok",
+    "description": "A centre for hand-made terracotta pots with simple designs, one of Lombok's three main pottery-producing villages. Visitors can watch the process and browse displays of pots, some decorated with textiles and rattan.",
+    "price_range": null
+  },
+  {
+    "name": "Sukarara Weaving Village",
+    "category": "neighborhood",
+    "location": "Central Lombok",
+    "description": "A village where many people earn their living weaving songket textiles. Large shops display and sell many varieties of local cloth, and village women in black will demonstrate expertise with the loom.",
+    "price_range": null
+  },
+  {
+    "name": "Hatten Wines Vineyard",
+    "category": "attraction",
+    "location": "Sanggalangit, North Bali",
+    "description": "A vineyard offering guided tours including visits to the laboratory and demonstrations of different stages of wine production, followed by a wine tasting session. The only winery producing wine from local tropical grapes.",
+    "price_range": "$"
+  },
+  {
+    "name": "Atlas South Sea Pearl Farm",
+    "category": "attraction",
+    "location": "Penyabangan, North Bali",
+    "description": "A pearl farm conducting tours including demonstrations of pearl seeding and harvesting. The pearls are made into fine pieces of jewellery and exported worldwide.",
+    "price_range": null
+  },
+  {
+    "name": "Sorga Chocolate Factory",
+    "category": "attraction",
+    "location": "Jasri, East Bali",
+    "description": "A small artisanal chocolate factory where visitors can observe the entire chocolate-making process from harvesting cacao fruits to finished organic bars and truffles. Tasting sessions and chocolate-making workshops available.",
+    "price_range": "$"
+  },
+  {
+    "name": "Pura Segara",
+    "category": "temple",
+    "location": "Sanur, South Bali",
+    "description": "One of the best of several coral beach temples in Sanur, set in the grounds of Segara Village Hotel but accessible to the public. The unique pyramid shape of the offering houses suggests origins in prehistoric times.",
+    "price_range": null
+  },
+  {
+    "name": "Taman Werdhi Budaya (Bali Arts Centre)",
+    "category": "museum",
+    "location": "Denpasar, South Bali",
+    "description": "An attractive arts complex with extensive gardens, an art museum, indoor theatres and outdoor amphitheatre. Features frequent dance and music performances with a permanent collection of sculptures and paintings from the 1970s and 1980s.",
+    "price_range": null
+  },
+  {
+    "name": "Sembalun Valley",
+    "category": "viewpoint",
+    "location": "Sembalun, East Lombok",
+    "description": "A mountain valley surrounded by the peaks of Gunung Rinjani offering a magnificent view of Propok — a dramatic flat valley and fertile green plain. The night sky unspoiled by streetlights is truly magnificent. Starting point for Rinjani climbs.",
+    "price_range": null
+  },
+  {
+    "name": "Munduk Village",
+    "category": "neighborhood",
+    "location": "North/West Bali",
+    "description": "A highland village amid plantations of coffee and cloves on a high ridge near volcanic lakes. An ideal base for exploring by bicycle, mountain walks and waterfall trekking. Features Dutch Colonial-Chinese resthouses from the 1920s.",
+    "price_range": null
+  },
+  {
+    "name": "Bedugul",
+    "category": "neighborhood",
+    "location": "North/West Bali",
+    "description": "A small lakeside market town and gateway to the Bali Botanic Garden, Lake Bratan and Pura Ulun Danu Bratan. Features the world-class Handara Golf Course set inside the crater of an extinct volcano.",
+    "price_range": null
+  },
+  {
+    "name": "Tanjung Benoa",
+    "category": "neighborhood",
+    "location": "South Bali",
+    "description": "A long sandy spit with a small fishing village of mixed Balinese, Chinese and Bugis heritage. Features water sports including water-skiing, banana boat rides and parasailing, plus the ancient Caow Eng Bio Chinese temple.",
+    "price_range": null
+  },
+  {
+    "name": "Singaraja",
+    "category": "neighborhood",
+    "location": "North Bali",
+    "description": "North Bali's main commercial centre and Bali's former colonial capital, now its second largest city. Features charming waterfront Dutch colonial buildings, the Gedong Kertya lontar museum, and the Puri Singaraja Royal Palace.",
+    "price_range": null
+  },
+  {
+    "name": "Timbis Beach Paragliding Site",
+    "category": "attraction",
+    "location": "Bukit Peninsula, South Bali",
+    "description": "The best paragliding location in Bali offering 12km flights above the sparkling Indian Ocean along picturesque cliff shores. Southerly trade winds from May to October provide ideal soaring conditions.",
+    "price_range": "$"
+  },
+  {
+    "name": "Pejeng Archaeological Village",
+    "category": "historical",
+    "location": "Pejeng, Central Bali",
+    "description": "A village at the heart of the ancient Pejeng-Bedulu kingdom featuring the Museum Purbakala with prehistoric bronze and stone objects. Nearby temples include Pura Kebo Edan, Pura Pusering Jagat and Pura Penataran Sasih housing the sacred Pejeng Moon bronze drum.",
+    "price_range": null
+  },
+  {
+    "name": "Bali Orchid Garden",
+    "category": "attraction",
+    "location": "Sanur, South Bali",
+    "description": "A beautiful botanical garden and serene tropical haven with a huge variety of orchids that bloom throughout the year. Many flowers are available to buy for visitors wishing to take home a piece of paradise.",
+    "price_range": "$"
+  },
+  {
+    "name": "Narmada Summer Palace",
+    "category": "historical",
+    "location": "Narmada, Lombok",
+    "description": "A raja's summer palace built in 1805 with a temple and lake said to represent the crater lake of Gunung Rinjani. Features lotus-filled ponds and terraced gardens recalling royal splendours of the past.",
+    "price_range": null
+  },
+  {
+    "name": "Tetebatu",
+    "category": "viewpoint",
+    "location": "East Lombok",
+    "description": "A hill-station village offering good views of Gunung Rinjani with a relaxing ambience and guesthouses set among rice fields. Features walks through tobacco plantations and to the Jeruk Manis Waterfall through monkey-inhabited tropical forest.",
+    "price_range": null
+  },
+  {
+    "name": "Bayung Gede Village",
+    "category": "historical",
+    "location": "Kintamani, East Bali",
+    "description": "Believed to be the first village of the Bali Mula, the earliest inhabitants of the island dating back to pre-Hindu times. A living museum where traditional practices are maintained, including bamboo-tiled roofs raised communally.",
+    "price_range": null
+  },
+  {
+    "name": "Jalan Hanoman",
+    "category": "scenic-route",
+    "location": "Ubud, Central Bali",
+    "description": "A street running parallel to Monkey Forest Road lined with glass-fronted shops selling homewares, jewellery, clothing, yoga gear and art. Home to a wide selection of restaurants and cafes, many vegetarian.",
+    "price_range": null
+  },
+  {
+    "name": "Pura Ulun Danu Bratan",
+    "category": "temple",
+    "location": "Bedugul, North/West Bali",
+    "description": "A 17th-century water temple built on a small island on Lake Bratan, dedicated to Dewi Danu, the goddess of the lake. Features an 11-tiered meru and a stupa-shaped Buddhist shrine — one of Bali's most photographed temples.",
+    "price_range": null
+  }
+]

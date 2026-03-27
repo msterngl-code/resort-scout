@@ -1,0 +1,658 @@
+[
+  {
+    "name": "Batanes Islands",
+    "category": "island",
+    "location": "Batanes Province",
+    "country": "philippines",
+    "description": "Northernmost islands of the Philippines, home to the Ivatan people and their distinctive stone houses. Dramatic landscapes with rolling hills, rugged coastlines, and a culture unlike anywhere else in the archipelago.",
+    "price_range": null
+  },
+  {
+    "name": "Basco",
+    "category": "attraction",
+    "location": "Batan Island, Batanes",
+    "country": "philippines",
+    "description": "Capital of Batanes province on Batan Island, featuring traditional Ivatan stone houses and fortified structures that have withstood typhoons for centuries.",
+    "price_range": null
+  },
+  {
+    "name": "Sabtang Island",
+    "category": "island",
+    "location": "Batanes Province",
+    "country": "philippines",
+    "description": "Small island accessible by falowa boat from Batan, known for the well-preserved Ivatan village of Nakanmuan and its traditional stone architecture.",
+    "price_range": null
+  },
+  {
+    "name": "Vigan",
+    "category": "historical",
+    "location": "Ilocos Sur",
+    "country": "philippines",
+    "description": "UNESCO World Heritage city with the best-preserved Spanish colonial town in Asia. Cobblestone Crisologo Street is lined with 16th-century mansions and horse-drawn kalesas still carry passengers today.",
+    "price_range": null
+  },
+  {
+    "name": "San Fernando",
+    "category": "attraction",
+    "location": "La Union",
+    "country": "philippines",
+    "description": "Coastal city in La Union known for its surf beaches and laid-back atmosphere, a growing destination for surfers from Manila.",
+    "price_range": null
+  },
+  {
+    "name": "San Juan Surf Beach",
+    "category": "surf-spot",
+    "location": "San Juan, La Union",
+    "country": "philippines",
+    "description": "The most popular surf beach in northern Luzon, with consistent year-round waves suitable for beginner to intermediate surfers and a lively beach town scene.",
+    "price_range": null
+  },
+  {
+    "name": "Bauang Beach",
+    "category": "beach",
+    "location": "Bauang, La Union",
+    "country": "philippines",
+    "description": "Long stretch of beach south of San Fernando popular with weekend visitors from Manila, lined with resorts and beach clubs.",
+    "price_range": null
+  },
+  {
+    "name": "Hundred Islands National Park",
+    "category": "national-park",
+    "location": "Alaminos, Pangasinan",
+    "country": "philippines",
+    "description": "Archipelago of 124 islands and islets in Lingayen Gulf, perfect for island hopping, snorkeling, kayaking, and camping on deserted beaches.",
+    "price_range": null
+  },
+  {
+    "name": "Mount Pinatubo",
+    "category": "attraction",
+    "location": "Zambales/Tarlac/Pampanga",
+    "country": "philippines",
+    "description": "Active stratovolcano famous for its catastrophic 1991 eruption. The crater lake formed in the caldera is now a stunning teal-colored destination reached by 4WD and trekking.",
+    "price_range": null
+  },
+  {
+    "name": "Subic Bay",
+    "category": "attraction",
+    "location": "Olongapo, Zambales",
+    "country": "philippines",
+    "description": "Former US naval base turned freeport zone, known for excellent diving on WWII shipwrecks and coral reefs, and outdoor adventure activities.",
+    "price_range": null
+  },
+  {
+    "name": "Baguio",
+    "category": "attraction",
+    "location": "Benguet, Cordillera",
+    "country": "philippines",
+    "description": "Summer capital of the Philippines in the Cordillera mountains, with a cool climate, pine forests, and the Botanical Garden and Club John Hay highland resort.",
+    "price_range": null
+  },
+  {
+    "name": "Halsema Road",
+    "category": "scenic-route",
+    "location": "Benguet to Mountain Province",
+    "country": "philippines",
+    "description": "The highest road in the Philippines, winding through the Cordillera mountains at elevations up to 7,400 feet, with spectacular views of terraced mountains and vegetable farms.",
+    "price_range": null
+  },
+  {
+    "name": "Sagada",
+    "category": "attraction",
+    "location": "Mountain Province",
+    "country": "philippines",
+    "description": "Misty mountain town famous for its hanging coffins at Echo Valley, limestone caves, Kiltepan sunrise viewpoint, and traditional Kankanaey culture.",
+    "price_range": null
+  },
+  {
+    "name": "Echo Valley",
+    "category": "viewpoint",
+    "location": "Sagada, Mountain Province",
+    "country": "philippines",
+    "description": "Scenic valley near Sagada where ancient hanging coffins of the Kankanaey people are attached to limestone cliffs, a unique centuries-old burial tradition.",
+    "price_range": null
+  },
+  {
+    "name": "Banaue Rice Terraces",
+    "category": "attraction",
+    "location": "Ifugao Province",
+    "country": "philippines",
+    "description": "UNESCO World Heritage Site known as the 'Eighth Wonder of the World' — 2,000-year-old hand-carved rice terraces stretching 10,360 square kilometers through the Cordillera mountains.",
+    "price_range": null
+  },
+  {
+    "name": "Batad Village",
+    "category": "attraction",
+    "location": "Banaue, Ifugao",
+    "country": "philippines",
+    "description": "Remote amphitheater-shaped rice terrace village accessible only by foot, with a dramatic ring of ancient rice terraces and traditional Ifugao thatched-roof homes.",
+    "price_range": null
+  },
+  {
+    "name": "Intramuros",
+    "category": "historical",
+    "location": "Manila",
+    "country": "philippines",
+    "description": "16th-century walled city within Manila, the historic heart of Spanish colonial power. Contains Fort Santiago, Manila Cathedral, and cobblestone streets lined with heritage architecture.",
+    "price_range": null
+  },
+  {
+    "name": "Fort Santiago",
+    "category": "historical",
+    "location": "Intramuros, Manila",
+    "country": "philippines",
+    "description": "16th-century citadel and prison at the mouth of the Pasig River, where national hero Jose Rizal was imprisoned before his execution. Now a park and museum.",
+    "price_range": null
+  },
+  {
+    "name": "Rizal Park",
+    "category": "attraction",
+    "location": "Manila",
+    "country": "philippines",
+    "description": "Large urban park in the heart of Manila adjacent to Intramuros, site of the monument to national hero Jose Rizal and a popular gathering place for Manila residents.",
+    "price_range": null
+  },
+  {
+    "name": "Quiapo Church",
+    "category": "temple",
+    "location": "Quiapo, Manila",
+    "country": "philippines",
+    "description": "Baroque Catholic church housing the Black Nazarene, a dark-skinned image of Jesus that draws millions of devotees for its annual January procession, one of the largest religious gatherings in Asia.",
+    "price_range": null
+  },
+  {
+    "name": "Laguna de Bay",
+    "category": "attraction",
+    "location": "Laguna/Metro Manila",
+    "country": "philippines",
+    "description": "Largest lake in the Philippines, bordered by the Los Banos hot springs area and Mount Makiling rainforest. A popular weekend escape from Manila.",
+    "price_range": null
+  },
+  {
+    "name": "Los Banos Hot Springs",
+    "category": "attraction",
+    "location": "Los Banos, Laguna",
+    "country": "philippines",
+    "description": "Resort town at the foot of Mount Makiling known for its natural geothermal hot spring pools, popular with Manila visitors seeking a weekend wellness escape.",
+    "price_range": null
+  },
+  {
+    "name": "Mount Makiling",
+    "category": "national-park",
+    "location": "Los Banos/Santa Cruz, Laguna",
+    "country": "philippines",
+    "description": "Dormant volcano covered with one of the most biologically diverse rainforests in the Philippines. Named after the mythical guardian spirit Mariang Makiling and managed as a nature reserve.",
+    "price_range": null
+  },
+  {
+    "name": "Lake Taal",
+    "category": "attraction",
+    "location": "Batangas",
+    "country": "philippines",
+    "description": "Volcanic crater lake containing Taal Island, itself a volcano with a crater lake inside — making it one of the most unique geological features in the world. Boat trips visit Taal Volcano Island.",
+    "price_range": null
+  },
+  {
+    "name": "Taal Volcano Island",
+    "category": "attraction",
+    "location": "Taal Lake, Batangas",
+    "country": "philippines",
+    "description": "One of the world's smallest active volcanoes, located on an island within a lake on an island. Accessible by boat from Talisay, with trekking to the active crater.",
+    "price_range": null
+  },
+  {
+    "name": "Nasugbu Beach",
+    "category": "beach",
+    "location": "Nasugbu, Batangas",
+    "country": "philippines",
+    "description": "Popular weekend beach escape from Manila on the Batangas coast, with calm waters, beach resorts, and access to nearby dive sites.",
+    "price_range": null
+  },
+  {
+    "name": "Matabungkay Beach",
+    "category": "beach",
+    "location": "Lian, Batangas",
+    "country": "philippines",
+    "description": "One of Batangas' most popular beaches, known for its calm waters and floating rafts anchored offshore where visitors can swim, snorkel, and relax.",
+    "price_range": null
+  },
+  {
+    "name": "Anilao",
+    "category": "dive-site",
+    "location": "Mabini, Batangas",
+    "country": "philippines",
+    "description": "The birthplace of Philippine diving, with some of the richest macro diving in Asia. World-class coral reefs, seahorses, nudibranchs, and frogfish draw underwater photographers from around the world.",
+    "price_range": null
+  },
+  {
+    "name": "Puerto Galera",
+    "category": "attraction",
+    "location": "Oriental Mindoro",
+    "country": "philippines",
+    "description": "Protected UNESCO Biosphere Reserve on Mindoro Island across from Batangas, offering excellent diving, beaches like Big La Laguna, and a lively expat community.",
+    "price_range": null
+  },
+  {
+    "name": "Big La Laguna Beach",
+    "category": "beach",
+    "location": "Puerto Galera, Oriental Mindoro",
+    "country": "philippines",
+    "description": "Popular beach in Puerto Galera with good snorkeling and diving just offshore, surrounded by hills and lined with resorts and dive shops.",
+    "price_range": null
+  },
+  {
+    "name": "Mount Mayon",
+    "category": "attraction",
+    "location": "Legaspi, Albay",
+    "country": "philippines",
+    "description": "World's most perfectly conical active volcano, dominating the skyline around Legaspi City in Bicol. One of the most photographed natural landmarks in the Philippines.",
+    "price_range": null
+  },
+  {
+    "name": "Cagsawa Ruins",
+    "category": "historical",
+    "location": "Daraga, Albay",
+    "country": "philippines",
+    "description": "Bell tower ruins of a 16th-century Franciscan church buried during the 1814 eruption of Mayon Volcano, with the perfect volcanic cone rising dramatically in the background.",
+    "price_range": null
+  },
+  {
+    "name": "Busay Falls",
+    "category": "waterfall",
+    "location": "Albay/Camarines Sur",
+    "country": "philippines",
+    "description": "Scenic waterfall in the Bicol region accessible by trekking, with a refreshing natural pool below and lush forest surroundings.",
+    "price_range": null
+  },
+  {
+    "name": "Donsol Whale Shark Site",
+    "category": "attraction",
+    "location": "Donsol, Sorsogon",
+    "country": "philippines",
+    "description": "Premier destination for swimming with whale sharks (butanding), the world's largest fish. The WWF-managed program operates from January to May when whale sharks aggregate in the bay to feed.",
+    "price_range": null
+  },
+  {
+    "name": "Bulusan Volcano National Park",
+    "category": "national-park",
+    "location": "Bulusan, Sorsogon",
+    "country": "philippines",
+    "description": "National park surrounding the active Bulusan Volcano in the southern Bicol Peninsula, with crater lakes, hot springs, waterfalls, and rainforest trails.",
+    "price_range": null
+  },
+  {
+    "name": "Boracay",
+    "category": "island",
+    "location": "Malay, Aklan",
+    "country": "philippines",
+    "description": "World-famous island with White Beach, consistently ranked among Asia's finest — four kilometers of powder-white sand and crystal-clear turquoise water. Also features the quieter Yapak Beach for snorkeling.",
+    "price_range": null
+  },
+  {
+    "name": "White Beach Boracay",
+    "category": "beach",
+    "location": "Boracay, Aklan",
+    "country": "philippines",
+    "description": "Regularly voted one of the best beaches in Asia — four kilometers of fine white sand on the sheltered western side of Boracay, lined with resorts, restaurants, and beach bars.",
+    "price_range": null
+  },
+  {
+    "name": "Yapak Beach",
+    "category": "beach",
+    "location": "Boracay, Aklan",
+    "country": "philippines",
+    "description": "Quieter northern beach on Boracay known for excellent snorkeling along a coral wall and a more secluded atmosphere compared to the busy White Beach.",
+    "price_range": null
+  },
+  {
+    "name": "Kalibo Ati-Atihan Festival",
+    "category": "attraction",
+    "location": "Kalibo, Aklan",
+    "country": "philippines",
+    "description": "Philippines' oldest and most celebrated festival, held every January in honor of the Santo Nino. Participants paint their faces black and dance through the streets in tribal costumes, called the 'Mother of All Philippine Festivals.'",
+    "price_range": null
+  },
+  {
+    "name": "Iloilo City",
+    "category": "historical",
+    "location": "Iloilo, Western Visayas",
+    "country": "philippines",
+    "description": "Historic port city known for Spanish heritage churches, fine cuisine including La Paz batchoy noodle soup, and the Dinagyang Festival — one of the country's most spectacular tribal-style celebrations.",
+    "price_range": null
+  },
+  {
+    "name": "Miagao Church",
+    "category": "historical",
+    "location": "Miagao, Iloilo",
+    "country": "philippines",
+    "description": "UNESCO World Heritage Baroque church built in 1731, known for its stunning fortified facade carved with local plants, coconut trees, and papaya — a fusion of European and Philippine iconography.",
+    "price_range": null
+  },
+  {
+    "name": "Bacolod",
+    "category": "attraction",
+    "location": "Bacolod, Negros Occidental",
+    "country": "philippines",
+    "description": "Sugar capital of the Philippines known as the 'City of Smiles,' home to the colorful MassKara Festival held every October, featuring elaborately costumed dancers with smiling mask-like headdresses.",
+    "price_range": null
+  },
+  {
+    "name": "Mount Kanlaon National Park",
+    "category": "national-park",
+    "location": "Negros Occidental/Oriental",
+    "country": "philippines",
+    "description": "National park surrounding the active Kanlaon Volcano, the highest peak in the Visayas. Features old-growth forest, endemic wildlife, and challenging trekking routes to the crater.",
+    "price_range": null
+  },
+  {
+    "name": "Mambucal Hot Springs",
+    "category": "attraction",
+    "location": "Murcia, Negros Occidental",
+    "country": "philippines",
+    "description": "Mountain resort at the foot of Kanlaon Volcano with natural hot and cold spring pools, waterfalls, and a gateway for treks into the national park.",
+    "price_range": null
+  },
+  {
+    "name": "Dumaguete",
+    "category": "attraction",
+    "location": "Negros Oriental",
+    "country": "philippines",
+    "description": "University city on the southern coast of Negros known as the 'City of Gentle People,' with a lively cafe culture along the Rizal Boulevard promenade and access to Apo Island and whale-watching.",
+    "price_range": null
+  },
+  {
+    "name": "Apo Island",
+    "category": "dive-site",
+    "location": "Dauin, Negros Oriental",
+    "country": "philippines",
+    "description": "Protected marine sanctuary off the southern coast of Negros, considered one of the finest dive sites in the world. Home to sea turtles that have become remarkably comfortable with divers.",
+    "price_range": null
+  },
+  {
+    "name": "Bais Dolphin and Whale Watching",
+    "category": "attraction",
+    "location": "Bais City, Negros Oriental",
+    "country": "philippines",
+    "description": "One of the best spots in the Philippines for dolphin and whale watching in the Tanon Strait, with spinner dolphins regularly encountered on morning boat trips.",
+    "price_range": null
+  },
+  {
+    "name": "Tanon Strait",
+    "category": "dive-site",
+    "location": "Between Negros and Cebu",
+    "country": "philippines",
+    "description": "Protected seascape between Negros and Cebu islands, one of the richest marine biodiversity zones in the Philippines and a prime area for cetacean watching.",
+    "price_range": null
+  },
+  {
+    "name": "Cebu City",
+    "category": "historical",
+    "location": "Cebu",
+    "country": "philippines",
+    "description": "The Philippines' second city and oldest, founded by Magellan in 1565. Home to the Basilica Minore del Santo Nino, Magellan's Cross, Carbon Market, and Fort San Pedro.",
+    "price_range": null
+  },
+  {
+    "name": "Basilica Minore del Santo Nino",
+    "category": "temple",
+    "location": "Cebu City",
+    "country": "philippines",
+    "description": "Oldest Roman Catholic church in the Philippines, housing the country's most revered religious image — the Santo Nino (Holy Child) brought by Magellan in 1521. The centerpiece of the Sinulog Festival.",
+    "price_range": null
+  },
+  {
+    "name": "Magellan's Cross",
+    "category": "historical",
+    "location": "Cebu City",
+    "country": "philippines",
+    "description": "Historic cross planted by Ferdinand Magellan upon arriving in Cebu in 1521, marking the arrival of Christianity in the Philippines. Located in a small chapel beside the Basilica.",
+    "price_range": null
+  },
+  {
+    "name": "Fort San Pedro",
+    "category": "historical",
+    "location": "Cebu City",
+    "country": "philippines",
+    "description": "Triangular Spanish fort built in the 16th century as the first military fort in the Philippines, now converted to a heritage park with gardens and a small museum.",
+    "price_range": null
+  },
+  {
+    "name": "Carbon Market",
+    "category": "market",
+    "location": "Cebu City",
+    "country": "philippines",
+    "description": "Largest public market in Cebu and one of the oldest in the country, a bustling hub for fresh produce, fish, meat, local delicacies, and everyday goods.",
+    "price_range": null
+  },
+  {
+    "name": "Mactan Island",
+    "category": "island",
+    "location": "Lapu-Lapu City, Cebu",
+    "country": "philippines",
+    "description": "Island connected to Cebu City by bridge, site of the Battle of Mactan where local chieftain Lapu-Lapu killed Magellan in 1521. Home to Cebu's international airport and major beach resorts.",
+    "price_range": null
+  },
+  {
+    "name": "Moalboal",
+    "category": "dive-site",
+    "location": "Moalboal, Cebu",
+    "country": "philippines",
+    "description": "Premier dive and snorkel destination on Cebu's southwest coast, famous for the spectacular sardine run at Pescador Island and the house reef at Panagsama Beach.",
+    "price_range": null
+  },
+  {
+    "name": "Panagsama Beach",
+    "category": "beach",
+    "location": "Moalboal, Cebu",
+    "country": "philippines",
+    "description": "Popular dive resort beach in Moalboal with a world-class house reef accessible directly from shore, known for incredible marine life including sea turtles and dense schools of fish.",
+    "price_range": null
+  },
+  {
+    "name": "Pescador Island",
+    "category": "dive-site",
+    "location": "Moalboal, Cebu",
+    "country": "philippines",
+    "description": "Small protected island off Moalboal surrounded by a spectacular wall dive and famous for millions of sardines that swirl in shimmering tornadoes, one of the Philippines' most dramatic marine spectacles.",
+    "price_range": null
+  },
+  {
+    "name": "Panglao Island",
+    "category": "island",
+    "location": "Bohol",
+    "country": "philippines",
+    "description": "Island off the southwest coast of Bohol connected by bridges, home to Alona Beach — one of the Philippines' most popular backpacker and dive destinations — and excellent macro dive sites.",
+    "price_range": null
+  },
+  {
+    "name": "Alona Beach",
+    "category": "beach",
+    "location": "Panglao, Bohol",
+    "country": "philippines",
+    "description": "Lively beach on the southern tip of Panglao Island, a hub for divers, snorkelers, and budget travelers. Known for close-up whale shark encounters offshore and the nearby Balicasag Island dive sites.",
+    "price_range": null
+  },
+  {
+    "name": "Balicasag Island",
+    "category": "dive-site",
+    "location": "Panglao, Bohol",
+    "country": "philippines",
+    "description": "Tiny protected marine sanctuary off Panglao Island with pristine coral reefs and a dramatic wall dive dropping to 40 meters. Regularly encounters sea turtles, jackfish tornadoes, and dolphins.",
+    "price_range": null
+  },
+  {
+    "name": "Chocolate Hills",
+    "category": "viewpoint",
+    "location": "Carmen, Bohol",
+    "country": "philippines",
+    "description": "Geological formation of more than 1,200 symmetrical conical hills covering 50 square kilometers. They turn chocolate brown in the dry season, earning the name. Best viewed from the observation deck in Carmen.",
+    "price_range": null
+  },
+  {
+    "name": "Baclayon Church",
+    "category": "historical",
+    "location": "Baclayon, Bohol",
+    "country": "philippines",
+    "description": "One of the oldest stone churches in the Philippines, built by the Jesuits in 1595. The adjacent museum contains rare religious artifacts, vestments, and antique manuscripts.",
+    "price_range": null
+  },
+  {
+    "name": "Camiguin Island",
+    "category": "island",
+    "location": "Camiguin Province",
+    "country": "philippines",
+    "description": "Tiny volcanic island off the northern coast of Mindanao with more volcanoes per square kilometer than any island on earth. Famous for its white sand beaches, hot and cold springs, waterfalls, and fresh lanzones fruit.",
+    "price_range": null
+  },
+  {
+    "name": "Siargao Island",
+    "category": "island",
+    "location": "Surigao del Norte",
+    "country": "philippines",
+    "description": "The Philippines' premier surf destination, home to Cloud 9 — one of the most famous surf breaks in Asia. Also offers stunning island-hopping, mangrove lagoons, and an increasingly hip beach town scene in General Luna.",
+    "price_range": null
+  },
+  {
+    "name": "Cloud 9 Surf Break",
+    "category": "surf-spot",
+    "location": "General Luna, Siargao",
+    "country": "philippines",
+    "description": "World-famous hollow right-hand reef break and host of the Siargao Cloud 9 Surfing Cup. Best from August to November, the wave breaks over a shallow reef and produces powerful, hollow barrels.",
+    "price_range": null
+  },
+  {
+    "name": "Davao City",
+    "category": "attraction",
+    "location": "Davao del Sur, Mindanao",
+    "country": "philippines",
+    "description": "Largest city in Mindanao and the Philippines by land area, known for durian fruit, the Philippine Eagle Nature Center, Puentaspina Orchid Gardens, and as the gateway to Mount Apo.",
+    "price_range": null
+  },
+  {
+    "name": "Puentaspina Orchid Gardens",
+    "category": "attraction",
+    "location": "Davao City",
+    "country": "philippines",
+    "description": "Famous orchid garden in Davao showcasing Waling-waling, the Queen of Philippine orchids, along with hundreds of other tropical orchid varieties and exotic plants.",
+    "price_range": null
+  },
+  {
+    "name": "Mount Apo National Park",
+    "category": "national-park",
+    "location": "Davao/Cotabato",
+    "country": "philippines",
+    "description": "National park surrounding Mount Apo, the Philippines' highest peak at 2,954 meters. Habitat of the critically endangered Philippine Eagle and home to diverse ecosystems from forest to alpine grassland.",
+    "price_range": null
+  },
+  {
+    "name": "Philippine Eagle Nature Center",
+    "category": "attraction",
+    "location": "Malagos, Davao City",
+    "country": "philippines",
+    "description": "Conservation center dedicated to the Philippine Eagle, the national bird and one of the world's largest and most endangered raptors. Houses a breeding program and educational facilities.",
+    "price_range": null
+  },
+  {
+    "name": "Dapitan",
+    "category": "historical",
+    "location": "Dapitan, Zamboanga del Norte",
+    "country": "philippines",
+    "description": "Historic town where national hero Jose Rizal was exiled from 1892 to 1896. The Rizal Shrine preserves his house, clinic, and the surrounding landscape he cultivated during his exile.",
+    "price_range": null
+  },
+  {
+    "name": "Zamboanga City",
+    "category": "attraction",
+    "location": "Zamboanga City",
+    "country": "philippines",
+    "description": "Gateway to the Sulu Archipelago, known as the 'City of Flowers.' The colorful vinta outrigger boats, Fort Pilar, and nearby Basilan Island define this culturally distinct Philippine-Muslim city.",
+    "price_range": null
+  },
+  {
+    "name": "Puerto Princesa",
+    "category": "attraction",
+    "location": "Palawan",
+    "country": "philippines",
+    "description": "Capital of Palawan province and gateway to the Puerto Princesa Subterranean River National Park — a UNESCO World Heritage Site featuring an 8.2 km navigable underground river flowing directly into the sea.",
+    "price_range": null
+  },
+  {
+    "name": "Puerto Princesa Underground River",
+    "category": "national-park",
+    "location": "Sabang, Puerto Princesa",
+    "country": "philippines",
+    "description": "UNESCO World Heritage Site and one of the New Seven Wonders of Nature — an 8.2 km navigable underground river inside St. Paul's Mountain, featuring huge chambers and dramatic formations.",
+    "price_range": null
+  },
+  {
+    "name": "El Nido",
+    "category": "attraction",
+    "location": "El Nido, Palawan",
+    "country": "philippines",
+    "description": "Stunning bay of Bacuit with over 45 islands and islets featuring towering limestone karst cliffs, hidden lagoons, pristine beaches, and some of the Philippines' finest diving and snorkeling.",
+    "price_range": null
+  },
+  {
+    "name": "Bacuit Bay",
+    "category": "attraction",
+    "location": "El Nido, Palawan",
+    "country": "philippines",
+    "description": "Dramatic bay surrounding El Nido, studded with jagged limestone karst formations rising from crystal-clear water. Home to Miniloc Island and Lagen Island, and some of the most spectacular island-hopping in Asia.",
+    "price_range": null
+  },
+  {
+    "name": "Miniloc Island",
+    "category": "island",
+    "location": "El Nido, Palawan",
+    "country": "philippines",
+    "description": "Beautiful island in Bacuit Bay with the Miniloc Island Resort, hidden saltwater lagoons accessible through low cave entrances, and exceptional snorkeling and diving.",
+    "price_range": null
+  },
+  {
+    "name": "Lagen Island",
+    "category": "island",
+    "location": "El Nido, Palawan",
+    "country": "philippines",
+    "description": "Forested karst island in Bacuit Bay home to the Lagen Island Resort, with pristine rainforest, dramatic limestone cliffs, and excellent dive sites in the surrounding waters.",
+    "price_range": null
+  },
+  {
+    "name": "Taytay",
+    "category": "historical",
+    "location": "Taytay, Palawan",
+    "country": "philippines",
+    "description": "Former Spanish colonial capital of Palawan with a 17th-century fort and access to the stunning Malampaya Sound and nearby island resorts of the Honda Bay area.",
+    "price_range": null
+  },
+  {
+    "name": "Coron",
+    "category": "attraction",
+    "location": "Coron, Busuanga, Palawan",
+    "country": "philippines",
+    "description": "Town on Busuanga Island in northern Palawan, gateway to world-famous WWII Japanese shipwreck diving and the stunning turquoise lakes of the Coron Island group.",
+    "price_range": null
+  },
+  {
+    "name": "Kayangan Lake",
+    "category": "attraction",
+    "location": "Coron Island, Palawan",
+    "country": "philippines",
+    "description": "Dramatically beautiful lagoon lake on Coron Island (also known as Barracuda Lake), enclosed by towering limestone cliffs. The water is uniquely layered with fresh water above and salt water below.",
+    "price_range": null
+  },
+  {
+    "name": "Calauit Island Wildlife Sanctuary",
+    "category": "national-park",
+    "location": "Calauit, Busuanga, Palawan",
+    "country": "philippines",
+    "description": "African wildlife preserve transplanted to a Philippine island in the 1970s, where giraffes, zebras, and Calamian deer roam together in natural habitat — a surreal juxtaposition unique in Asia.",
+    "price_range": null
+  },
+  {
+    "name": "Tubbataha Reef National Marine Park",
+    "category": "dive-site",
+    "location": "Sulu Sea, Palawan",
+    "country": "philippines",
+    "description": "UNESCO World Heritage Site and one of the finest dive sites in the world — a remote atoll in the Sulu Sea accessible only by liveaboard during March to June, with spectacular wall dives and abundant sharks and rays.",
+    "price_range": null
+  }
+]
