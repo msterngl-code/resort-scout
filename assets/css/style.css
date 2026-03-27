@@ -1314,17 +1314,29 @@ section {
 .map-filter__btn.active {
   color: oklch(0.99 0 0);
   border-color: transparent;
+  background: var(--primary);
 }
-.map-filter__btn--eco-resort.active { background: var(--cat-eco); }
-.map-filter__btn--builder.active { background: var(--cat-builder); }
-.map-filter__btn--land.active { background: var(--cat-land); }
-.map-filter__btn--tourist.active { background: var(--cat-tourist); }
-.map-filter__btn--island.active { background: var(--cat-island); }
-.map-filter__btn--beach.active { background: var(--cat-beach); }
-.map-filter__btn--mountain.active { background: var(--cat-mountain); }
-.map-filter__btn--cultural.active { background: var(--cat-cultural); }
-.map-filter__btn--restaurant.active { background: oklch(0.65 0.14 55); }
-.map-filter__btn--contact.active { background: oklch(0.50 0.14 300); }
+.map-filter__btn[data-cat="eco-resort"].active { background: var(--cat-eco); }
+.map-filter__btn[data-cat="builder"].active { background: var(--cat-builder); }
+.map-filter__btn[data-cat="land"].active { background: var(--cat-land); }
+.map-filter__btn[data-cat="attraction"].active { background: var(--cat-attraction, #4466aa); }
+.map-filter__btn[data-cat="island"].active { background: var(--cat-island); }
+.map-filter__btn[data-cat="beach"].active { background: var(--cat-beach); }
+.map-filter__btn[data-cat="mountain"].active { background: var(--cat-mountain); }
+.map-filter__btn[data-cat="temple"].active { background: #aa4444; }
+.map-filter__btn[data-cat="dive-site"].active { background: #2a7a9a; }
+.map-filter__btn[data-cat="national-park"].active { background: #3a8a3a; }
+.map-filter__btn[data-cat="hotel"].active { background: #8a6a3a; }
+.map-filter__btn[data-cat="restaurant"].active { background: oklch(0.65 0.14 55); }
+.map-filter__btn[data-cat="historical"].active { background: #7a5a3a; }
+.map-filter__btn[data-cat="museum"].active { background: #6a4a7a; }
+.map-filter__btn[data-cat="waterfall"].active { background: #3a7aaa; }
+.map-filter__btn[data-cat="viewpoint"].active { background: #5a8a5a; }
+.map-filter__btn[data-cat="scenic-route"].active { background: #7a8a3a; }
+.map-filter__btn[data-cat="market"].active { background: #aa7a3a; }
+.map-filter__btn[data-cat="neighborhood"].active { background: #6a6a7a; }
+.map-filter__btn[data-cat="surf-spot"].active { background: #3a8aaa; }
+.map-filter__btn[data-cat="cave"].active { background: #5a5a5a; }
 
 .map-legend {
   display: flex;
